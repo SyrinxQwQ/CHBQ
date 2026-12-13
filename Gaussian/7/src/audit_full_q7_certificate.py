@@ -6,6 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
+from certify_generic_chart import check_meridians
 from f4_hsquare_intertwiner import word_value
 from f4_module import EYE, power, rank
 from generic_chart_braids import action_group, errors, evaluate
@@ -28,7 +29,8 @@ def main():
     }
     segments = json.loads((d / "generic_chart_braids.json").read_text())
     roots = json.loads((d / "cert_generic_roots.json").read_text())
-    assert len(segments) == len(roots) == 132
+    deg = json.loads((d / "generic_degree_drop_radial.json").read_text())
+    check_meridians(segments, roots, deg["path"])
     certified = {}
     for k in (0, 33, 66, 99, 131):
         for row in json.loads((d / f"cert_generic_{k}.json").read_text()):
@@ -39,11 +41,9 @@ def main():
     assert sorted(certified) == list(range(132)), sorted(set(range(132)) - certified.keys())
     gens = action_group(d)
     for i, step in enumerate(segments):
-        assert step["index"] == i
-        p, q = map(lambda a: complex(*a), (step["path"][2], step["path"][22]))
-        assert roots[i]["radius"] < abs(p - q) / 4
+        assert certified[i]["braid"] == step["braid"]
         assert not errors(certified[i]["braid"], gens), i
-    deg = json.loads((d / "generic_degree_drop_radial.json").read_text())
+    assert len(deg["based"]) == 9
     for i, word in enumerate(deg["based"], 1):
         assert all(np.array_equal(a, b) for a, b in zip(evaluate(word, gens), gens[i]))
     braids = json.loads((d / "braids.json").read_text())

@@ -15,9 +15,13 @@ def main():
     prefix = HERE / "twelve_actual_hl"
     data = prefix.with_name(prefix.name + "_values.bin").read_bytes()
     n = struct.unpack("<i", data[:4])[0]
-    assert n == 13
     hp = np.frombuffer(data[4:112], dtype="<i4").copy()
     values = np.frombuffer(data[112:], dtype=C.DT).copy()
+    assert n == len(values) == 13
+    with np.load(HERE / "twelve_actual_hl_values.npz") as parent:
+        assert np.array_equal(hp, parent["Hperm"])
+        for field in C.DT.names:
+            assert np.array_equal(values[field], parent["records"][field]), field
     so = HERE / "golay_cover_native.so"
     cpp = HERE / "golay_cover_native.cpp"
     if not so.exists() or so.stat().st_mtime < cpp.stat().st_mtime:
@@ -66,7 +70,7 @@ def main():
             z = mul(z, a)
             if identity(z):
                 return k
-        raise AssertionError("Order greater than60 in this small local audit")
+        raise AssertionError("Order exceeds 60 in the local group")
 
     queries = json.loads((HERE / "twelve_actual_hl_prepare.json").read_text())["queries"]
     assert all(q["raw_mark"] == q["final_raw_mark"] == 59378 for q in queries)
@@ -74,7 +78,6 @@ def main():
     pairs = [[order(mul(values[i : i + 1], values[j : j + 1])) for j in range(n)] for i in range(n)]
     assert orders == [2] * n and pairs[0][1:] == [2] * 12
     assert all(pairs[i][j] == 2 for i in range(4, 13) for j in range(i + 1, 13))
-    np.savez_compressed(HERE / "twelve_actual_hl_values.npz", records=values, Hperm=hp)
     result = {
         "verified": True,
         "shared_raw_mark": 59378,
@@ -85,10 +88,10 @@ def main():
         ],
         "pair_product_orders": pairs,
         "nine_actual_grid_nooses_pairwise_commute": True,
-        "scope": "Complete inherited parent values of thirteen actual closed HL words at one shared relative marking. Full comparison with the second parent is not inferred.",
+        "scope": "Thirteen closed HL words at the same relative marking.",
     }
     (HERE / "twelve_actual_hl_analyze.json").write_text(json.dumps(result, indent=2) + "\n")
-    print("PASS all13 actual involutions, all12 commuting with origin, all9 grid nooses commuting.")
+    print("PASS 13 involutions, 12 commuting with the origin, 9 commuting grid nooses.")
 
 
 if __name__ == "__main__":

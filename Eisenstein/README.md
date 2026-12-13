@@ -6,7 +6,7 @@
 
 [Paper](../paper/Bimonster.pdf) · [TeX](../paper/Bimonster.tex)
 
-[Theorem 2](../paper/Bimonster.tex#L113) lists the six restrictions that enter the proof of [Theorem 1](../paper/Bimonster.tex#L91). The table follows the order of the proof. The last row gives the descent to the full ball.
+[Theorem 2](../paper/Bimonster.tex#L163) lists the six restrictions that enter the proof of [Theorem 1](../paper/Bimonster.tex#L86). The table follows the order of the proof. The last row gives the descent to the full ball.
 
 | Section | Theorem | Normal lattice | Full group | Computation |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ python -m pip install -r Eisenstein/requirements.txt
 python run.py Eisenstein
 ```
 
-The [extension argument in §2](../paper/Bimonster.tex#L157) uses marked overlaps. Each chapter loads the earlier root columns, words and normal data it needs directly. To examine the final gluing or one of its inputs, select the corresponding stage.
+The [extension argument in §2](../paper/Bimonster.tex#L209) uses marked overlaps. Each chapter loads the earlier root columns, words and normal data it needs directly. To examine the final gluing or one of its inputs, select the corresponding stage.
 
 ```sh
 python run.py 12 --only overlap
@@ -33,4 +33,4 @@ python run.py 11B --only finite
 python run.py 13 --only gluing
 ```
 
-`python run.py Eisenstein --full` includes the central tensor calculation, the 383 and 249 path families and the finite group reconstructions. Appendix A is indexed under the theorem that uses each computation. [Appendix B](../paper/Bimonster.tex#L2508) belongs to [10B](10B/).
+`python run.py Eisenstein --full` includes the central tensor calculation, the 383 and 249 path families and the finite group reconstructions. Appendix A is indexed under the theorem that uses each computation. [Appendix B](../paper/Bimonster.tex#L2703) belongs to [10B](10B/).

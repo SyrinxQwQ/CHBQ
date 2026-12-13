@@ -285,7 +285,6 @@ def braid(path, polynomials, axis, extra=()):
         (poly, np.array([j for j, t in enumerate(families) if t[0] is poly]))
         for poly, _ in polynomials
     ]
-    initial = roots.copy()
     position = path[0]
     word = []
     totals = [0, 0]

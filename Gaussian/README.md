@@ -4,7 +4,7 @@
 
 ## The exceptional group $F_4(3)$ as a complex hyperbolic braid quotient
 
-[Paper](../paper/F4.pdf) · [TeX](../paper/F4.tex)
+[Paper](../paper/F4.pdf) · [TeX](../paper/F4.tex) · [Appendix A](../paper/F4.tex#L959)
 
 The fourteen point and line meridians of the Fano plane give a common marking. The seven-ball calculation identifies their image in the Chevalley group. The nine-ball calculation uses the two corresponding normal central elements.
 
@@ -22,4 +22,4 @@ python run.py 7 --only lattice
 python run.py 9 --full
 ```
 
-For the interval path certificates in §§2–3 use `python run.py 7 --full`. The nine-ball calculation imports the [Fano marking](7/src/fano_model.py) directly. It can run before the seven-ball calculation.
+For the path calculations in §3 and Appendix A.3 use `python run.py 7 --full`. The nine-ball calculation imports the [Fano marking](7/src/fano_model.py) directly. It can run before the seven-ball calculation.

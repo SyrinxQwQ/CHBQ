@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
-"""Re-evaluate the certified old compact fans after retaining both normals.
+"""Transfer the two parent relations to the common marked lattice.
 
-The old all-trace exclusions are inherited, hashed proof inputs. This script
-checks their success receipts, literal marked-lattice identity, all new local
-Coxeter images, and the full set of relations covered by the two parents.
-The one genuinely new common-basepoint relation has its own exhaustive
-certificate, cross_pair_certificate.py.
+Check the inherited trace exclusions, the local Coxeter images and the
+relations covered by each parent. The cross pair uses cross_pair_certificate.py.
 """
 
 from pathlib import Path

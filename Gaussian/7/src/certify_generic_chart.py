@@ -1,8 +1,9 @@
 """Verify braid words, isolated exceptional roots and the degree-drop loop."""
 
 import argparse
+from collections import Counter
 import json
-from math import lcm
+from math import ceil, isqrt, lcm
 from pathlib import Path
 
 import numpy as np
@@ -12,7 +13,6 @@ import certify_braids as interval
 from braid_monodromy import artin_action
 from certify_braids import (
     Polynomial,
-    S,
     ZERO,
     add,
     bound,
@@ -34,7 +34,64 @@ def integral_unit(exprs, t, s):
     )
 
 
+def event_centre(item):
+    path = item["path"]
+    return (complex(*path[2]) + complex(*path[22])) / 2
+
+
+def check_meridians(items, roots, degree_path):
+    """Check that the actual polygonal paths form a radial system of meridians."""
+    unit = 1 << 128
+
+    def xy(z):
+        x, y = int(z.real * unit), int(z.imag * unit)
+        assert complex(x / unit, y / unit) == z
+        return x, y
+
+    assert len(items) == len(roots) == 132
+    centres = [xy(event_centre(row)) for row in items] + [(-3 * unit, 0)]
+    # Double the recorded radii to cover rounding when exporting the integer bounds.
+    radii = [ceil(2 * unit * r["radius"]) for r in roots] + [0]
+    assert min(radii[:-1]) > 0
+    for i, (x, y) in enumerate(centres):
+        if i == len(items):
+            mesh, entry = degree_path, degree_path[1]
+        else:
+            row = items[i]
+            assert row["index"] == i
+            assert all(row[k] == roots[i][k] for k in ("kind", "power"))
+            mesh, entry = row["mesh"], row["path"][2]
+        assert mesh[0] == mesh[-1] == [0, 0]
+        a, b = [j for j, z in enumerate(mesh) if z == entry]
+        points = [xy(complex(*z)) for z in mesh]
+        length = isqrt(x * x + y * y)
+        width = length >> 32
+        # Both stems straighten in a thin strip ending before the isolated root.
+        for u, v in points[:a + 1] + points[b:]:
+            assert 0 <= u * x + v * y < (length - radii[i]) * length
+            assert abs(u * y - v * x) <= width * length
+        loop = [(u - x, v - y) for u, v in points[a:b + 1]]
+        outer = max(isqrt(u * u + v * v) + 1 for u, v in loop)
+        assert outer < length
+        for j, (u, v) in enumerate(centres):
+            if i == j:
+                continue
+            assert (x - u)**2 + (y - v)**2 > (outer + radii[j])**2
+            if u * x + v * y > 0:
+                assert abs(u * y - v * x) > (width + radii[j]) * (length + 1)
+        # Each chord turns by less than a quarter turn and misses the root disk.
+        assert min(u * u + v * v for u, v in loop) > 2 * radii[i]**2
+        turns = 0
+        for (u, v), (s, t) in zip(loop, loop[1:]):
+            assert u * t > v * s and u * s + v * t > 0
+            turns += v <= 0 < t
+        assert turns == 1
+
+
 def root_isolation(file, events, u):
+    assert Counter((k, m) for _, k, m in events) == {
+        (p["kind"], p["power"]): p["degree"] for p in file
+    }
     interval.BITS = 256
     interval.S = 1 << interval.BITS
     interval.ONE = (interval.S, 0, 0)
@@ -77,11 +134,11 @@ def degree_drop(t, s, d, f, output, data):
         for g in (d + w, f - w)
     ]
     radius = 0.015625
-    if (data / "generic_chart_braids.json").exists():
-        paths = json.loads((data / "generic_chart_braids.json").read_text())
-        distance = min(abs(complex(*event["path"][2]) + 3) for event in paths if event["path"])
-        while radius >= distance / 8:
-            radius /= 2
+    paths = json.loads((data / "generic_chart_braids.json").read_text())
+    distance = min(abs(complex(*event["path"][2]) + 3) for event in paths)
+    assert distance > 0
+    while radius >= distance / 8:
+        radius /= 2
     for expr in qs:
         n = integral_unit([expr], t, u)
         cs = Polynomial(n * expr, t, u).centre_Taylor(ZERO, ZERO)[0]
@@ -94,6 +151,8 @@ def degree_drop(t, s, d, f, output, data):
     circ = [centre + radius * np.exp(2j * np.pi * k / 80) for k in range(81)]
     circ[-1] = circ[0]
     path = [baseline, *circ, baseline]
+    roots = json.loads((data / "cert_generic_roots.json").read_text())
+    check_meridians(paths, roots, [[v.real, v.imag] for v in path])
     word, counts = braid(path, [(pd, -1), (pf, 1)], axis, [(scale(point(w0), unit), ZERO)])
     dvals = -np.polyval(pd.first_u(0), pd.roots_at(0)) / unit
     fvals = np.polyval(pf.first_u(0), pf.roots_at(0)) / unit
@@ -133,14 +192,13 @@ def main():
         degree_drop(t, s, d, f, args.output, args.data)
         return
     items = json.loads((args.data / "generic_chart_braids.json").read_text())
+    assert len(items) == 132 and 0 <= args.start < args.end <= len(items)
     if args.roots:
         file = json.loads((args.data / "generic_projection.json").read_text())
-        events = []
-        for item in items:
-            p = complex(*item["path"][2])
-            q = complex(*item["path"][22])
-            events.append(((p + q) / 2, item["kind"], item["power"]))
+        events = [(event_centre(item), item["kind"], item["power"]) for item in items]
         cert = root_isolation(file, events, s)
+        degree = json.loads((args.data / "generic_degree_drop_radial.json").read_text())
+        check_meridians(items, cert, degree["path"])
         print("All", len(cert), "exceptional roots isolated", flush=True)
         args.output.write_text(json.dumps(cert))
         return
@@ -150,7 +208,9 @@ def main():
     generators = action_group(args.data)
     out = []
     for step in items[args.start : args.end]:
+        assert step["index"] == args.start + len(out)
         word, counts = braid([complex(*z) for z in step["mesh"]], [(pd, -1), (pf, 1)], axis)
+        assert word == step["braid"], step["index"]
         failures = errors(word, generators)
         assert not failures and not step["bad"], (step["index"], failures, step["bad"])
         print(

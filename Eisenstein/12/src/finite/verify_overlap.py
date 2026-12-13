@@ -220,7 +220,6 @@ def main():
         canonical_tangent == ["P0", "L0", "P1", "L8", "L3", "P11", "L5", "L9", "L2"],
     )
     tangent_preimages = []
-    obvious = {str(P3_BiMM(name)): name for name in p_names}
     for target in canonical_tangent:
         source = target[0] + str((point_map if target[0] == "P" else line_map)[int(target[1:])])
         need(f"mixed tangent transport {source}->{target}", nodes[source] ** u == nodes[target])

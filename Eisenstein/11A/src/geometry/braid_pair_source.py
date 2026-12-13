@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Bind the existing complete L2+2L1 source to the11-A braid overlap.
+"""Identify the L2+2L1 source on the braided overlap in 11A.
 
-The old eighteen full-trace B1/root access triangles are inherited as
-an established geometric theorem.  This replay checks their literal
-root, projection, phase and primitive-normal coordinates in11-A.
+Check the roots, projections, phases and primitive normal coordinates
+of the eighteen access triangles inherited from 9B.
 """
 
 from pathlib import Path
@@ -82,7 +81,7 @@ assert [abs(int(sn[a, a])) for a in range(8)] == [1] * 8
 # The two surviving physical normal words are inherited full-tube words.
 centers = []
 for arm, other in [(2, 3), (3, 2)]:
-    word = ["a", f"b{arm}", f"c{arm}", f"d{arm}", f"b1", f"c1", f"b{other}"]
+    word = ["a", f"b{arm}", f"c{arm}", f"d{arm}", "b1", "c1", f"b{other}"]
     assert set(word) <= set(names)
     centers.append({"word": word, "power": 9, "physical_value": f"nu{arm}"})
 

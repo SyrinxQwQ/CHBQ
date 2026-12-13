@@ -8,6 +8,8 @@ CHBQ aims to classify complex hyperbolic ball quotients in the Eisenstein and Ga
 
 Each mirror in Allcock’s 13-ball is perpendicular to a root of Hermitian norm $3$ over $\mathbb Z[\omega]$, where $\omega$ is a primitive cube root of unity. The positive definite root lattice normal to a mirror intersection is an orthogonal sum of copies of $A_2$, $D_4$, $E_6$ and $E_8$. These four irreducible blocks have Eisenstein ranks $1$, $2$, $3$ and $4$, respectively. Imposing $m^2=1$ gives the corresponding local groups $S_2$, $S_3$, $S_4$ and $S_5$. The ranks add up to the codimension $13-d$ of a $d$-ball. For example, the three partitions of $3$ give $E_6$ (10A), $D_4\oplus A_2$ (10B) and $A_2^{\oplus 3}$ (10C). Counting partitions into parts of size at most $4$ gives $1,1,2,3,5,6$ cases from dimension $13$ down to $8$. In dimension $7$, $A_2^{\oplus 6}$ can occur either primitively or with index $3$ in a saturation with the same roots.
 
+The group column retains one central involution for 11A and two for 10C. For 12, 10B and 9B it gives the effective group. The [Eisenstein index](Eisenstein/) lists the full orbifold groups and their normal lattices.
+
 | ID | Normal lattice $M$ | Group | Moduli space | Proof |
 | --- | --- | --- | --- | --- |
 | [13](Eisenstein/13/) | $0$ | $\mathbb M\wr C_2$ | Unknown | [[1]](paper/Bimonster.pdf) Thm. 1 |

@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite-model checks for the proposed Eisenstein 12-ball route.
-
-This verifies a marked Y443 model in the Bimonster and its Monster
-projection. It does NOT assert a monodromy map from the geometric ball
-quotient. See the accompanying report for the precise mathematical scope.
-"""
+"""Verify the marked Y443 subgroup of the Bimonster and its Monster projection."""
 
 import argparse
 import importlib.metadata
@@ -189,15 +184,13 @@ def main():
 
     result = {
         "status": "all_checks_passed",
-        "scope": "finite Y443 model; no geometric monodromy or descent asserted",
-        "geometric_12_ball_identification_proved_by_this_script": False,
+        "scope": "The marked Y443 subgroup, its normal involutions and the arm exchange.",
         "finite_identification_input": "Ivanov, Y-groups via Transitive Extension, section 3.9",
         "environment": {
             "python": platform.python_version(),
             "platform": platform.platform(),
             "mmgroup": importlib.metadata.version("mmgroup"),
             "numpy": importlib.metadata.version("numpy"),
-            "regex": importlib.metadata.version("regex"),
         },
         "names": names,
         "generator_orders": generator_orders,

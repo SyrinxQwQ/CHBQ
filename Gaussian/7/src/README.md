@@ -1,12 +1,10 @@
-# 7 · Propositions 3–8 · Programs
+# 7 · Theorem 1 · Programs
 
-The octagon and Fano incidence model fix the labels used in all chart and filling words.
+The four stages follow the [verification sequence](../verify.py). The [chapter](../README.md) lists the corresponding propositions.
 
-- [Lattice, octagon and cusp symmetries](verify_lattice_geometry.py)
-- [Fano involutions and centres of incident pairs](verify_fano.py)
-- [Membership words for the marked meridians](verify_membership.py)
-- [Six generators and the marked chart](audit_full_q7_certificate.py)
-- [Generic braids and the degree drop](certify_generic_chart.py)
-- [Fibre, Weierstrass and degree-drop fillings](certify_fillings.py)
+- `lattice` checks the [octagon](verify_lattice_geometry.py), [Johnson module](verify_johnson.py), [Fano relations](verify_fano.py) and [local orbits](d4_mark_orbits.py).
+- `quotient` checks [membership](verify_membership.py), [transport squares](verify_fillings.py) and [the marked representation](audit_full_q7_certificate.py).
+- `paths` checks the [radial meridians](certify_generic_chart.py) and reconstructs the collision braids and the degree drop.
+- `fillings` tracks the [six points](certify_marking.py), [vanishing pairs](certify_f1_marking.py) and [filling paths](certify_fillings.py), and verifies the [polynomial identities](verify_polynomial_data.py).
 
-[Chapter](../README.md) · [Computation order](../verify.py) · [Inputs](../data/README.md)
+[Inputs](../data/README.md)

@@ -4,6 +4,11 @@
 
 Each tower has its own inputs and dependencies. Run the commands from the repository root.
 
+| Paper | Source | Default checks | Reconstruct all stages |
+| --- | --- | --- | --- |
+| [The Bimonster Really Lives on Allcock’s 13-Ball](paper/Bimonster.pdf) | [TeX](paper/Bimonster.tex) | `python run.py Bimonster` | `python run.py Bimonster --full` |
+| [The exceptional group $F_4(3)$ as a complex hyperbolic braid quotient](paper/F4.pdf) | [TeX](paper/F4.tex) | `python run.py F4` | `python run.py F4 --full` |
+
 ## Getting started
 
 Use Python 3.10 on x86-64 Linux or Ubuntu under WSL. Create a virtual environment and choose a tower.
@@ -49,7 +54,7 @@ To check both towers, install `requirements.txt` and run `python run.py all`.
 | `python run.py 9B --only paths --branch 17` | Certify one branch of the determinantal pencil. |
 | `python run.py 10B --full -j 8` | Include the longer reconstructions for this chapter. |
 
-Use the ID alone when it identifies a unique slice. The paper commands `python run.py Bimonster` and `python run.py F4` select just the computations for [the Eisenstein paper](paper/Bimonster.pdf) and [the Gaussian paper](paper/F4.pdf), respectively.
+Use the ID alone when it identifies a unique slice. The two paper commands select their own chapters in proof order.
 
 Each slice reads its inputs directly from the repository and can run independently. The default run uses saved path, group and incidence data where indicated in the slice guide. A named stage runs its own reconstruction, including the longer steps in that stage. Branch indices start at zero.
 
@@ -58,6 +63,15 @@ Each slice reads its inputs directly from the repository and can run independent
 The runner expands inputs in a temporary directory for each slice and keeps logs and selected outputs in `results/<tower>/<ID>/<mode>/`. A successful run writes `summary.json` with step timings. A single branch has its own subdirectory. Use `--output DIR` for a separate set of results and `--keep-work` to inspect intermediate files.
 
 Full reconstructions can take hours. Use `-j` to choose between 1 and 8 workers for independent paths, walls and the central calculation. For the full 10C computation, allow 25 GB of free scratch space and use `--scratch DIR` on a local disk. Leave Python assertions enabled. The environment variables `CXX` and `GAP_EXECUTABLE` select the compiler and GAP executable.
+
+## Building the papers
+
+Both sources include their TikZ figures and bibliographies. With XeLaTeX and latexmk installed, build either paper from the repository root.
+
+```sh
+latexmk -xelatex -outdir=results/papers paper/Bimonster.tex
+latexmk -xelatex -outdir=results/papers paper/F4.tex
+```
 
 ## Adding a slice
 

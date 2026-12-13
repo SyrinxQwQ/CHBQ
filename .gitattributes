@@ -4,5 +4,7 @@
 *.hpp text eol=lf
 *.g text eol=lf
 *.md text eol=lf
+*.tex text eol=lf
+*.pdf binary
 *.json text eol=lf
 *.txt text eol=lf
