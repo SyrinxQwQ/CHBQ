@@ -1,0 +1,11 @@
+{
+  "states": 59040,
+  "edges": 2007360,
+  "seeds": 12,
+  "known": 2007360,
+  "remaining": 0,
+  "components": 1,
+  "seconds": 6.46791,
+  "all_h1_detected": true,
+  "scope": "Scalar F2 H1 detection by twelve seed classes; this is not a nonabelian generation theorem."
+}

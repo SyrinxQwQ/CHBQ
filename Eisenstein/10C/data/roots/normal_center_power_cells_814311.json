@@ -1,0 +1,3186 @@
+{
+  "SLP_target": 814311,
+  "common_gauge": "p_F+319^-20*(1,319,...,319^10)",
+  "verified_cells": 128,
+  "counts": {
+    "2": 75,
+    "3": 53
+  },
+  "max_selected_long_candidates": 3,
+  "normal_parity_sum_old_axes": [
+    0,
+    0,
+    0
+  ],
+  "cells": [
+    {
+      "cell_id": 6,
+      "kind": 262,
+      "mark": 0,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 19,
+      "kind": 274,
+      "mark": 0,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 32,
+      "kind": 289,
+      "mark": 0,
+      "HL_label": 14,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 45,
+      "kind": 292,
+      "mark": 0,
+      "HL_label": 15,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 109,
+      "kind": 291,
+      "mark": 27779,
+      "HL_label": 15,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 175,
+      "kind": 291,
+      "mark": 27032,
+      "HL_label": 15,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 269,
+      "kind": 288,
+      "mark": 84288,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 274,
+      "kind": 291,
+      "mark": 71324,
+      "HL_label": 15,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 408,
+      "kind": 294,
+      "mark": 7479,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 3,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          3,
+          3
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 437,
+      "kind": 294,
+      "mark": 2139,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 532,
+      "kind": 261,
+      "mark": 149423,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 683,
+      "kind": 264,
+      "mark": 52867,
+      "HL_label": 6,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967225123891819704110722196432201656257017370457881865071189154657369914798621/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 747,
+      "kind": 271,
+      "mark": 27725,
+      "HL_label": 8,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 753,
+      "kind": 274,
+      "mark": 27761,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 758,
+      "kind": 286,
+      "mark": 27779,
+      "HL_label": 13,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 768,
+      "kind": 295,
+      "mark": 27779,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 894,
+      "kind": 249,
+      "mark": 84999,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 896,
+      "kind": 249,
+      "mark": 72035,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 990,
+      "kind": 261,
+      "mark": 48530,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 1024,
+      "kind": 267,
+      "mark": 49907,
+      "HL_label": 7,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967315475517147780971274535015694585360090328190229223737711344734517550765181/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 1135,
+      "kind": 292,
+      "mark": 8208,
+      "HL_label": 15,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 1178,
+      "kind": 261,
+      "mark": 129626,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 1735,
+      "kind": 250,
+      "mark": 26321,
+      "HL_label": 1,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 1779,
+      "kind": 289,
+      "mark": 24492,
+      "HL_label": 14,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 1789,
+      "kind": 295,
+      "mark": 26321,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 1892,
+      "kind": 249,
+      "mark": 35572,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2001,
+      "kind": 273,
+      "mark": 35572,
+      "HL_label": 9,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2008,
+      "kind": 294,
+      "mark": 26303,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2056,
+      "kind": 291,
+      "mark": 31339,
+      "HL_label": 15,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2075,
+      "kind": 294,
+      "mark": 48530,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2108,
+      "kind": 249,
+      "mark": 31330,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2646,
+      "kind": 250,
+      "mark": 27032,
+      "HL_label": 1,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 2647,
+      "kind": 277,
+      "mark": 27026,
+      "HL_label": 10,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184276094726725729941509577661882886958013054976749435524019214236107801205131926719357/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 2658,
+      "kind": 280,
+      "mark": 27030,
+      "HL_label": 11,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852185211713013807391171540671214220484734659773216178242872935964587609061412844934673517/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 2688,
+      "kind": 295,
+      "mark": 27032,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 2713,
+      "kind": 288,
+      "mark": 27031,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2797,
+      "kind": 249,
+      "mark": 84279,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2799,
+      "kind": 249,
+      "mark": 71315,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2860,
+      "kind": 261,
+      "mark": 49997,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2885,
+      "kind": 267,
+      "mark": 27032,
+      "HL_label": 7,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967315475517147780971274535015694585360090328190229223737711344734517550765181/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 2992,
+      "kind": 292,
+      "mark": 12265,
+      "HL_label": 15,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 3019,
+      "kind": 294,
+      "mark": 106923,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 3208,
+      "kind": 295,
+      "mark": 12275,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 3219,
+      "kind": 295,
+      "mark": 25227,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 3229,
+      "kind": 295,
+      "mark": 12265,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 4107,
+      "kind": 261,
+      "mark": 133545,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 4637,
+      "kind": 261,
+      "mark": 143319,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 4650,
+      "kind": 273,
+      "mark": 143319,
+      "HL_label": 9,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 4742,
+      "kind": 262,
+      "mark": 105483,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 4811,
+      "kind": 274,
+      "mark": 106923,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 4930,
+      "kind": 250,
+      "mark": 20932,
+      "HL_label": 1,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 4938,
+      "kind": 286,
+      "mark": 79981,
+      "HL_label": 13,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 6263,
+      "kind": 274,
+      "mark": 12257,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 6274,
+      "kind": 286,
+      "mark": 7479,
+      "HL_label": 13,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 3,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 6422,
+      "kind": 262,
+      "mark": 92033,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 6579,
+      "kind": 250,
+      "mark": 12265,
+      "HL_label": 1,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 6592,
+      "kind": 250,
+      "mark": 7488,
+      "HL_label": 1,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 6600,
+      "kind": 286,
+      "mark": 66537,
+      "HL_label": 13,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 6948,
+      "kind": 288,
+      "mark": 12266,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 7892,
+      "kind": 268,
+      "mark": 27761,
+      "HL_label": 7,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967315475517147780971274535015694585360090328190229223737711344734517550765181/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 7919,
+      "kind": 286,
+      "mark": 27761,
+      "HL_label": 13,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 7929,
+      "kind": 292,
+      "mark": 12995,
+      "HL_label": 15,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 7932,
+      "kind": 295,
+      "mark": 27761,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 8043,
+      "kind": 249,
+      "mark": 49997,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 8135,
+      "kind": 294,
+      "mark": 27923,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 8137,
+      "kind": 295,
+      "mark": 27842,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 8202,
+      "kind": 261,
+      "mark": 160694,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 8283,
+      "kind": 249,
+      "mark": 32797,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 8410,
+      "kind": 294,
+      "mark": 32050,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 8416,
+      "kind": 267,
+      "mark": 160694,
+      "HL_label": 7,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967315475517147780971274535015694585360090328190229223737711344734517550765181/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 8445,
+      "kind": 288,
+      "mark": 54627,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 8704,
+      "kind": 291,
+      "mark": 92015,
+      "HL_label": 15,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 10069,
+      "kind": 291,
+      "mark": 72044,
+      "HL_label": 15,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 10164,
+      "kind": 295,
+      "mark": 16185,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 10563,
+      "kind": 289,
+      "mark": 84279,
+      "HL_label": 14,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 2,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 11573,
+      "kind": 285,
+      "mark": 140816,
+      "HL_label": 13,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 11827,
+      "kind": 288,
+      "mark": 140816,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 11831,
+      "kind": 294,
+      "mark": 140816,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 12388,
+      "kind": 285,
+      "mark": 128578,
+      "HL_label": 13,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 14970,
+      "kind": 262,
+      "mark": 123125,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 15865,
+      "kind": 288,
+      "mark": 29472,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 16253,
+      "kind": 250,
+      "mark": 27725,
+      "HL_label": 1,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 16321,
+      "kind": 255,
+      "mark": 145823,
+      "HL_label": 3,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184977791124769297229364038378103081814873644222068669983822524294061387520403226943773/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 16325,
+      "kind": 258,
+      "mark": 145823,
+      "HL_label": 4,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967224840141196749798884857005546571278749883158536640506589322175422600289821/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 16557,
+      "kind": 258,
+      "mark": 67091,
+      "HL_label": 4,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967224840141196749798884857005546571278749883158536640506589322175422600289821/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 16816,
+      "kind": 294,
+      "mark": 47408,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 17641,
+      "kind": 288,
+      "mark": 107260,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 18515,
+      "kind": 294,
+      "mark": 24510,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 20840,
+      "kind": 273,
+      "mark": 107260,
+      "HL_label": 9,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 23857,
+      "kind": 285,
+      "mark": 38086,
+      "HL_label": 13,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184664306787995586366621685995799399079076204573998017637300467283014032770875739063101/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 24150,
+      "kind": 288,
+      "mark": 29555,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 25379,
+      "kind": 291,
+      "mark": 50808,
+      "HL_label": 15,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 25613,
+      "kind": 262,
+      "mark": 50808,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 25621,
+      "kind": 294,
+      "mark": 124592,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 25868,
+      "kind": 288,
+      "mark": 108700,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 26957,
+      "kind": 295,
+      "mark": 22718,
+      "HL_label": 16,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 28825,
+      "kind": 261,
+      "mark": 108700,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 30006,
+      "kind": 288,
+      "mark": 7481,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 30744,
+      "kind": 264,
+      "mark": 41505,
+      "HL_label": 6,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967225123891819704110722196432201656257017370457881865071189154657369914798621/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 31089,
+      "kind": 262,
+      "mark": 6750,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 33649,
+      "kind": 274,
+      "mark": 83541,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 33793,
+      "kind": 273,
+      "mark": 142590,
+      "HL_label": 9,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 34307,
+      "kind": 288,
+      "mark": 16905,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 34599,
+      "kind": 294,
+      "mark": 134283,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 34883,
+      "kind": 294,
+      "mark": 75225,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 35315,
+      "kind": 262,
+      "mark": 70577,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 36977,
+      "kind": 262,
+      "mark": 83559,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 37096,
+      "kind": 261,
+      "mark": 143337,
+      "HL_label": 5,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 37437,
+      "kind": 289,
+      "mark": 81767,
+      "HL_label": 14,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 37714,
+      "kind": 262,
+      "mark": 83550,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 38120,
+      "kind": 294,
+      "mark": 75972,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 38150,
+      "kind": 249,
+      "mark": 61982,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 38287,
+      "kind": 294,
+      "mark": 94630,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 38305,
+      "kind": 294,
+      "mark": 60449,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 39311,
+      "kind": 262,
+      "mark": 70586,
+      "HL_label": 5,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586636867628113934873493080985405816124964685749298278950750837607530200367702081161/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 39866,
+      "kind": 294,
+      "mark": 66537,
+      "HL_label": 16,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184273156367464871988535161882314104528677454938946587431772911693967793357531391204593/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 41758,
+      "kind": 276,
+      "mark": 89961,
+      "HL_label": 10,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184276094726725729941509577661882886958013054976749435524019214236107801205131926719357/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 41971,
+      "kind": 249,
+      "mark": 168620,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 46552,
+      "kind": 249,
+      "mark": 106917,
+      "HL_label": 1,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 50454,
+      "kind": 274,
+      "mark": 105465,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 53012,
+      "kind": 274,
+      "mark": 9750,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 53013,
+      "kind": 288,
+      "mark": 9768,
+      "HL_label": 14,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 3,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184586886491306938907302454711000322732423478546085236668789359223760414243080294265501/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          2,
+          2
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 53364,
+      "kind": 274,
+      "mark": 88996,
+      "HL_label": 9,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665527599972588672721956923522074046470848931142971025903410329446484928609104086397/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 55021,
+      "kind": 267,
+      "mark": 89011,
+      "HL_label": 7,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665532967315475517147780971274535015694585360090328190229223737711344734517550765181/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          1,
+          1
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 60541,
+      "kind": 276,
+      "mark": 41505,
+      "HL_label": 10,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184276094726725729941509577661882886958013054976749435524019214236107801205131926719357/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 60627,
+      "kind": 282,
+      "mark": 41505,
+      "HL_label": 12,
+      "power": 2,
+      "fixed_relative_mark": true,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184274382553966262052193061718010084229089124772043017944873802902873246913120639105133/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "four orthogonal ordinary roots; S2 local Coxeter relation"
+    },
+    {
+      "cell_id": 94573,
+      "kind": 292,
+      "mark": 69538,
+      "HL_label": 15,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 0,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184665290258388392498528459524418010693065516693558245108098156651409255805787814543741/4"
+      },
+      "tail_audit": [],
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    },
+    {
+      "cell_id": 94928,
+      "kind": 250,
+      "mark": 6485,
+      "HL_label": 1,
+      "power": 3,
+      "fixed_relative_mark": false,
+      "special": false,
+      "candidate_inherited_long_mirrors": 1,
+      "foot_and_tail_avoid_every_inherited_long": true,
+      "shifted_ball_audit": {
+        "all_shifted_vertices_strictly_inside_original_enumeration_ball": true,
+        "minimum_positive_margin": "106060566777831959852184587863056484201368979821375356687020329281625484899567271737949782679586638352103837/4"
+      },
+      "tail_audit": {
+        "ray_slope": 1,
+        "segment_count": 2,
+        "all_vertices_and_segments_avoid_long_mirrors": true,
+        "collinear_nonzero_segments": [
+          0,
+          0
+        ]
+      },
+      "six_M0_C_less_than_epsilon_denominator": true,
+      "normal_bits": [
+        0,
+        0,
+        0
+      ],
+      "local_model": "extra cubic node; connected local degree3 cover is filled at its center"
+    }
+  ],
+  "scope": "Complete long-regularity at the actual marked local power-cell feet and tails. Squares use the4A2 local Coxeter model; moving cubes use the filled local degree3 node cover. No special-fill relation is present."
+}

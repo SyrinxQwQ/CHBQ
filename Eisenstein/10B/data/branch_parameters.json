@@ -1,0 +1,1250 @@
+{
+  "schema": "strict-path-parameters/1",
+  "branches": [
+    {
+      "branch": 0,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 1,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 2,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 3,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 4,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 5,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 6,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 7,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 8,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 9,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 10,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 11,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 12,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 13,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 14,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 15,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 16,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 17,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 18,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 19,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 20,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 21,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 22,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 23,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 24,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 25,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 26,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 27,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 28,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 29,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 30,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 31,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 32,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 33,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 34,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 35,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 36,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 37,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 38,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 39,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 40,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 41,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 42,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 43,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 44,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 45,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 46,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 47,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 48,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 49,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 50,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 51,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 52,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 53,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 54,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 55,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 56,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 57,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 58,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 59,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 60,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 61,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 62,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 63,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 64,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 65,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 66,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 67,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 68,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 69,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 70,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 71,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 72,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 73,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 74,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 75,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 76,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 77,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 78,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 79,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 80,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 81,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 82,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 83,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 84,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 85,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 86,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 87,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 88,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 89,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 90,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 91,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 92,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 93,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 94,
+      "rho_power": 3,
+      "bits": 384
+    },
+    {
+      "branch": 95,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 96,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 97,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 98,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 99,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 100,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 101,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 102,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 103,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 104,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 105,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 106,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 107,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 108,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 109,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 110,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 111,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 112,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 113,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 114,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 115,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 116,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 117,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 118,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 119,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 120,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 121,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 122,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 123,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 124,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 125,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 126,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 127,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 128,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 129,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 130,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 131,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 132,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 133,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 134,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 135,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 136,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 137,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 138,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 139,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 140,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 141,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 142,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 143,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 144,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 145,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 146,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 147,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 148,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 149,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 150,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 151,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 152,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 153,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 154,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 155,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 156,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 157,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 158,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 159,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 160,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 161,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 162,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 163,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 164,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 165,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 166,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 167,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 168,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 169,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 170,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 171,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 172,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 173,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 174,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 175,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 176,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 177,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 178,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 179,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 180,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 181,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 182,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 183,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 184,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 185,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 186,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 187,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 188,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 189,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 190,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 191,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 192,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 193,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 194,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 195,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 196,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 197,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 198,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 199,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 200,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 201,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 202,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 203,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 204,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 205,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 206,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 207,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 208,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 209,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 210,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 211,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 212,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 213,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 214,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 215,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 216,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 217,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 218,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 219,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 220,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 221,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 222,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 223,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 224,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 225,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 226,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 227,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 228,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 229,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 230,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 231,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 232,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 233,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 234,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 235,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 236,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 237,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 238,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 239,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 240,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 241,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 242,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 243,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 244,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 245,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 246,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 247,
+      "rho_power": 1,
+      "bits": 384
+    },
+    {
+      "branch": 248,
+      "rho_power": 1,
+      "bits": 384
+    }
+  ]
+}

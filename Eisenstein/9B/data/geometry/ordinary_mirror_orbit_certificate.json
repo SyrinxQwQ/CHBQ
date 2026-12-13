@@ -1,0 +1,89 @@
+{
+  "lattice": "L2+3L1, underlying D4+3A2",
+  "discriminant_order": 108,
+  "nonzero_isotropic_elements": [
+    [
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      0,
+      1,
+      2,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      2,
+      1
+    ],
+    [
+      0,
+      2,
+      2,
+      2
+    ]
+  ],
+  "isotropic_lines": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      2
+    ]
+  ],
+  "no_two_dimensional_totally_isotropic_subspace": true,
+  "only_possible_strict_hull": "L2+L3; glue uses all three L1 axes",
+  "primitive_for_N_ordinary_delta": "A glue vector (n1 +/- n2 +/- delta)/theta would imply h(delta,N) subset 3E.",
+  "embedding_parameter": {
+    "k1": 3,
+    "k2": 1,
+    "k3": 0,
+    "k4": 0,
+    "psi": 2,
+    "m": 3
+  },
+  "primary_theorem": "Looijenga arXiv:2310.20124v3, Lemma 5.4 (embeddings as maps)",
+  "PASS": true
+}

@@ -1,0 +1,76 @@
+{
+  "exterior_dimension": 2925,
+  "highest_weight_our_numbering": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "highest_weight_Bourbaki_numbering": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "highest_basis_triple": [
+    5,
+    8,
+    26
+  ],
+  "divided_power_operators": 36,
+  "highest_cyclic_submodule_dimension": 2274,
+  "contravariant_rank": 1702,
+  "radical_dimension": 572,
+  "dominant_orbit_totals": [
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 45
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "total": 1080
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "total": 720
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "total": 1080
+    }
+  ],
+  "seconds": 0.9975804669993522,
+  "scope": "An exact construction of the algebraic simple highest-weight1702 module from Lambda^3(27). An identification with the ATLAS1702 quotient and a geometric lift to the exceptional Schur cover are separate statements."
+}

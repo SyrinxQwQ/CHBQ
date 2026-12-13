@@ -1,0 +1,30 @@
+{
+  "all_path_checks_pass": true,
+  "path_checks": 41,
+  "issues": [],
+  "source_certificates": {
+    "mixed_ribbon_transport_exact.json": {
+      "verified": true,
+      "triangles": 18,
+      "bad_hits": 0,
+      "bad_boundary": 0
+    },
+    "triple_transport_exact.json": {
+      "verified": true,
+      "triangles": 56,
+      "bad_hits": 0,
+      "bad_boundary": 0
+    },
+    "triple_transport_primitivity.json": {
+      "verified": true
+    },
+    "four_normal_coxeter_flags.json": {
+      "verified": true
+    },
+    "four_orthogonal_normal_flags.json": {
+      "verified": true
+    }
+  },
+  "scope": "Geometry proof, source-scope and document-reference final audit. Independent finite and lattice reviews are separate files.",
+  "source_scope_update": "Perfectness is proved directly on the actual full ordered-line object: D24 generates its effective quotient; three vector-chart fan identities transfer into its C2^3 band; killing the common bit kills the abelianization. No perfectness of the entire vector-sign source is required."
+}

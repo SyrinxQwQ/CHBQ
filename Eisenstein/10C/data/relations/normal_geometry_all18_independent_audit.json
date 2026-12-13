@@ -1,0 +1,350 @@
+{
+  "verified": true,
+  "table_shape": [
+    18,
+    177144
+  ],
+  "kind_order": "230..245 nonlocal1..16;246 projective80;247 PGL48",
+  "mark_order": "Original relative11_model.npz states. For TC-renumbered mark exchange0 and27050 only.",
+  "normal_codes": "1=nu1,2=nu2,3=nu3, modulo111.",
+  "all16_arrows_fix_radical_generator": true,
+  "all18_tables": [
+    {
+      "kind": 230,
+      "name": "nonlocal_1",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 142200,
+        "1": 11648,
+        "2": 11648,
+        "3": 11648
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 231,
+      "name": "nonlocal_2",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 142944,
+        "1": 11400,
+        "2": 11400,
+        "3": 11400
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 232,
+      "name": "nonlocal_3",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 142062,
+        "1": 11694,
+        "2": 11694,
+        "3": 11694
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 233,
+      "name": "nonlocal_4",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 141234,
+        "1": 11970,
+        "2": 11970,
+        "3": 11970
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 234,
+      "name": "nonlocal_5",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 142374,
+        "1": 11590,
+        "2": 11590,
+        "3": 11590
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 235,
+      "name": "nonlocal_6",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 139140,
+        "1": 12668,
+        "2": 12668,
+        "3": 12668
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 236,
+      "name": "nonlocal_7",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 138756,
+        "1": 12796,
+        "2": 12796,
+        "3": 12796
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 237,
+      "name": "nonlocal_8",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 141558,
+        "1": 11862,
+        "2": 11862,
+        "3": 11862
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 238,
+      "name": "nonlocal_9",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 139584,
+        "1": 12520,
+        "2": 12520,
+        "3": 12520
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 239,
+      "name": "nonlocal_10",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 142266,
+        "1": 11626,
+        "2": 11626,
+        "3": 11626
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 240,
+      "name": "nonlocal_11",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 143718,
+        "1": 11142,
+        "2": 11142,
+        "3": 11142
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 241,
+      "name": "nonlocal_12",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 140310,
+        "1": 12278,
+        "2": 12278,
+        "3": 12278
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 242,
+      "name": "nonlocal_13",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 141708,
+        "1": 11812,
+        "2": 11812,
+        "3": 11812
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 243,
+      "name": "nonlocal_14",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 141936,
+        "1": 11736,
+        "2": 11736,
+        "3": 11736
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 244,
+      "name": "nonlocal_15",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 142476,
+        "1": 11556,
+        "2": 11556,
+        "3": 11556
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 245,
+      "name": "nonlocal_16",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 143748,
+        "1": 11132,
+        "2": 11132,
+        "3": 11132
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 246,
+      "name": "projective80",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 134136,
+        "1": 14336,
+        "2": 14336,
+        "3": 14336
+      },
+      "inactive_radical_only_odd_roots": 0
+    },
+    {
+      "kind": 247,
+      "name": "PGL48",
+      "reassembled_all177144_entries": true,
+      "all_roots_norm6": true,
+      "S3_equivariance": true,
+      "distribution": {
+        "0": 138624,
+        "1": 12840,
+        "2": 12840,
+        "3": 12840
+      },
+      "inactive_radical_only_odd_roots": 0
+    }
+  ],
+  "six_independent_complete68_checks": [
+    {
+      "cell_id": 485,
+      "kind": 230,
+      "old_mark": 27050,
+      "source_word_identical": true,
+      "every_integer_mirror_linking_identical": true,
+      "nonzero_mirrors": 0,
+      "normal_code": 0
+    },
+    {
+      "cell_id": 497,
+      "kind": 231,
+      "old_mark": 27050,
+      "source_word_identical": true,
+      "every_integer_mirror_linking_identical": true,
+      "nonzero_mirrors": 0,
+      "normal_code": 0
+    },
+    {
+      "cell_id": 510,
+      "kind": 232,
+      "old_mark": 27050,
+      "source_word_identical": true,
+      "every_integer_mirror_linking_identical": true,
+      "nonzero_mirrors": 0,
+      "normal_code": 0
+    },
+    {
+      "cell_id": 59355,
+      "kind": 230,
+      "old_mark": 52813,
+      "source_word_identical": true,
+      "every_integer_mirror_linking_identical": true,
+      "nonzero_mirrors": 2,
+      "normal_code": 0
+    },
+    {
+      "cell_id": 62247,
+      "kind": 234,
+      "old_mark": 2139,
+      "source_word_identical": true,
+      "every_integer_mirror_linking_identical": true,
+      "nonzero_mirrors": 0,
+      "normal_code": 0
+    },
+    {
+      "cell_id": 113765,
+      "kind": 241,
+      "old_mark": 87872,
+      "source_word_identical": true,
+      "every_integer_mirror_linking_identical": true,
+      "nonzero_mirrors": 2,
+      "normal_code": 0
+    }
+  ],
+  "five_delta_inputs": [
+    {
+      "delta": 0,
+      "candidate_count": 944935,
+      "nonzero_integer_windings": 4825
+    },
+    {
+      "delta": 1,
+      "candidate_count": 228887,
+      "nonzero_integer_windings": 4425
+    },
+    {
+      "delta": 2,
+      "candidate_count": 228887,
+      "nonzero_integer_windings": 4369
+    },
+    {
+      "delta": 3,
+      "candidate_count": 228887,
+      "nonzero_integer_windings": 4515
+    },
+    {
+      "delta": 4,
+      "candidate_count": 228887,
+      "nonzero_integer_windings": 4516
+    }
+  ],
+  "nonzero_marked_cells": 649818,
+  "checker_scope": "Independent exact assembly and frame/index audit. Geometry and full-lattice completeness remain supplied by the executed generating scripts, not inferred from this table check."
+}

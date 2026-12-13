@@ -1,0 +1,793 @@
+{
+  "verified_nonlocal_avoidance": true,
+  "scope": "Projected old fan versus complete old ordinary/long trace candidates; local normal thickening and global generation separate.",
+  "candidate_kind": "long",
+  "candidate_count": 95,
+  "radius": [
+    {
+      "ball": 0,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            1466703815,
+            5592049645,
+            7030385105,
+            4113607000,
+            7030385105,
+            5592049645,
+            0,
+            -1461350315,
+            -2080534595,
+            -2056803500,
+            -4949850510,
+            -4130699330
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -173667945,
+            0,
+            0,
+            793284390,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -396642195,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -190085360,
+            0,
+            0,
+            532992230,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -266496115,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 1,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            679418283,
+            4802970089,
+            6192305957,
+            3255761824,
+            6192305957,
+            4802970089,
+            0,
+            -1318932655,
+            -1789337371,
+            -1627880912,
+            -4402968586,
+            -3484037434
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -208691307,
+            0,
+            0,
+            782214594,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -391107297,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -160240164,
+            0,
+            0,
+            577349454,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -288674727,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -172835844,
+            0,
+            0,
+            616429494,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -308214747,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 2,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            1062739206,
+            5187780758,
+            6606434894,
+            3676858528,
+            6606434894,
+            5187780758,
+            0,
+            -1385028790,
+            -1945071022,
+            -1838429264,
+            -4661363872,
+            -3802751968
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -174951624,
+            0,
+            0,
+            770652348,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -385326174,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -186493818,
+            0,
+            0,
+            592900908,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -296450454,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -80879768,
+            0,
+            0,
+            668719688,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -334359844,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 3,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            2205617519,
+            6341907717,
+            7842778081,
+            4932223472,
+            7842778081,
+            6341907717,
+            0,
+            -1588902435,
+            -2392570503,
+            -2466111736,
+            -5450207578,
+            -4753005282
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -150692361,
+            0,
+            0,
+            813833082,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -406916541,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -122039952,
+            0,
+            0,
+            608562762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -304281381,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -29008992,
+            0,
+            0,
+            751529322,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -375764661,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 4,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            3176351055,
+            7275628025,
+            8822662085,
+            5965190080,
+            8822662085,
+            7275628025,
+            0,
+            -1754057995,
+            -2733240775,
+            -2982595040,
+            -6089421310,
+            -5521570030
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -105336645,
+            0,
+            0,
+            823161150,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -411580575,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -65436620,
+            0,
+            0,
+            693990550,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -346995275,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -110674380,
+            0,
+            0,
+            639311310,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -319655655,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 5,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            2452542324,
+            6575785172,
+            8080314476,
+            5188769032,
+            8080314476,
+            6575785172,
+            0,
+            -1634349220,
+            -2459876728,
+            -2594384516,
+            -5620437748,
+            -4941435952
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -134196516,
+            0,
+            0,
+            804409212,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -402204606,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -82343732,
+            0,
+            0,
+            681507212,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -340753606,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -48961952,
+            0,
+            0,
+            683493492,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -341746746,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 6,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            2573730365,
+            6707839655,
+            8212398435,
+            5320927800,
+            8212398435,
+            6707839655,
+            0,
+            -1666489465,
+            -2480019865,
+            -2660463900,
+            -5732378570,
+            -5041350190
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -126222375,
+            0,
+            0,
+            810632850,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -405316425,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -54053070,
+            0,
+            0,
+            674915550,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -337457775,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -125121740,
+            0,
+            0,
+            643140090,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -321570045,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 7,
+      "positive_radius_margins": [
+        {
+          "numerator": [
+            503811555,
+            1880407805,
+            2361276065,
+            1388344840,
+            2361276065,
+            1880407805,
+            0,
+            -490219375,
+            -699624415,
+            -694172420,
+            -1661651650,
+            -1390188430
+          ],
+          "denominator": 9
+        },
+        {
+          "numerator": [
+            -175159095,
+            0,
+            0,
+            791975070,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -395987535,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -84934380,
+            0,
+            0,
+            704065710,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -352032855,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "segment": [
+        0,
+        0
+      ],
+      "axis_tests": 3,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        0,
+        1
+      ],
+      "axis_tests": 4,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        1,
+        0
+      ],
+      "axis_tests": 4,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        1,
+        1
+      ],
+      "axis_tests": 5,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        2,
+        0
+      ],
+      "axis_tests": 6,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        2,
+        1
+      ],
+      "axis_tests": 4,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        3,
+        0
+      ],
+      "axis_tests": 3,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        3,
+        1
+      ],
+      "axis_tests": 4,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        4,
+        0
+      ],
+      "axis_tests": 7,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        4,
+        1
+      ],
+      "axis_tests": 1,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        5,
+        0
+      ],
+      "axis_tests": 4,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        5,
+        1
+      ],
+      "axis_tests": 5,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        6,
+        0
+      ],
+      "axis_tests": 6,
+      "boundary_incidence": []
+    },
+    {
+      "segment": [
+        6,
+        1
+      ],
+      "axis_tests": 6,
+      "boundary_incidence": []
+    }
+  ],
+  "bad": [],
+  "boundary_bad": [],
+  "identically_real_tests": [],
+  "fixed_rows": [
+    {
+      "root": 69,
+      "identically_containing_projected_fan": false,
+      "pairing": {
+        "numerator": [
+          -1,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "denominator": 1
+      }
+    },
+    {
+      "root": 83,
+      "identically_containing_projected_fan": true,
+      "pairing": {
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "denominator": 1
+      }
+    },
+    {
+      "root": 84,
+      "identically_containing_projected_fan": false,
+      "pairing": {
+        "numerator": [
+          -9,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          9,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        "denominator": 2
+      }
+    },
+    {
+      "root": 94,
+      "identically_containing_projected_fan": false,
+      "pairing": {
+        "numerator": [
+          9,
+          0,
+          0,
+          3,
+          0,
+          0,
+          -9,
+          0,
+          0,
+          -6,
+          0,
+          0
+        ],
+        "denominator": 2
+      }
+    }
+  ],
+  "detour_sectors": [
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ]
+  ],
+  "denominator_winding_ninth_power": -1,
+  "seconds": 9.053555727999992
+}

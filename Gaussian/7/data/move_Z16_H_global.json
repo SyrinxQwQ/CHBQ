@@ -1,0 +1,1 @@
+[{"square_index": 155, "Z_orbit": 11, "fixed_dimension": 1, "preserves_Lie_algebra": true, "commuting_contacts": [], "extensions": {"omitted_braids": {"tested": 1650, "failures": 0, "first": []}, "weierstrass": {"tested": 135, "failures": 0, "first": []}, "degree_f": {"tested": 135, "failures": 0, "first": []}}}]

@@ -1,0 +1,59 @@
+{
+  "tags": [
+    "a",
+    "b1",
+    "c1",
+    "d1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3",
+    "d3"
+  ],
+  "counts": {
+    "total": 32,
+    "square_zero": 15,
+    "rank6": 5,
+    "braid_a": 4,
+    "braid_c3": 3,
+    "cubic": 3,
+    "spider": 2
+  },
+  "Coxeter_candidates": [
+    {
+      "parameters": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "spider_order": 30,
+      "spider_power10_scalar": 3
+    },
+    {
+      "parameters": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "spider_order": 20,
+      "spider_power10_scalar": null
+    },
+    {
+      "parameters": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "spider_order": 30,
+      "spider_power10_scalar": 2
+    }
+  ],
+  "scope": "Finite Y333 relation search; no global geometric descent asserted."
+}

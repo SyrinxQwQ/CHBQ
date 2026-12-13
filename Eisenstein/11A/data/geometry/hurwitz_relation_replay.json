@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "fixed_source_words": 1772,
+  "source_slp_expansion_checked": true,
+  "initial_abs24_relations": 502,
+  "fast_relation_counts": [
+    247,
+    142,
+    145,
+    525
+  ],
+  "final_short40_subset": 569,
+  "no_search_rerun": true,
+  "no_global_involutions_used": true,
+  "scope": "Exact relation derivations only. The coloured-source, theta/common-central, and local completion arguments remain the geometric inputs.",
+  "seconds": 20.1762
+}

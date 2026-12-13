@@ -1,0 +1,32 @@
+{
+  "verified": true,
+  "prime": 101,
+  "homogeneous_integral_F": "-729000*x0**3 + 486000*x0**2*x1 + 3402000*x0**2*x2 - 24300*x0**2*x3 - 1701000*x0**2*x4 - 108000*x0*x1**2 - 1511996*x0*x1*x2 + 10799*x0*x1*x3 + 755991*x0*x1*x4 - 5292000*x0*x2**2 + 75591*x0*x2*x3 + 5291999*x0*x2*x4 - 270*x0*x3**2 - 37784*x0*x3*x4 - 1323000*x0*x4**2 + 8000*x1**3 + 168000*x1**2*x2 - 1200*x1**2*x3 - 84000*x1**2*x4 + 1176000*x1*x2**2 - 16794*x1*x2*x3 - 1175994*x1*x2*x4 + 60*x1*x3**2 + 8394*x1*x3*x4 + 294000*x1*x4**2 + 2744000*x2**3 - 58800*x2**2*x3 - 4116000*x2**2*x4 + 420*x2*x3**2 + 58794*x2*x3*x4 + 2058000*x2*x4**2 - x3**3 - 210*x3**2*x4 - 14700*x3*x4**2 - 343000*x4**3",
+  "macaulay_results": [
+    {
+      "degree": 8,
+      "matrix_shape": [
+        1050,
+        495
+      ],
+      "rank_mod_101": 487,
+      "quotient_hilbert_function": 8
+    },
+    {
+      "degree": 9,
+      "matrix_shape": [
+        1650,
+        715
+      ],
+      "rank_mod_101": 707,
+      "quotient_hilbert_function": 8
+    }
+  ],
+  "jacobian_ideal_generated_in_degree": 2,
+  "gotzmann_input": "H(8)=H(9)=8 and 8^{<8>}=8; hence H(d)=8 for d>=8 in characteristic101",
+  "characteristic_zero_upper_bound": "Each rational Macaulay rank is at least its characteristic101 rank, in every degree; hence projective length at most8",
+  "characteristic_zero_lower_bound": "Four exact A2 germs give four disjoint local Jacobian schemes of length2",
+  "entire_singular_scheme_length": 8,
+  "exactly_four_A2_singularities": true,
+  "seconds": 3.7315612190004686
+}

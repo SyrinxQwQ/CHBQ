@@ -1,0 +1,276 @@
+{
+  "verified": true,
+  "source": "Actual 34 certified node B12 paths on the marked genus-four/etale-C3 family, with literal Artin cochain transport.",
+  "field": "F4, omega=2",
+  "absolute_states": 6560,
+  "full_relative_states": 59040,
+  "relative_lifts_retained": 9,
+  "positive_arrows_over_absolute_states": 223040,
+  "positive_arrows_after_relative_pullback": 2007360,
+  "base_original_relative_index": 12477,
+  "base_absolute_index": 551,
+  "matrix_convention": "Column vectors; chronological arrows compose by left multiplication. Each matrix maps the source canonical parabolic-cohomology basis to the target basis.",
+  "binary_coefficient_meaning": "On the full relative stabilizer, Lambda^3 Prym6 is V20 tensor_F2 F4. Faithful scalar extension permits H1 elimination over F4 without selecting a real form separately at every relative lift.",
+  "node_checks": [
+    {
+      "node": 0,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 1,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 2,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 3,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 4,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 5,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 6,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 7,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 8,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 9,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 10,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 11,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 12,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 13,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 14,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 15,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 16,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 17,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 18,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 19,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 20,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 21,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 22,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 23,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 24,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 25,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 26,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 27,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 28,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 29,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 30,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 31,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 32,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    },
+    {
+      "node": 33,
+      "fixed_absolute_marks": 2186,
+      "inverse_checks": 6560,
+      "fixed_squares_checked": 2186,
+      "three_cycle_arrows_checked": 4374
+    }
+  ],
+  "all_18_caustic_fillings_verified": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "pencil_sphere_checked_at_every_absolute_state": true,
+  "seconds": 39.232683420181274
+}

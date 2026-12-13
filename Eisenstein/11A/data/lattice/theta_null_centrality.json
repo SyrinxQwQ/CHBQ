@@ -1,0 +1,349 @@
+{
+  "verified": true,
+  "scope": "Finite root-envelope and generic root-framed scalar facts; accompanying note proves local centrality and its scope.",
+  "irreducible_factor_facts": [
+    {
+      "L_rank": 1,
+      "root_line_count": 1,
+      "orthogonal_pair_count": 0,
+      "orthogonal_triple_count": 0,
+      "all_triple_Smith": [],
+      "maximum_primitive_orthogonal_normal_count": 1,
+      "L3_pair_completions": []
+    },
+    {
+      "L_rank": 2,
+      "root_line_count": 4,
+      "orthogonal_pair_count": 0,
+      "orthogonal_triple_count": 0,
+      "all_triple_Smith": [],
+      "maximum_primitive_orthogonal_normal_count": 1,
+      "L3_pair_completions": []
+    },
+    {
+      "L_rank": 3,
+      "root_line_count": 12,
+      "orthogonal_pair_count": 12,
+      "orthogonal_triple_count": 4,
+      "all_triple_Smith": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ]
+      ],
+      "maximum_primitive_orthogonal_normal_count": 2,
+      "L3_pair_completions": [
+        {
+          "normal_pair": [
+            0,
+            7
+          ],
+          "third_orthogonal_root": 10
+        },
+        {
+          "normal_pair": [
+            0,
+            10
+          ],
+          "third_orthogonal_root": 7
+        },
+        {
+          "normal_pair": [
+            1,
+            6
+          ],
+          "third_orthogonal_root": 9
+        },
+        {
+          "normal_pair": [
+            1,
+            9
+          ],
+          "third_orthogonal_root": 6
+        },
+        {
+          "normal_pair": [
+            2,
+            5
+          ],
+          "third_orthogonal_root": 8
+        },
+        {
+          "normal_pair": [
+            2,
+            8
+          ],
+          "third_orthogonal_root": 5
+        },
+        {
+          "normal_pair": [
+            3,
+            4
+          ],
+          "third_orthogonal_root": 11
+        },
+        {
+          "normal_pair": [
+            3,
+            11
+          ],
+          "third_orthogonal_root": 4
+        },
+        {
+          "normal_pair": [
+            4,
+            11
+          ],
+          "third_orthogonal_root": 3
+        },
+        {
+          "normal_pair": [
+            5,
+            8
+          ],
+          "third_orthogonal_root": 2
+        },
+        {
+          "normal_pair": [
+            6,
+            9
+          ],
+          "third_orthogonal_root": 1
+        },
+        {
+          "normal_pair": [
+            7,
+            10
+          ],
+          "third_orthogonal_root": 0
+        }
+      ]
+    },
+    {
+      "L_rank": 4,
+      "root_line_count": 40,
+      "orthogonal_pair_count": 240,
+      "orthogonal_triple_count": 160,
+      "all_triple_Smith": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ]
+      ],
+      "maximum_primitive_orthogonal_normal_count": 2,
+      "L3_pair_completions": []
+    }
+  ],
+  "all_rank5_root_partitions": [
+    {
+      "factors": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "maximum_primitive_marked_normals": 5
+    },
+    {
+      "factors": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "maximum_primitive_marked_normals": 4
+    },
+    {
+      "factors": [
+        1,
+        1,
+        3
+      ],
+      "maximum_primitive_marked_normals": 4
+    },
+    {
+      "factors": [
+        1,
+        2,
+        2
+      ],
+      "maximum_primitive_marked_normals": 3
+    },
+    {
+      "factors": [
+        1,
+        4
+      ],
+      "maximum_primitive_marked_normals": 3
+    },
+    {
+      "factors": [
+        2,
+        3
+      ],
+      "maximum_primitive_marked_normals": 3
+    }
+  ],
+  "only_primitive_four_normal_rank5_types": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      3
+    ]
+  ],
+  "root_free_saturation_audit": [
+    {
+      "factors": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "three_discriminant_weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "nonzero_isotropic_vector_count": 80,
+      "all_isotropic_minimum_weights": [
+        3
+      ],
+      "all_nontrivial_three_glue_introduces_a_root": true,
+      "two_part": "absent"
+    },
+    {
+      "factors": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "three_discriminant_weights": [
+        1,
+        1,
+        1
+      ],
+      "nonzero_isotropic_vector_count": 8,
+      "all_isotropic_minimum_weights": [
+        3
+      ],
+      "all_nontrivial_three_glue_introduces_a_root": true,
+      "two_part": "one anisotropic D4 discriminant; no isotropic two-glue"
+    },
+    {
+      "factors": [
+        1,
+        1,
+        3
+      ],
+      "three_discriminant_weights": [
+        1,
+        1,
+        2
+      ],
+      "nonzero_isotropic_vector_count": 8,
+      "all_isotropic_minimum_weights": [
+        3
+      ],
+      "all_nontrivial_three_glue_introduces_a_root": true,
+      "two_part": "absent"
+    }
+  ],
+  "L2_plus_three_L1_Coxeter_centralizer_order": 16,
+  "L3_plus_two_L1_Coxeter_centralizer_order": 16,
+  "both_Coxeter_centralizers_equal_four_normal_T4": true,
+  "L2_normal_perpendicular_primitive_vector": [
+    [
+      -1,
+      0
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "L2_fixed_normal_integral_eigenvalues": [
+    {
+      "perpendicular_eigenvalue": [
+        1,
+        0
+      ],
+      "integral": true,
+      "discriminant_action_equals_same_scalar": true
+    },
+    {
+      "perpendicular_eigenvalue": [
+        0,
+        1
+      ],
+      "integral": true,
+      "discriminant_action_equals_same_scalar": true
+    },
+    {
+      "perpendicular_eigenvalue": [
+        -1,
+        -1
+      ],
+      "integral": true,
+      "discriminant_action_equals_same_scalar": true
+    },
+    {
+      "perpendicular_eigenvalue": [
+        -1,
+        0
+      ],
+      "integral": false,
+      "discriminant_action_equals_same_scalar": false
+    },
+    {
+      "perpendicular_eigenvalue": [
+        0,
+        -1
+      ],
+      "integral": false,
+      "discriminant_action_equals_same_scalar": false
+    },
+    {
+      "perpendicular_eigenvalue": [
+        1,
+        1
+      ],
+      "integral": false,
+      "discriminant_action_equals_same_scalar": false
+    }
+  ],
+  "norm6_mirror_trace_types": [
+    "L2+3L1"
+  ],
+  "norm6_excluded_types": {
+    "5L1": "orthogonal norm3 root gives norm ratio2, impossible in Q(omega)",
+    "L3+2L1": "the two marked L1 in L3 complete to an orthogonal norm3 root, giving the same impossible ratio2"
+  },
+  "generic_extra_scalar_return": "Only the existing scalar mu3 survives root framing and discriminant gluing; it acts trivially on cubed normal coordinates.",
+  "local_centrality_target": "T4 generated by the four physical normal involutions; nontrace pure local loops have trivial image."
+}

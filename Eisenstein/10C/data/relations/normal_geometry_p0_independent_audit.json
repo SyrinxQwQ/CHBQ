@@ -1,0 +1,44 @@
+{
+  "verified": true,
+  "ordinary_standard_roots": 14,
+  "fan_checks": [
+    {
+      "name": "central_word_fan_exact",
+      "fixed_ordinary_mirrors": 2,
+      "outside_and_boundary_obstructions": 0
+    },
+    {
+      "name": "spider_fan_exact",
+      "fixed_ordinary_mirrors": 4,
+      "outside_and_boundary_obstructions": 0
+    }
+  ],
+  "rank2_transports": [
+    {
+      "name": "intrinsic_fourteen_recovery_transport",
+      "steps": 22,
+      "ordinary_local_root_occurrences": 88,
+      "blocked_sides": 0
+    },
+    {
+      "name": "intrinsic_fourteen_recovery_s_transport",
+      "steps": 12,
+      "ordinary_local_root_occurrences": 48,
+      "blocked_sides": 0
+    },
+    {
+      "name": "marked_kernel_seed12_transport",
+      "steps": 88,
+      "ordinary_local_root_occurrences": 352,
+      "blocked_sides": 0
+    }
+  ],
+  "ordinary_local_root_occurrences_total": 488,
+  "Fermat_transport_cones": 24,
+  "Fermat_special_hits": 0,
+  "c3_t3_local_plane_ordinary": true,
+  "all_trace_standard_Artin_relations": 91,
+  "TC_special_onefold_or_square_relations_used": 0,
+  "interpretation": "All geometric relations used to obtain the ten/fourteen simple subgroup and the twelve based membership words already hold before imposing any special meridian relation. The no-special TC generation proof then gives Q0=G. Its actual framed central extension P0 still requires the separate upper-bound and global lower-bound arguments.",
+  "scope": "Independent scope and divisibility audit of completed certificates; does not claim to regenerate their root enumerations or prove the final4.G lower bound."
+}

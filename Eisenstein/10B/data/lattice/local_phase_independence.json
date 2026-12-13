@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "simultaneous_root_factors": "L4 containing selected L1, orthogonal to L4 containing selected L2",
+  "all_matrices_are_actual_Allcock_integral_isometries": true,
+  "compensated_isometries_fix_M_pointwise": true,
+  "compensated_isometries_commute": true,
+  "h_minus_on_tangent_L1_factor": "-Id",
+  "h_minus_on_tangent_L2_factor": "Id",
+  "h_omega_on_tangent_L1_factor": "Id",
+  "h_omega_on_tangent_L2_factor": "omega Id",
+  "both_h_words_on_common_perpendicular": "Id",
+  "common_perpendicular_real_dimension": 12,
+  "scope": "Exact simultaneous-factor check. The general nonprimitive-root-lattice case follows because the same words are products of actual ambient root reflections, without any lattice direct-sum extension assumption."
+}

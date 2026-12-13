@@ -1,0 +1,433 @@
+{
+  "all_passed": true,
+  "elapsed_seconds": 4.743,
+  "orthogonal_Cech_flag": {
+    "rank": 6,
+    "labels": [
+      "z2",
+      "z3",
+      "f1",
+      "d1",
+      "d2",
+      "d3"
+    ],
+    "all_commute": true,
+    "subset_products": [
+      {
+        "mask": 0,
+        "identity": true,
+        "swap": 0
+      },
+      {
+        "mask": 1,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 2,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 3,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 4,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 5,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 6,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 7,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 8,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 9,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 10,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 11,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 12,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 13,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 14,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 15,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 16,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 17,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 18,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 19,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 20,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 21,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 22,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 23,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 24,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 25,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 26,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 27,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 28,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 29,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 30,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 31,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 32,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 33,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 34,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 35,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 36,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 37,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 38,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 39,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 40,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 41,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 42,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 43,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 44,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 45,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 46,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 47,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 48,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 49,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 50,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 51,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 52,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 53,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 54,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 55,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 56,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 57,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 58,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 59,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 60,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 61,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 62,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 63,
+        "identity": false,
+        "swap": 0
+      }
+    ]
+  },
+  "mixed_flag_independent_normals": {
+    "rank": 4,
+    "labels": [
+      "z2",
+      "z3",
+      "d2",
+      "f1"
+    ],
+    "all_commute": true,
+    "subset_products": [
+      {
+        "mask": 0,
+        "identity": true,
+        "swap": 0
+      },
+      {
+        "mask": 1,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 2,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 3,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 4,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 5,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 6,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 7,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 8,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 9,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 10,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 11,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 12,
+        "identity": false,
+        "swap": 0
+      },
+      {
+        "mask": 13,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 14,
+        "identity": false,
+        "swap": 1
+      },
+      {
+        "mask": 15,
+        "identity": false,
+        "swap": 0
+      }
+    ]
+  },
+  "three_local_S3_reflections_are_distinct": true,
+  "all_three_S3_pair_orders": 3,
+  "scope": "Finite support for the conditional Cech lemma only. No actual pair intertwiners or geometric cover are inferred."
+}

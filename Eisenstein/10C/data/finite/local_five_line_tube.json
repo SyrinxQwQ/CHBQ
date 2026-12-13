@@ -1,0 +1,1081 @@
+{
+  "G4_order": 24,
+  "G25_order": 648,
+  "G4_normalizer_order": 6,
+  "G25_normalizer_order": 54,
+  "actual_normal_family_matching": {
+    "B1_B2_B3_ambient_lifts": [
+      [
+        {
+          "normal_index": 1,
+          "normal_unit": [
+            1,
+            0
+          ]
+        },
+        {
+          "normal_index": 1,
+          "normal_unit": [
+            0,
+            1
+          ]
+        },
+        {
+          "normal_index": 1,
+          "normal_unit": [
+            -1,
+            -1
+          ]
+        }
+      ],
+      [
+        {
+          "normal_index": 2,
+          "normal_unit": [
+            1,
+            0
+          ]
+        },
+        {
+          "normal_index": 2,
+          "normal_unit": [
+            0,
+            1
+          ]
+        },
+        {
+          "normal_index": 2,
+          "normal_unit": [
+            -1,
+            -1
+          ]
+        }
+      ],
+      [
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            1,
+            0
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            0,
+            1
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            -1,
+            -1
+          ]
+        }
+      ]
+    ],
+    "three_plane_diagonal_lifts": [
+      [
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            1,
+            0
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            0,
+            1
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            -1,
+            -1
+          ]
+        }
+      ],
+      [
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            1,
+            0
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            0,
+            1
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            -1,
+            -1
+          ]
+        }
+      ],
+      [
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            1,
+            0
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            0,
+            1
+          ]
+        },
+        {
+          "normal_index": 5,
+          "normal_unit": [
+            -1,
+            -1
+          ]
+        }
+      ]
+    ],
+    "normal_indices_in_arm_order": [
+      1,
+      2,
+      5
+    ],
+    "fan_denominator_winding": -1,
+    "resulting_three_normal_windings": [
+      1,
+      1,
+      1
+    ]
+  },
+  "five_plane_reflection_group_order": 18,
+  "five_plane_polynomial": "X*Y*(Y^3-X^3)",
+  "G4_Eisenstein_generators": [
+    [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ]
+  ],
+  "G25_Eisenstein_generators": [
+    [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ]
+  ],
+  "normalizer_generators": [
+    [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ]
+  ],
+  "mirror_plane_basis": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  ],
+  "mirror_plane_restrictions": [
+    [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ]
+  ],
+  "positive_braid_proofs": {
+    "z3_equals_a2_v": {
+      "source": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "target": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "moves": [
+        {
+          "at": 1,
+          "kind": "braid3"
+        }
+      ]
+    },
+    "a_commutes_v": {
+      "source": [
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "target": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "moves": [
+        {
+          "at": 0,
+          "kind": "braid3"
+        },
+        {
+          "at": 2,
+          "kind": "braid3"
+        }
+      ]
+    },
+    "z4_equals_a2_vcvc": {
+      "source": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        1,
+        1,
+        2,
+        3
+      ],
+      "moves": [
+        {
+          "at": 2,
+          "kind": "commute"
+        },
+        {
+          "at": 3,
+          "kind": "braid3"
+        },
+        {
+          "at": 1,
+          "kind": "braid3"
+        },
+        {
+          "at": 5,
+          "kind": "braid3"
+        },
+        {
+          "at": 4,
+          "kind": "commute"
+        },
+        {
+          "at": 7,
+          "kind": "commute"
+        },
+        {
+          "at": 5,
+          "kind": "braid3"
+        }
+      ]
+    },
+    "B2_braid": {
+      "source": [
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        1,
+        1,
+        2,
+        3
+      ],
+      "target": [
+        3,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      "moves": [
+        {
+          "at": 3,
+          "kind": "braid3"
+        },
+        {
+          "at": 2,
+          "kind": "commute"
+        },
+        {
+          "at": 1,
+          "kind": "commute"
+        },
+        {
+          "at": 5,
+          "kind": "commute"
+        },
+        {
+          "at": 6,
+          "kind": "commute"
+        },
+        {
+          "at": 3,
+          "kind": "braid3"
+        },
+        {
+          "at": 2,
+          "kind": "braid3"
+        },
+        {
+          "at": 0,
+          "kind": "braid3"
+        },
+        {
+          "at": 2,
+          "kind": "commute"
+        },
+        {
+          "at": 7,
+          "kind": "braid3"
+        },
+        {
+          "at": 5,
+          "kind": "braid3"
+        },
+        {
+          "at": 7,
+          "kind": "commute"
+        },
+        {
+          "at": 4,
+          "kind": "braid3"
+        },
+        {
+          "at": 3,
+          "kind": "commute"
+        },
+        {
+          "at": 6,
+          "kind": "commute"
+        },
+        {
+          "at": 4,
+          "kind": "braid3"
+        }
+      ]
+    }
+  },
+  "exact_braid_words": {
+    "v": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "z3": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "z4": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3
+    ],
+    "long_full_meridian": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      -1,
+      -1,
+      -1
+    ],
+    "long_full_equivalent": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "five_plane_scalar": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "reflection_square_local_order": 288,
+  "normal_cube_order": 8,
+  "normal_centralizer_order": 16,
+  "normal_diagonal_quotient_order": 8,
+  "small_permutations": {
+    "a": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "b": [
+      0,
+      2,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "c": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "p": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      4,
+      6,
+      7,
+      8
+    ],
+    "q": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      5,
+      7,
+      8
+    ],
+    "r": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      7
+    ]
+  },
+  "normal_bits_order": [
+    "nu1",
+    "nu2",
+    "nu3"
+  ],
+  "long_full_meridian_bits": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "relative_f_bits": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "ambient_f_bits": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "normal_frame_difference": [
+    1,
+    1,
+    1
+  ],
+  "quotient_centre_f123_f213": {
+    "M_B1": [
+      1,
+      0
+    ],
+    "M_B2": [
+      0,
+      1
+    ],
+    "M_B3": [
+      1,
+      1
+    ],
+    "Delta1": [
+      1,
+      0
+    ],
+    "Delta2": [
+      0,
+      1
+    ],
+    "Delta3": [
+      1,
+      1
+    ]
+  },
+  "arm_actions_on_quotient_centre": {
+    "(12)": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "(23)": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "(123)": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "scalar_isotropy_extension_order": 2592,
+  "scalar_isotropy_centralizer_order": 144,
+  "scalar_isotropy_diagonal_quotient_order": 72,
+  "fan_word_order_after_squares": 18,
+  "warning": "The ambient square quotient imposes b^2=1 as well as a^2=c^2=1, hence v=1. Merely imposing v^2=1 in the tube presentation would give the wrong C2 x D8 quotient.",
+  "scope": "Exact finite local calculation. Identification of the actual based fan paths is input from the separate exact geometric fan certificate; no complete global finite presentation is asserted.",
+  "sources": [
+    "https://webusers.imj-prg.fr/~michel.broue/brmaro.pdf"
+  ],
+  "seconds": 0.13157978799972625
+}

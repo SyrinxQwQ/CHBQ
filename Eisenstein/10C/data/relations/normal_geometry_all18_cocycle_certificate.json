@@ -1,0 +1,318 @@
+{
+  "verified": true,
+  "scope": "Actual geometric A-valued defects of all 18 global source relations, with no canonical finite-inertia assumption. Source kinds230..245 are nonlocal1..16, kind246 projective80, kind247 PGL48.",
+  "table_shape": [
+    18,
+    177144
+  ],
+  "table_dtype": "uint8",
+  "mark_order": "Original states in relative11_model.npz; to read TC-renumbered mark0 use old27050 and vice versa. All other marks are unchanged.",
+  "normal_bit_order": "code a+2b represents a*z1+b*z2; z1=nu1, z2=nu2, nu3=z1+z2 after killing111.",
+  "source_execution": "Words are executed in reverse with positive left-deck meridians raw^-1.",
+  "refined_gauge": "roots/normal_geometry_common_gauge.json",
+  "all_tables_S3_equivariant": true,
+  "all18": [
+    {
+      "source_kind": 230,
+      "name": "nonlocal_1",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9941,
+      "table_distribution": {
+        "0": 142200,
+        "1": 11648,
+        "2": 11648,
+        "3": 11648
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 231,
+      "name": "nonlocal_2",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9368,
+      "table_distribution": {
+        "0": 142944,
+        "1": 11400,
+        "2": 11400,
+        "3": 11400
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 232,
+      "name": "nonlocal_3",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9676,
+      "table_distribution": {
+        "0": 142062,
+        "1": 11694,
+        "2": 11694,
+        "3": 11694
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 233,
+      "name": "nonlocal_4",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9865,
+      "table_distribution": {
+        "0": 141234,
+        "1": 11970,
+        "2": 11970,
+        "3": 11970
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 234,
+      "name": "nonlocal_5",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9402,
+      "table_distribution": {
+        "0": 142374,
+        "1": 11590,
+        "2": 11590,
+        "3": 11590
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 235,
+      "name": "nonlocal_6",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 10376,
+      "table_distribution": {
+        "0": 139140,
+        "1": 12668,
+        "2": 12668,
+        "3": 12668
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 236,
+      "name": "nonlocal_7",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 10413,
+      "table_distribution": {
+        "0": 138756,
+        "1": 12796,
+        "2": 12796,
+        "3": 12796
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 237,
+      "name": "nonlocal_8",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9713,
+      "table_distribution": {
+        "0": 141558,
+        "1": 11862,
+        "2": 11862,
+        "3": 11862
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 238,
+      "name": "nonlocal_9",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 10403,
+      "table_distribution": {
+        "0": 139584,
+        "1": 12520,
+        "2": 12520,
+        "3": 12520
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 239,
+      "name": "nonlocal_10",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9369,
+      "table_distribution": {
+        "0": 142266,
+        "1": 11626,
+        "2": 11626,
+        "3": 11626
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 240,
+      "name": "nonlocal_11",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9075,
+      "table_distribution": {
+        "0": 143718,
+        "1": 11142,
+        "2": 11142,
+        "3": 11142
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 241,
+      "name": "nonlocal_12",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 10192,
+      "table_distribution": {
+        "0": 140310,
+        "1": 12278,
+        "2": 12278,
+        "3": 12278
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 242,
+      "name": "nonlocal_13",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9634,
+      "table_distribution": {
+        "0": 141708,
+        "1": 11812,
+        "2": 11812,
+        "3": 11812
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 243,
+      "name": "nonlocal_14",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9668,
+      "table_distribution": {
+        "0": 141936,
+        "1": 11736,
+        "2": 11736,
+        "3": 11736
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 244,
+      "name": "nonlocal_15",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9542,
+      "table_distribution": {
+        "0": 142476,
+        "1": 11556,
+        "2": 11556,
+        "3": 11556
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 245,
+      "name": "nonlocal_16",
+      "short_candidate_lines": 69266,
+      "short_radius": "3/16",
+      "total_nonzero_integer_mirror_linking": 9351,
+      "table_distribution": {
+        "0": 143748,
+        "1": 11132,
+        "2": 11132,
+        "3": 11132
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 246,
+      "name": "projective80",
+      "short_candidate_lines": 2565,
+      "short_radius": "1/64",
+      "total_nonzero_integer_mirror_linking": 13268,
+      "table_distribution": {
+        "0": 134136,
+        "1": 14336,
+        "2": 14336,
+        "3": 14336
+      },
+      "S3_equivariance": true
+    },
+    {
+      "source_kind": 247,
+      "name": "PGL48",
+      "short_candidate_lines": 2565,
+      "short_radius": "1/64",
+      "total_nonzero_integer_mirror_linking": 10447,
+      "table_distribution": {
+        "0": 138624,
+        "1": 12840,
+        "2": 12840,
+        "3": 12840
+      },
+      "S3_equivariance": true
+    }
+  ],
+  "independent_full68_checks": [
+    {
+      "cell_id": 485,
+      "source_kind": 230,
+      "old_mark": 27050,
+      "all_mirror_integer_windings_equal": true,
+      "nonzero_mirrors": 0,
+      "normal_A_code": 0
+    },
+    {
+      "cell_id": 497,
+      "source_kind": 231,
+      "old_mark": 27050,
+      "all_mirror_integer_windings_equal": true,
+      "nonzero_mirrors": 0,
+      "normal_A_code": 0
+    },
+    {
+      "cell_id": 510,
+      "source_kind": 232,
+      "old_mark": 27050,
+      "all_mirror_integer_windings_equal": true,
+      "nonzero_mirrors": 0,
+      "normal_A_code": 0
+    },
+    {
+      "cell_id": 59355,
+      "source_kind": 230,
+      "old_mark": 52813,
+      "all_mirror_integer_windings_equal": true,
+      "nonzero_mirrors": 2,
+      "normal_A_code": 0
+    },
+    {
+      "cell_id": 62247,
+      "source_kind": 234,
+      "old_mark": 2139,
+      "all_mirror_integer_windings_equal": true,
+      "nonzero_mirrors": 0,
+      "normal_A_code": 0
+    },
+    {
+      "cell_id": 113765,
+      "source_kind": 241,
+      "old_mark": 87872,
+      "all_mirror_integer_windings_equal": true,
+      "nonzero_mirrors": 2,
+      "normal_A_code": 0
+    }
+  ]
+}

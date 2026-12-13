@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "fixed_braid_normals": [
+    "f1",
+    "e1"
+  ],
+  "K_generator_indices_one_based": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    10,
+    11
+  ],
+  "retained_normal": "f2",
+  "extra_generator": "e2",
+  "all_generators_centralize_f1_and_e1": true,
+  "basepoint_stabilizer": "K = C_G(f2,f1,e1)",
+  "basepoint_orbit_length": 1080,
+  "known_K_order": 9170703360,
+  "generated_order": 9904359628800,
+  "full_braid_centralizer_order": 9904359628800,
+  "equality": true,
+  "scope": "Finite subgroup generation, separate from geometric source generation."
+}

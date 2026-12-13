@@ -1,0 +1,1924 @@
+{
+  "nodes": [
+    [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ]
+  ],
+  "node_labels": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "code_definition": "a in F3^6, sum(a)=0; c_i=a dot p_i; 81 distinct evaluations",
+  "code_weight_enumerator": {
+    "0": 1,
+    "6": 60,
+    "9": 20
+  },
+  "weight_six_supports": [
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        16,
+        -16,
+        -16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        -16,
+        -16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          1,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        1,
+        2,
+        6,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          1,
+          6,
+          8
+        ],
+        [
+          0,
+          2,
+          6,
+          9
+        ],
+        [
+          1,
+          2,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          1,
+          6,
+          8
+        ],
+        [
+          0,
+          3,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          1,
+          5,
+          7
+        ],
+        [
+          0,
+          3,
+          5,
+          9
+        ],
+        [
+          1,
+          3,
+          7,
+          9
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        16,
+        16,
+        -16,
+        -16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          1,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          6,
+          8
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          3,
+          4,
+          8
+        ],
+        [
+          2,
+          3,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          2,
+          6,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          9
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        -16,
+        -16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          6,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          9
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        2,
+        5,
+        7,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        16,
+        16,
+        16,
+        16,
+        -16,
+        -16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        16,
+        16,
+        -16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          0,
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          3,
+          5,
+          9
+        ],
+        [
+          4,
+          5,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "support": [
+        0,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        16,
+        -16,
+        -16,
+        16,
+        -16,
+        -16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "support": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          1,
+          3,
+          7,
+          9
+        ],
+        [
+          2,
+          3,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "support": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        16,
+        16,
+        -16,
+        -16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        16,
+        16,
+        16,
+        16,
+        -16,
+        -16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          7,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          9
+        ]
+      ]
+    },
+    {
+      "support": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        -16,
+        -16,
+        -16,
+        -16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        16,
+        16,
+        -16,
+        -16,
+        -16,
+        -16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 5,
+      "five_point_minors": [
+        16,
+        16,
+        -16,
+        -16,
+        16,
+        16
+      ],
+      "general_position": true,
+      "contained_plane_node_sets": []
+    },
+    {
+      "support": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "edge_labels": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          7,
+          8
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "support": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "edge_labels": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "rank_over_Q": 4,
+      "five_point_minors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "general_position": false,
+      "contained_plane_node_sets": [
+        [
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  ],
+  "plane_node_sets": [
+    [
+      0,
+      1,
+      5,
+      7
+    ],
+    [
+      0,
+      1,
+      6,
+      8
+    ],
+    [
+      0,
+      2,
+      4,
+      7
+    ],
+    [
+      0,
+      2,
+      6,
+      9
+    ],
+    [
+      0,
+      3,
+      4,
+      8
+    ],
+    [
+      0,
+      3,
+      5,
+      9
+    ],
+    [
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      1,
+      2,
+      8,
+      9
+    ],
+    [
+      1,
+      3,
+      4,
+      6
+    ],
+    [
+      1,
+      3,
+      7,
+      9
+    ],
+    [
+      2,
+      3,
+      5,
+      6
+    ],
+    [
+      2,
+      3,
+      7,
+      8
+    ],
+    [
+      4,
+      5,
+      8,
+      9
+    ],
+    [
+      4,
+      6,
+      7,
+      9
+    ],
+    [
+      5,
+      6,
+      7,
+      8
+    ]
+  ],
+  "general_position_hexads": 15,
+  "defect_two_hexads": 15,
+  "scope": "This identifies the two geometric classes in the standard Segre model. An arbitrary lattice-code identification still requires its mod-theta radical/H3 marking to choose between them."
+}

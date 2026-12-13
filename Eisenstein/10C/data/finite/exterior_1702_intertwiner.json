@@ -1,0 +1,93 @@
+{
+  "verified": true,
+  "source27_basis": "The minuscule weight basis in e6_finite_model.py; source A,B are X27^-1 BAR(ATLAS A,B) X27 using the certified Frobenius alignment.",
+  "triples_order": "itertools.combinations(range(27),3), lexicographic",
+  "highest_dimension": 2274,
+  "radical_dimension": 572,
+  "quotient_dimension": 1702,
+  "fingerprint_words": [
+    [
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "fingerprint_kernel_dimensions": [
+    1,
+    1
+  ],
+  "synchronous_basis_dimension": 1702,
+  "synchronous_dependence_checks": 1703,
+  "full2274_submodule_invariant_under_A_and_B": true,
+  "full_A_and_B_intertwining": true,
+  "literal_Hermitian_form_equals_Atlas_J": true,
+  "all42_glue_vector_pairings_exact": true,
+  "AB_glue_order": [
+    "U1",
+    "U2",
+    "Z=M J^-1 V1^t"
+  ],
+  "seed12_glue_order": [
+    "U1",
+    "U2",
+    "Z=M J^-1 V1^t"
+  ],
+  "seed12_labels": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    16
+  ],
+  "seed12_generators27": "Actual recovery words in k4_fourteen_generators.npz tuple0, in the same minuscule basis as A27/B27. No further conjugation or Frobenius is required.",
+  "central_corner_rows": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "seconds": 10.186786936999852,
+  "scope": "An exact module/lift certificate for accelerating finite Schur-cover word evaluation. It asserts no new geometric descent by itself."
+}

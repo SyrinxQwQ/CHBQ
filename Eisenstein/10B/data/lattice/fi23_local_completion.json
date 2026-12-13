@@ -1,0 +1,776 @@
+{
+  "verified": true,
+  "scope": "Local finite Coxeter normalized-component maps only; no global pi1 injection or generation asserted.",
+  "generic_rank4_placements": [
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        4
+      ],
+      "normal_factor_assignment": [
+        0,
+        0
+      ],
+      "ambient_order": 120,
+      "H_order": 12,
+      "C_order": 2,
+      "Z_order": 2,
+      "effective_order": 1,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        3,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 48,
+      "H_order": 12,
+      "C_order": 2,
+      "Z_order": 2,
+      "effective_order": 1,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        2,
+        2
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 36,
+      "H_order": 12,
+      "C_order": 2,
+      "Z_order": 2,
+      "effective_order": 1,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        2,
+        2
+      ],
+      "normal_factor_assignment": [
+        1,
+        0
+      ],
+      "ambient_order": 36,
+      "H_order": 12,
+      "C_order": 2,
+      "Z_order": 2,
+      "effective_order": 1,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        2,
+        1,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 24,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        2,
+        1,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        2
+      ],
+      "ambient_order": 24,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    }
+  ],
+  "other_rank3_rank5_placements": [
+    {
+      "root_rank": 3,
+      "ambient_L_factors": [
+        2,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 12,
+      "H_order": 12,
+      "C_order": 2,
+      "Z_order": 2,
+      "effective_order": 1,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        4,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        0
+      ],
+      "ambient_order": 240,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        4,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 240,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        3,
+        2
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 144,
+      "H_order": 12,
+      "C_order": 2,
+      "Z_order": 2,
+      "effective_order": 1,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        3,
+        2
+      ],
+      "normal_factor_assignment": [
+        1,
+        0
+      ],
+      "ambient_order": 144,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        3,
+        1,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 96,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        3,
+        1,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        2
+      ],
+      "ambient_order": 96,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 72,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        2
+      ],
+      "ambient_order": 72,
+      "H_order": 12,
+      "C_order": 12,
+      "Z_order": 2,
+      "effective_order": 6,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment": [
+        1,
+        0
+      ],
+      "ambient_order": 72,
+      "H_order": 12,
+      "C_order": 4,
+      "Z_order": 2,
+      "effective_order": 2,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment": [
+        1,
+        2
+      ],
+      "ambient_order": 72,
+      "H_order": 12,
+      "C_order": 12,
+      "Z_order": 2,
+      "effective_order": 6,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        1
+      ],
+      "ambient_order": 48,
+      "H_order": 12,
+      "C_order": 8,
+      "Z_order": 2,
+      "effective_order": 4,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        2
+      ],
+      "ambient_order": 48,
+      "H_order": 12,
+      "C_order": 8,
+      "Z_order": 2,
+      "effective_order": 4,
+      "N_equals_HC": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment": [
+        0,
+        3
+      ],
+      "ambient_order": 48,
+      "H_order": 12,
+      "C_order": 8,
+      "Z_order": 2,
+      "effective_order": 4,
+      "N_equals_HC": true
+    }
+  ],
+  "nested_rank4_rank5_placements": [
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        2,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        1,
+        2
+      ],
+      "ambient_order": 24,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 4,
+      "ambient_L_factors": [
+        2,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        2,
+        1
+      ],
+      "ambient_order": 24,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        4,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        0,
+        1
+      ],
+      "ambient_order": 240,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        4,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        1,
+        0
+      ],
+      "ambient_order": 240,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        3,
+        2
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        1,
+        0,
+        0
+      ],
+      "ambient_order": 144,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        3,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        1,
+        2
+      ],
+      "ambient_order": 96,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        3,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        2,
+        1
+      ],
+      "ambient_order": 96,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        1,
+        2
+      ],
+      "ambient_order": 72,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        2,
+        1
+      ],
+      "ambient_order": 72,
+      "C0_order": 12,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 6,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        1,
+        0,
+        2
+      ],
+      "ambient_order": 72,
+      "C0_order": 4,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 2,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        2,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        1,
+        2,
+        0
+      ],
+      "ambient_order": 72,
+      "C0_order": 12,
+      "C1_order": 4,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 6,
+      "intermediate_nine_tube_order": 2,
+      "old_nine_effective_order": 1,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        1,
+        2
+      ],
+      "ambient_order": 48,
+      "C0_order": 8,
+      "C1_order": 8,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 4,
+      "intermediate_nine_tube_order": 4,
+      "old_nine_effective_order": 2,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        1,
+        3
+      ],
+      "ambient_order": 48,
+      "C0_order": 8,
+      "C1_order": 8,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 4,
+      "intermediate_nine_tube_order": 4,
+      "old_nine_effective_order": 2,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        2,
+        1
+      ],
+      "ambient_order": 48,
+      "C0_order": 8,
+      "C1_order": 8,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 4,
+      "intermediate_nine_tube_order": 4,
+      "old_nine_effective_order": 2,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        2,
+        3
+      ],
+      "ambient_order": 48,
+      "C0_order": 8,
+      "C1_order": 8,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 4,
+      "intermediate_nine_tube_order": 4,
+      "old_nine_effective_order": 2,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        3,
+        1
+      ],
+      "ambient_order": 48,
+      "C0_order": 8,
+      "C1_order": 8,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 4,
+      "intermediate_nine_tube_order": 4,
+      "old_nine_effective_order": 2,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    },
+    {
+      "root_rank": 5,
+      "ambient_L_factors": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "normal_factor_assignment_S3_oldC2_newC2": [
+        0,
+        3,
+        2
+      ],
+      "ambient_order": 48,
+      "C0_order": 8,
+      "C1_order": 8,
+      "Z0_order": 2,
+      "Z1_order": 4,
+      "new_ten_effective_order": 4,
+      "intermediate_nine_tube_order": 4,
+      "old_nine_effective_order": 2,
+      "intermediate_injects_locally": true,
+      "old_effective_map_not_induced": true,
+      "ordered_normalizer_intersection_equals_H0_C1": true
+    }
+  ],
+  "general_nested_identity": "C_W(H1)/Z(H0) embeds into C_W(H0)/Z(H0); its kernel over C_W(H1)/Z(H1) is the new normal C2.",
+  "seconds": 0.0314226550000285
+}

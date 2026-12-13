@@ -1,0 +1,13 @@
+Qprogress 100 t 0.93511 failures 0,48,0,0
+Qprogress 200 t 0.966372 failures 0,99,0,0
+Qprogress 300 t 0.986861 failures 0,145,0,0
+Qprogress 400 t 0.248149 failures 0,196,0,0
+Qprogress 500 t 0.616683 failures 0,242,0,0
+PASS Qwall 6 braid 570 segments 529 failures 0,262,0,0
+Qprogress 600 t 0.682281 failures 0,295,0,0
+Qprogress 700 t 0.985467 failures 0,341,0,0
+PASS Qwall 7 braid 323 segments 733 failures 0,362,0,0
+Qprogress 800 t 0.697739 failures 0,390,2,0
+PASS Qwall 8 braid 301 segments 885 failures 0,437,2,0
+Qprogress 900 t 0.13625 failures 0,437,2,0
+PASS Qwall 9 braid 179 segments 989 failures 0,491,2,0

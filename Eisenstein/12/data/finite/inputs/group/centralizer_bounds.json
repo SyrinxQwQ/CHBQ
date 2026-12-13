@@ -1,0 +1,9 @@
+{
+  "theorem": "E11A full-source finite commutant bounds",
+  "project": 7,
+  "source": "proof.md",
+  "commutant_dimension": 1,
+  "commutant_rank": 728,
+  "module_dimension": 27,
+  "retained_normal_axes": true
+}

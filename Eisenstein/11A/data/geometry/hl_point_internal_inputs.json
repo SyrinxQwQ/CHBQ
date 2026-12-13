@@ -1,0 +1,149 @@
+{
+  "verified_radial_tail_changes": true,
+  "inputs": [
+    {
+      "node_index": 5,
+      "center": [
+        [
+          -3642676467379033,
+          -51
+        ],
+        [
+          4610201117331891,
+          -54
+        ]
+      ],
+      "inner": [
+        [
+          -64082642113744356334777750695,
+          -95
+        ],
+        [
+          81103515758290547228531420749,
+          -98
+        ]
+      ],
+      "access_edge": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            -64082642113744356334777750695,
+            -95
+          ],
+          [
+            81103515758290547228531420749,
+            -98
+          ]
+        ]
+      ],
+      "parameter_chart_radius_exponent": 30,
+      "inner_radial_shrink_exponent": 44,
+      "original_radial_access_line_preserved": true
+    },
+    {
+      "node_index": 19,
+      "center": [
+        [
+          7714082435912115,
+          -55
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "inner": [
+        [
+          135707573374519978124426587725,
+          -99
+        ],
+        [
+          1,
+          -44
+        ]
+      ],
+      "access_edge": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            135707573374519978124426587725,
+            -99
+          ],
+          [
+            1,
+            -44
+          ]
+        ]
+      ],
+      "parameter_chart_radius_exponent": 30,
+      "inner_radial_shrink_exponent": 44,
+      "original_radial_access_line_preserved": true
+    },
+    {
+      "node_index": 24,
+      "center": [
+        [
+          5406966239243397,
+          -52
+        ],
+        [
+          8870943909313341,
+          -55
+        ]
+      ],
+      "inner": [
+        [
+          95120356016640744811837477755,
+          -96
+        ],
+        [
+          156059295642246429682597004483,
+          -99
+        ]
+      ],
+      "access_edge": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            95120356016640744811837477755,
+            -96
+          ],
+          [
+            156059295642246429682597004483,
+            -99
+          ]
+        ]
+      ],
+      "parameter_chart_radius_exponent": 30,
+      "inner_radial_shrink_exponent": 44,
+      "original_radial_access_line_preserved": true
+    }
+  ]
+}

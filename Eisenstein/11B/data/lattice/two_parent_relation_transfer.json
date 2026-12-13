@@ -1,0 +1,137 @@
+{
+  "verified": true,
+  "scope": "Exact local and based-path interface for Y552 relations; global generation and global nontriviality require separate arguments.",
+  "common_core": [
+    "a",
+    "b1",
+    "c1",
+    "d1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3"
+  ],
+  "common_core_root_reflections_fix_both_normals": true,
+  "normal_thickening": "y(s) + epsilon*(f1+f2); epsilon=-t*(1+sqrt(3))*theta/6, 0<t<=1/100 and sufficiently small for the inherited compact fans",
+  "local_recomputed_images": {
+    "E7_f123": {
+      "complete_root_factors": [
+        3,
+        2,
+        1
+      ],
+      "normal_group": "S3",
+      "normal_center_order": 1,
+      "full_commutant_order": 12,
+      "scalar_loop_image": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7
+      ],
+      "word_result": "f1"
+    },
+    "E7_f213": {
+      "complete_root_factors": [
+        3,
+        2,
+        1
+      ],
+      "normal_group": "S3",
+      "normal_center_order": 1,
+      "full_commutant_order": 12,
+      "scalar_loop_image": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7
+      ],
+      "word_result": "f2"
+    },
+    "spider": {
+      "complete_root_factors": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "normal_group": "S3",
+      "normal_center_order": 1,
+      "full_commutant_order": 216,
+      "possible_S5_images": [
+        [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "word_result": "S^10=1"
+    }
+  },
+  "all_pair_count": 78,
+  "pairs_covered_by_two_parents": 77,
+  "new_pair": [
+    [
+      "e1",
+      "e2"
+    ]
+  ],
+  "total_Y552_relations": 92,
+  "relation_types": {
+    "squares": 13,
+    "pair_relations": 78,
+    "spider": 1
+  },
+  "E7_words": {
+    "(a b1 c1 d1 b2 c2 b3)^9": "f1",
+    "(a b2 c2 d2 b1 c1 b3)^9": "f2"
+  }
+}

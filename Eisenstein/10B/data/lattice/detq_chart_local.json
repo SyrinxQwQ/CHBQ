@@ -1,0 +1,225 @@
+{
+  "verified": true,
+  "geometric_coordinate": "t is a simple transverse coordinate to det(Q)=0",
+  "local_fixed_node_family": "3*t*z**2 + x1**2 + x2**2 + x3**2 + z**3",
+  "fixed_node_hessian_determinant": "48*t",
+  "constant_smoothing_polynomial": "-eps + 3*t*z**2 + z**3",
+  "exact_discriminant": "27*eps*(-eps + 4*t**3)",
+  "winding_condition": "|epsilon| < 4*|t|^3",
+  "discriminant_winding_for_positive_t_circle": 3,
+  "marked_root_line": "a (called u in the chart)",
+  "A2_Coxeter_centralizer": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      2
+    ]
+  ],
+  "odd_parity_centralizer_element": [
+    1,
+    0,
+    2
+  ],
+  "relative_full_pair_normal_bits_order": [
+    "f1",
+    "a"
+  ],
+  "relative_full_pair_meridian_value": [
+    0,
+    1
+  ],
+  "effective_eight_ball_meridian_value": "1",
+  "local_actual_Allcock_basis_labels": [
+    "nu3",
+    "beta3",
+    "nu2",
+    "f1",
+    "a",
+    "b1"
+  ],
+  "local_actual_Allcock_Gram": [
+    [
+      [
+        3,
+        0
+      ],
+      [
+        -1,
+        -2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ]
+  ],
+  "local_actual_Allcock_Smith": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "local_root_type": "2L2+2L1, primitive in Allcock",
+  "local_Coxeter_type": "S3 x C2 x C2 x S3",
+  "selected_normal_centralizer_order": 8,
+  "common_normal_bit": "nu2",
+  "relative_full_pair_normal_centralizer_order": 4,
+  "pure_sign_halfloop_warning": "b a^2 b has Coxeter value 1; the natural constant-smoothing loop has odd exponent 3 and value a. They are different framed lifts.",
+  "scope": "Exact local degeneration and physical normal bit; identification of the determinant chart with this selected A2 germ uses its local period marking.",
+  "seconds": 0.058414742999957525
+}

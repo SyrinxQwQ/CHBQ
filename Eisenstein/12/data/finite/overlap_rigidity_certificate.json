@@ -1,0 +1,2711 @@
+{
+  "all_passed": true,
+  "scope": "finite marked models and inherited-bound transport only; no geometric factorization asserted",
+  "mmgroup_version": "1.0.8",
+  "normal_words": {
+    "1": "a,b1,c1,d1,b2,c2,b3",
+    "2": "a,b2,c2,d2,b3,c3,b1",
+    "3": "a,b3,c3,d3,b1,c1,b2"
+  },
+  "normal_words_equal_P3_f1_f2_f3": true,
+  "Y333_generators": [
+    "a",
+    "b1",
+    "c1",
+    "d1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3",
+    "d3"
+  ],
+  "Y333_even_center_2A_certificates": [
+    {
+      "center_index": 0,
+      "class": "2A",
+      "word": "M<y_49dh*x_1953h*d_0d3eh*p_8341293*l_1*p_824640*t_1*l_1*p_182328960*t_1*l_1*p_1499520*l_1*p_64016147*t_2*l_1*p_2854080>",
+      "conjugator": "M<y_1b5h*x_487h*d_0d30h*p_154831108*l_2*p_2830080*l_2*p_26112*l_2*t_2*l_2*p_1900800*l_2*p_22792755*l_1*t_2*l_2*p_2956800*l_1*p_2413001*l_1*t_2*l_2*p_1985280*l_1*p_42676070*t_2*l_2*p_1430400*l_2*t_1*l_2*p_2956800*l_1*p_42754000*t_1*l_2*p_1943040*l_2*p_86256592*t_2*l_1*p_1499520*l_1*p_64043928>"
+    },
+    {
+      "center_index": 1,
+      "class": "2A",
+      "word": "M<y_3c8h*x_0bc9h*d_955h*p_41731568*l_1*p_3278400*t_1*l_2*p_960*l_1*p_1461600*t_2*l_1*p_13326720>",
+      "conjugator": "M<y_15fh*x_1011h*d_163h*p_108324219*l_2*p_2597760*l_1*p_10670530*l_2*t_2*l_2*p_2344320*l_2*p_32957109*l_1*t_2*l_2*p_2880*l_1*p_24192*l_1*p_1462080*t_2*l_2*p_2344320*l_2*p_478212*t_1*l_2*p_2830080*l_2*p_85376177*t_1*l_1*p_1499520*l_1*p_21510275*t_2*l_1*p_2999040*l_1*p_52993>"
+    },
+    {
+      "center_index": 2,
+      "class": "2A",
+      "word": "M<y_2ah*x_10d4h*d_51h*p_238423222*l_2*p_75884160*l_1*t_1*l_2*p_2956800*l_1*p_1015107*t_1*l_1*p_4649280*t_2*l_1*p_6571200>",
+      "conjugator": "M<y_473h*x_136h*d_248h*p_140743321*l_1*p_1499520*l_2*p_12169542*t_2*l_2*p_1457280*l_1*p_473458*l_2*t_1*l_2*p_1457280*l_1*p_33419042*l_1*t_2*l_2*p_2956800*l_1*p_127990663*t_2*l_2*p_1985280*l_1*p_42795385*t_2*l_2*p_2956800*l_1*p_85372339*t_1*l_1*p_1499520*l_2*p_43236053*t_1*l_2*p_2787840*l_2*p_1957>"
+    }
+  ],
+  "six_arm_automorphisms": {
+    "(1, 2, 3)": {
+      "permutation": [
+        1,
+        2,
+        3
+      ],
+      "order": 1,
+      "E_nonzero_permutation": [
+        0,
+        1,
+        2
+      ],
+      "left_word": "M<1>",
+      "right_word": "M<1>",
+      "point_permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "(1, 3, 2)": {
+      "permutation": [
+        1,
+        3,
+        2
+      ],
+      "order": 2,
+      "E_nonzero_permutation": [
+        2,
+        1,
+        0
+      ],
+      "left_word": "M<p_907200>",
+      "right_word": "M<p_907200>",
+      "point_permutation": [
+        0,
+        1,
+        11,
+        3,
+        7,
+        5,
+        8,
+        4,
+        6,
+        9,
+        12,
+        2,
+        10
+      ]
+    },
+    "(2, 1, 3)": {
+      "permutation": [
+        2,
+        1,
+        3
+      ],
+      "order": 2,
+      "E_nonzero_permutation": [
+        1,
+        0,
+        2
+      ],
+      "left_word": "M<y_55eh*x_100eh*d_400h*p_73285975*l_2*p_1460160*l_2>",
+      "right_word": "M<y_55eh*x_100eh*d_400h*p_73285975*l_2*p_1460160*l_2>",
+      "point_permutation": [
+        0,
+        2,
+        1,
+        12,
+        4,
+        7,
+        6,
+        5,
+        9,
+        8,
+        10,
+        11,
+        3
+      ]
+    },
+    "(2, 3, 1)": {
+      "permutation": [
+        2,
+        3,
+        1
+      ],
+      "order": 3,
+      "E_nonzero_permutation": [
+        2,
+        0,
+        1
+      ],
+      "left_word": "M<y_76eh*x_100eh*d_400h*p_73729495*l_2*p_1460160*l_2>",
+      "right_word": "M<y_76eh*x_100eh*d_400h*p_73729495*l_2*p_1460160*l_2>",
+      "point_permutation": [
+        0,
+        2,
+        11,
+        12,
+        5,
+        7,
+        9,
+        4,
+        6,
+        8,
+        3,
+        1,
+        10
+      ]
+    },
+    "(3, 1, 2)": {
+      "permutation": [
+        3,
+        1,
+        2
+      ],
+      "order": 3,
+      "E_nonzero_permutation": [
+        1,
+        2,
+        0
+      ],
+      "left_word": "M<y_55eh*x_1801h*d_400h*p_158610583*l_2*p_1464000*l_2>",
+      "right_word": "M<y_55eh*x_1801h*d_400h*p_158610583*l_2*p_1464000*l_2>",
+      "point_permutation": [
+        0,
+        11,
+        1,
+        10,
+        7,
+        4,
+        8,
+        5,
+        9,
+        6,
+        12,
+        2,
+        3
+      ]
+    },
+    "(3, 2, 1)": {
+      "permutation": [
+        3,
+        2,
+        1
+      ],
+      "order": 2,
+      "E_nonzero_permutation": [
+        0,
+        2,
+        1
+      ],
+      "left_word": "M<y_76eh*x_1801h*d_400h*p_159054103*l_2*p_1464000*l_2>",
+      "right_word": "M<y_76eh*x_1801h*d_400h*p_159054103*l_2*p_1464000*l_2>",
+      "point_permutation": [
+        0,
+        11,
+        2,
+        10,
+        5,
+        4,
+        9,
+        7,
+        8,
+        6,
+        3,
+        1,
+        12
+      ]
+    }
+  },
+  "full_GL2_2_center_action": true,
+  "full_H3_outer_center_action_order": 24,
+  "three_physical_center_axes_pointwise_stabilizer_is_trivial": true,
+  "old_P3_model_26_values_and_Baby_11_values_identical": true,
+  "six_normal_flag": {
+    "labels": [
+      "L10",
+      "L6",
+      "L4",
+      "L8",
+      "L7",
+      "L5"
+    ],
+    "subset_products": [
+      {
+        "mask": 0,
+        "identity": true,
+        "parity": 0
+      },
+      {
+        "mask": 1,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 2,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 3,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 4,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 5,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 6,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 7,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 8,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 9,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 10,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 11,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 12,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 13,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 14,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 15,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 16,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 17,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 18,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 19,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 20,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 21,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 22,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 23,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 24,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 25,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 26,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 27,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 28,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 29,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 30,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 31,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 32,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 33,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 34,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 35,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 36,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 37,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 38,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 39,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 40,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 41,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 42,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 43,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 44,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 45,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 46,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 47,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 48,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 49,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 50,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 51,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 52,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 53,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 54,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 55,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 56,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 57,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 58,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 59,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 60,
+        "identity": false,
+        "parity": 0
+      },
+      {
+        "mask": 61,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 62,
+        "identity": false,
+        "parity": 1
+      },
+      {
+        "mask": 63,
+        "identity": false,
+        "parity": 0
+      }
+    ]
+  },
+  "mixed_P_generators": [
+    "a",
+    "b1",
+    "c1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3",
+    "d3"
+  ],
+  "mixed_W": [
+    "f1",
+    "e1"
+  ],
+  "mixed_q_r": [
+    "d2",
+    "c2"
+  ],
+  "mixed_tangent_membership_certificates": [
+    {
+      "canonical_root": "P0",
+      "prototype_root": "P1",
+      "P_word": [
+        "c1"
+      ]
+    },
+    {
+      "canonical_root": "L0",
+      "prototype_root": "L0",
+      "P_word": [
+        "b1"
+      ]
+    },
+    {
+      "canonical_root": "P1",
+      "prototype_root": "P0",
+      "P_word": [
+        "a"
+      ]
+    },
+    {
+      "canonical_root": "L8",
+      "prototype_root": "L1",
+      "P_word": [
+        "b2"
+      ]
+    },
+    {
+      "canonical_root": "L3",
+      "prototype_root": "L2",
+      "P_word": [
+        "c1",
+        "b1",
+        "a",
+        "b2",
+        "c2",
+        "b3",
+        "a",
+        "b2",
+        "b1",
+        "a",
+        "b3",
+        "d2",
+        "c2",
+        "b2",
+        "c1",
+        "b1",
+        "a",
+        "b1",
+        "c1",
+        "b2",
+        "c2",
+        "d2",
+        "b3",
+        "a",
+        "b1",
+        "b2",
+        "a",
+        "b3",
+        "c2",
+        "b2",
+        "a",
+        "b1",
+        "c1"
+      ]
+    },
+    {
+      "canonical_root": "P11",
+      "prototype_root": "P11",
+      "P_word": [
+        "c3"
+      ]
+    },
+    {
+      "canonical_root": "L5",
+      "prototype_root": "L5",
+      "P_word": [
+        "d3"
+      ]
+    },
+    {
+      "canonical_root": "L9",
+      "prototype_root": "L12",
+      "P_word": [
+        "c1",
+        "b1",
+        "a",
+        "b3",
+        "c3",
+        "d3",
+        "b2",
+        "a",
+        "b3",
+        "c3",
+        "b1",
+        "a",
+        "b3",
+        "b2",
+        "c1",
+        "b1",
+        "a",
+        "b1",
+        "c1",
+        "b2",
+        "b3",
+        "a",
+        "b1",
+        "c3",
+        "b3",
+        "a",
+        "b2",
+        "d3",
+        "c3",
+        "b3",
+        "a",
+        "b1",
+        "c1"
+      ]
+    },
+    {
+      "canonical_root": "L2",
+      "prototype_root": "L3",
+      "P_word": [
+        "b3"
+      ]
+    }
+  ],
+  "mixed_48_candidate_elimination": [
+    {
+      "bits_nu_i_q": 0,
+      "W_index": 0,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 0,
+      "W_index": 1,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 0,
+      "W_index": 2,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 0,
+      "W_index": 3,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 0,
+      "W_index": 4,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 0,
+      "W_index": 5,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 1,
+      "W_index": 0,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 1,
+      "W_index": 1,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 1,
+      "W_index": 2,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 1,
+      "W_index": 3,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 1,
+      "W_index": 4,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 1,
+      "W_index": 5,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 2,
+      "W_index": 0,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 2,
+      "W_index": 1,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 2,
+      "W_index": 2,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 2,
+      "W_index": 3,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 2,
+      "W_index": 4,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 2,
+      "W_index": 5,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 3,
+      "W_index": 0,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 3,
+      "W_index": 1,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 3,
+      "W_index": 2,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 3,
+      "W_index": 3,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 3,
+      "W_index": 4,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 3,
+      "W_index": 5,
+      "centralizes_P": true
+    },
+    {
+      "bits_nu_i_q": 4,
+      "W_index": 0,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 4,
+      "W_index": 1,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 4,
+      "W_index": 2,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 4,
+      "W_index": 3,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 4,
+      "W_index": 4,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 4,
+      "W_index": 5,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 5,
+      "W_index": 0,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 5,
+      "W_index": 1,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 5,
+      "W_index": 2,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 5,
+      "W_index": 3,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 5,
+      "W_index": 4,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 5,
+      "W_index": 5,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 6,
+      "W_index": 0,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 6,
+      "W_index": 1,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 6,
+      "W_index": 2,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 6,
+      "W_index": 3,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 6,
+      "W_index": 4,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 6,
+      "W_index": 5,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 7,
+      "W_index": 0,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 7,
+      "W_index": 1,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 7,
+      "W_index": 2,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 7,
+      "W_index": 3,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 7,
+      "W_index": 4,
+      "centralizes_P": false
+    },
+    {
+      "bits_nu_i_q": 7,
+      "W_index": 5,
+      "centralizes_P": false
+    }
+  ],
+  "mixed_P_centralizer_order_using_inherited_upper_bound": 24,
+  "mixed_one_inertia_centralizer_order": 8,
+  "mixed_calibrated_centralizer_order": 4,
+  "braid_pair_Pi_generators": [
+    "a",
+    "b1",
+    "c1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3",
+    "d3",
+    "e2"
+  ],
+  "braid_pair_Pi_centralizer_order_using_proved_P_upper_bound": 12,
+  "braid_pair_Pi_calibrated_centralizer_order": 2,
+  "braid_pair_2A_inertia_certificates": [
+    {
+      "label": "j=f1",
+      "Monster_class": "2A",
+      "word": "M<y_49dh*x_1953h*d_0d3eh*p_8341293*l_1*p_824640*t_1*l_1*p_182328960*t_1*l_1*p_1499520*l_1*p_64016147*t_2*l_1*p_2854080>",
+      "conjugator": "M<y_129h*x_14a5h*d_9a4h*p_188200192*l_2*p_1900800*l_2*p_581130*t_1*l_2*p_1985280*l_1*p_25968*l_2*t_2*l_2*p_2956800*l_1*p_11670265*l_2*t_2*l_2*p_2344320*l_2*p_14416*t_2*l_1*p_1499520*l_2*p_96478694*t_2*l_2*p_2386560*l_2*p_42839617*l_2*p_2790720*t_2*l_1*p_1499520*l_1*p_64005472>"
+    },
+    {
+      "label": "k=e1",
+      "Monster_class": "2A",
+      "word": "M<x_1429h*d_0f91h*p_51489872*l_2*p_1460160*t_2*l_1*p_1464000*t_2*l_1*p_13326720>",
+      "conjugator": "M<y_3c7h*x_1f0h*d_391h*p_179412153*l_2*p_3840*t_2*l_1*p_24960*t_2*l_1*p_11520>"
+    }
+  ],
+  "braid_pair_product_class_from_Ivanov_pair_centralizers": {
+    "class": "3A",
+    "Fi23_order": 4089470473293004800,
+    "Th_order": 90745943887872000,
+    "reason": "Faithful Pi prime = Fi23 centralizes both 2A inertias; the alternative 3C pair centralizer Th has no factor 23."
+  },
+  "checks": [
+    {
+      "label": "n1=f1",
+      "passed": true
+    },
+    {
+      "label": "n1 central in Y333",
+      "passed": true
+    },
+    {
+      "label": "n2=f2",
+      "passed": true
+    },
+    {
+      "label": "n2 central in Y333",
+      "passed": true
+    },
+    {
+      "label": "n3=f3",
+      "passed": true
+    },
+    {
+      "label": "n3 central in Y333",
+      "passed": true
+    },
+    {
+      "label": "E nonzero 0 is 2A",
+      "passed": true
+    },
+    {
+      "label": "E nonzero 1 is 2A",
+      "passed": true
+    },
+    {
+      "label": "E nonzero 2 is 2A",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator a",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator b1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator c1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator d1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator b2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator c2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator d2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator b3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator c3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) generator d3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) center 1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) center 2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) center 3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 2, 3) diagonal even",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator a",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator b1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator c1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator d1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator b2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator c2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator d2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator b3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator c3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) generator d3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) center 1",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) center 2",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) center 3",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (1, 3, 2) diagonal even",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator a",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator b1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator c1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator d1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator b2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator c2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator d2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator b3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator c3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) generator d3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) center 1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) center 2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) center 3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 1, 3) diagonal even",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator a",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator b1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator c1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator d1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator b2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator c2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator d2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator b3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator c3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) generator d3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) center 1",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) center 2",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) center 3",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (2, 3, 1) diagonal even",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator a",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator b1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator c1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator d1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator b2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator c2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator d2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator b3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator c3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) generator d3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) center 1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) center 2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) center 3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 1, 2) diagonal even",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator a",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator b1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator c1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator d1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator b2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator c2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator d2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator b3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator c3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) generator d3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) center 1",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) center 2",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) center 3",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) E image unique",
+      "passed": true
+    },
+    {
+      "label": "arm (3, 2, 1) diagonal even",
+      "passed": true
+    },
+    {
+      "label": "all six GL2(2) actions occur",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 2, 3),(1, 2, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 2, 3),(1, 3, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 2, 3),(2, 1, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 2, 3),(2, 3, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 2, 3),(3, 1, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 2, 3),(3, 2, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 3, 2),(1, 2, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 3, 2),(1, 3, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 3, 2),(2, 1, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 3, 2),(2, 3, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 3, 2),(3, 1, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (1, 3, 2),(3, 2, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 1, 3),(1, 2, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 1, 3),(1, 3, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 1, 3),(2, 1, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 1, 3),(2, 3, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 1, 3),(3, 1, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 1, 3),(3, 2, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 3, 1),(1, 2, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 3, 1),(1, 3, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 3, 1),(2, 1, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 3, 1),(2, 3, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 3, 1),(3, 1, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (2, 3, 1),(3, 2, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 1, 2),(1, 2, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 1, 2),(1, 3, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 1, 2),(2, 1, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 1, 2),(2, 3, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 1, 2),(3, 1, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 1, 2),(3, 2, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 2, 1),(1, 2, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 2, 1),(1, 3, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 2, 1),(2, 1, 3)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 2, 1),(2, 3, 1)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 2, 1),(3, 1, 2)",
+      "passed": true
+    },
+    {
+      "label": "S3 exact composition (3, 2, 1),(3, 2, 1)",
+      "passed": true
+    },
+    {
+      "label": "full center action has order 24",
+      "passed": true
+    },
+    {
+      "label": "fixing three physical normals kills all outer center actions",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P0 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P1 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P2 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P3 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P4 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P5 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P6 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P7 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P8 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P9 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P10 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P11 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node P12 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L0 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L1 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L2 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L3 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L4 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L5 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L6 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L7 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L8 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L9 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L10 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L11 identical",
+      "passed": true
+    },
+    {
+      "label": "old P3 node L12 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator a identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator b1 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator c1 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator d1 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator e1 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator b2 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator c2 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator d2 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator b3 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator c3 identical",
+      "passed": true
+    },
+    {
+      "label": "old Baby generator d3 identical",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "six line involutions commute",
+      "passed": true
+    },
+    {
+      "label": "flag subset 0",
+      "passed": true
+    },
+    {
+      "label": "flag subset 1",
+      "passed": true
+    },
+    {
+      "label": "flag subset 2",
+      "passed": true
+    },
+    {
+      "label": "flag subset 3",
+      "passed": true
+    },
+    {
+      "label": "flag subset 4",
+      "passed": true
+    },
+    {
+      "label": "flag subset 5",
+      "passed": true
+    },
+    {
+      "label": "flag subset 6",
+      "passed": true
+    },
+    {
+      "label": "flag subset 7",
+      "passed": true
+    },
+    {
+      "label": "flag subset 8",
+      "passed": true
+    },
+    {
+      "label": "flag subset 9",
+      "passed": true
+    },
+    {
+      "label": "flag subset 10",
+      "passed": true
+    },
+    {
+      "label": "flag subset 11",
+      "passed": true
+    },
+    {
+      "label": "flag subset 12",
+      "passed": true
+    },
+    {
+      "label": "flag subset 13",
+      "passed": true
+    },
+    {
+      "label": "flag subset 14",
+      "passed": true
+    },
+    {
+      "label": "flag subset 15",
+      "passed": true
+    },
+    {
+      "label": "flag subset 16",
+      "passed": true
+    },
+    {
+      "label": "flag subset 17",
+      "passed": true
+    },
+    {
+      "label": "flag subset 18",
+      "passed": true
+    },
+    {
+      "label": "flag subset 19",
+      "passed": true
+    },
+    {
+      "label": "flag subset 20",
+      "passed": true
+    },
+    {
+      "label": "flag subset 21",
+      "passed": true
+    },
+    {
+      "label": "flag subset 22",
+      "passed": true
+    },
+    {
+      "label": "flag subset 23",
+      "passed": true
+    },
+    {
+      "label": "flag subset 24",
+      "passed": true
+    },
+    {
+      "label": "flag subset 25",
+      "passed": true
+    },
+    {
+      "label": "flag subset 26",
+      "passed": true
+    },
+    {
+      "label": "flag subset 27",
+      "passed": true
+    },
+    {
+      "label": "flag subset 28",
+      "passed": true
+    },
+    {
+      "label": "flag subset 29",
+      "passed": true
+    },
+    {
+      "label": "flag subset 30",
+      "passed": true
+    },
+    {
+      "label": "flag subset 31",
+      "passed": true
+    },
+    {
+      "label": "flag subset 32",
+      "passed": true
+    },
+    {
+      "label": "flag subset 33",
+      "passed": true
+    },
+    {
+      "label": "flag subset 34",
+      "passed": true
+    },
+    {
+      "label": "flag subset 35",
+      "passed": true
+    },
+    {
+      "label": "flag subset 36",
+      "passed": true
+    },
+    {
+      "label": "flag subset 37",
+      "passed": true
+    },
+    {
+      "label": "flag subset 38",
+      "passed": true
+    },
+    {
+      "label": "flag subset 39",
+      "passed": true
+    },
+    {
+      "label": "flag subset 40",
+      "passed": true
+    },
+    {
+      "label": "flag subset 41",
+      "passed": true
+    },
+    {
+      "label": "flag subset 42",
+      "passed": true
+    },
+    {
+      "label": "flag subset 43",
+      "passed": true
+    },
+    {
+      "label": "flag subset 44",
+      "passed": true
+    },
+    {
+      "label": "flag subset 45",
+      "passed": true
+    },
+    {
+      "label": "flag subset 46",
+      "passed": true
+    },
+    {
+      "label": "flag subset 47",
+      "passed": true
+    },
+    {
+      "label": "flag subset 48",
+      "passed": true
+    },
+    {
+      "label": "flag subset 49",
+      "passed": true
+    },
+    {
+      "label": "flag subset 50",
+      "passed": true
+    },
+    {
+      "label": "flag subset 51",
+      "passed": true
+    },
+    {
+      "label": "flag subset 52",
+      "passed": true
+    },
+    {
+      "label": "flag subset 53",
+      "passed": true
+    },
+    {
+      "label": "flag subset 54",
+      "passed": true
+    },
+    {
+      "label": "flag subset 55",
+      "passed": true
+    },
+    {
+      "label": "flag subset 56",
+      "passed": true
+    },
+    {
+      "label": "flag subset 57",
+      "passed": true
+    },
+    {
+      "label": "flag subset 58",
+      "passed": true
+    },
+    {
+      "label": "flag subset 59",
+      "passed": true
+    },
+    {
+      "label": "flag subset 60",
+      "passed": true
+    },
+    {
+      "label": "flag subset 61",
+      "passed": true
+    },
+    {
+      "label": "flag subset 62",
+      "passed": true
+    },
+    {
+      "label": "flag subset 63",
+      "passed": true
+    },
+    {
+      "label": "q r order three",
+      "passed": true
+    },
+    {
+      "label": "W order six",
+      "passed": true
+    },
+    {
+      "label": "P generator a commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator b1 commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator c1 commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator b2 commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator c2 commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator d2 commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator b3 commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator c3 commutes W",
+      "passed": true
+    },
+    {
+      "label": "P generator d3 commutes W",
+      "passed": true
+    },
+    {
+      "label": "inherited mixed certificate is verified",
+      "passed": true
+    },
+    {
+      "label": "inherited orthogonal certificate is verified",
+      "passed": true
+    },
+    {
+      "label": "inherited full center calibration is verified",
+      "passed": true
+    },
+    {
+      "label": "inherited mixed tangent bound is the required S3 bound",
+      "passed": true
+    },
+    {
+      "label": "inherited full pair centralizer recorded",
+      "passed": true
+    },
+    {
+      "label": "inherited e12 center residue zero",
+      "passed": true
+    },
+    {
+      "label": "inherited e13 center residue zero",
+      "passed": true
+    },
+    {
+      "label": "inherited e23 center residue zero",
+      "passed": true
+    },
+    {
+      "label": "inherited s center residue zero",
+      "passed": true
+    },
+    {
+      "label": "e12 uses only whole-P generators",
+      "passed": true
+    },
+    {
+      "label": "e12 whole-P word equality",
+      "passed": true
+    },
+    {
+      "label": "e13 uses only whole-P generators",
+      "passed": true
+    },
+    {
+      "label": "e13 whole-P word equality",
+      "passed": true
+    },
+    {
+      "label": "mixed collineation is involutory",
+      "passed": true
+    },
+    {
+      "label": "mixed collineation sends q to f1",
+      "passed": true
+    },
+    {
+      "label": "mixed collineation sends W to d2,c2",
+      "passed": true
+    },
+    {
+      "label": "mixed collineation fixes old normal band",
+      "passed": true
+    },
+    {
+      "label": "inherited tangent labels have the required complete list",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport P1->P0",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent P1 is a P generator",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport L0->L0",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent L0 is a P generator",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport P0->P1",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent P0 is a P generator",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport L1->L8",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent L1 is a P generator",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport L2->L3",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport P11->P11",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent P11 is a P generator",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport L5->L5",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent L5 is a P generator",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport L12->L9",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent transport L3->L2",
+      "passed": true
+    },
+    {
+      "label": "mixed tangent L3 is a P generator",
+      "passed": true
+    },
+    {
+      "label": "six W elements distinct",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 0,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 0,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 0,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 0,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 0,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 0,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 0,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 0,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 0,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 0,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 0,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 0,5",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 1,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 1,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 1,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 1,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 1,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 1,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 1,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 1,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 1,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 1,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 1,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 1,5",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 2,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 2,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 2,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 2,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 2,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 2,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 2,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 2,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 2,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 2,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 2,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 2,5",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 3,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 3,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 3,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 3,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 3,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 3,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 3,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 3,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 3,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 3,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 3,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 3,5",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 4,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 4,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 4,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 4,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 4,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 4,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 4,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 4,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 4,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 4,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 4,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 4,5",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 5,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 5,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 5,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 5,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 5,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 5,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 5,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 5,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 5,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 5,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 5,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 5,5",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 6,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 6,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 6,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 6,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 6,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 6,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 6,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 6,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 6,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 6,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 6,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 6,5",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 7,0",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 7,0",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 7,1",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 7,1",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 7,2",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 7,2",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 7,3",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 7,3",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 7,4",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 7,4",
+      "passed": true
+    },
+    {
+      "label": "q coefficient eliminated 7,5",
+      "passed": true
+    },
+    {
+      "label": "whole-P test equals r test 7,5",
+      "passed": true
+    },
+    {
+      "label": "48 candidates distinct",
+      "passed": true
+    },
+    {
+      "label": "24 candidates centralize P",
+      "passed": true
+    },
+    {
+      "label": "fixing one braid inertia leaves eight choices",
+      "passed": true
+    },
+    {
+      "label": "fixing two braid inertias leaves four central choices",
+      "passed": true
+    },
+    {
+      "label": "Pi image is nonabelian",
+      "passed": true
+    },
+    {
+      "label": "Pi contains its nontrivial abstract central involution",
+      "passed": true
+    },
+    {
+      "label": "i and e2 braid",
+      "passed": true
+    },
+    {
+      "label": "Pi generator a commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator b1 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator c1 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator b2 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator c2 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator d2 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator b3 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator c3 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator d3 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi generator e2 commutes W",
+      "passed": true
+    },
+    {
+      "label": "Pi centralizer has 12 elements after inherited upper bound",
+      "passed": true
+    },
+    {
+      "label": "Pi with braid inertias has two central choices",
+      "passed": true
+    },
+    {
+      "label": "nu times braid inertia j=f1 is 2A",
+      "passed": true
+    },
+    {
+      "label": "nu times braid inertia k=e1 is 2A",
+      "passed": true
+    },
+    {
+      "label": "23 distinguishes Fi23 from Thompson pair centralizer",
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 24.919824360000348
+}

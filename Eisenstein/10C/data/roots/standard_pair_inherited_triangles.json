@@ -1,0 +1,2568 @@
+{
+  "scope": "All ambient inherited mirror traces, for the original fourteen standard roots.",
+  "pair_count": 91,
+  "triangle_count": 182,
+  "long_search_lattice": "{u in N:h(u,N) subset 3E}",
+  "search_lattice_index": 6561,
+  "long_ellipsoid_bound": 6,
+  "covering_ball_sinh_squared_bound": "1/4",
+  "complete_long_candidates": 6,
+  "long_candidate_N_columns": [
+    [
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  ],
+  "norm3_source": "tk10_rank2_triangles.json (stronger T_+ arrangement)",
+  "pairs": [
+    {
+      "pair": [
+        "a",
+        "b1"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1062877896,
+          1009125648
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "c1"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          120946896,
+          1271631888
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "d1"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          21607920,
+          1330984368
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "b2"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1062877896,
+          1009125648
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "c2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          120946896,
+          1271631888
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "d2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          21607920,
+          1330984368
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "b3"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1062877896,
+          1009125648
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "c3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          120946896,
+          1271631888
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          21607920,
+          1330984368
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "s"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -1064903760,
+          1008022320
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          22446000,
+          1331363808
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          22446000,
+          1331363808
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "a",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          22446000,
+          1331363808
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "c1"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1066182480,
+          1007103024
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "d1"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "b2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "c2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "d2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "b3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "c3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -180586080,
+          1447358112
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b1",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "d1"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1066182480,
+          1007103024
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "b2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "c2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          119702880,
+          1270853280
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "d2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "b3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "c3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          119702880,
+          1270853280
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          19628352,
+          1329765120
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "e12"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -1064161368,
+          1008203760
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "e13"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -1064161368,
+          1008203760
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c1",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          21306528,
+          1330525152
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "b2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "c2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "d2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "b3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "c3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -180586080,
+          1447358112
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d1",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "c2"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1066182480,
+          1007103024
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "d2"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "b3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "c3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -180586080,
+          1447358112
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b2",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "d2"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1066182480,
+          1007103024
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "b3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "c3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          119702880,
+          1270853280
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          19628352,
+          1329765120
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "e12"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -1064161368,
+          1008203760
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          21306528,
+          1330525152
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c2",
+        "e23"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -1064161368,
+          1008203760
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d2",
+        "b3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d2",
+        "c3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          20468448,
+          1330145568
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d2",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d2",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -180586080,
+          1447358112
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d2",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d2",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d2",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b3",
+        "c3"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1066182480,
+          1007103024
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b3",
+        "d3"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -179685792,
+          1447703712
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b3",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -180586080,
+          1447358112
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b3",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b3",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "b3",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c3",
+        "d3"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1066182480,
+          1007103024
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c3",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          19628352,
+          1329765120
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c3",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          21306528,
+          1330525152
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c3",
+        "e13"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -1064161368,
+          1008203760
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "c3",
+        "e23"
+      ],
+      "relation": "braid",
+      "strict_radius_margin_polynomials": [
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -1064161368,
+          1008203760
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d3",
+        "s"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -180586080,
+          1447358112
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d3",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d3",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "d3",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -178787520,
+          1448048448
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "s",
+        "e12"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -179687952,
+          1447702848
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "s",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -179687952,
+          1447702848
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "s",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -173744784,
+          1735918560
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -179687952,
+          1447702848
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "e12",
+        "e13"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -177889536,
+          1448393184
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "e12",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -177889536,
+          1448393184
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    },
+    {
+      "pair": [
+        "e13",
+        "e23"
+      ],
+      "relation": "commute",
+      "strict_radius_margin_polynomials": [
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -172066608,
+          1736608896
+        ],
+        [
+          -177889536,
+          1448393184
+        ]
+      ],
+      "inherited_long_triangle_hits": [
+        [],
+        []
+      ]
+    }
+  ],
+  "failures": [],
+  "conclusion": "All 91 based Artin relations survive the addition of every inherited long mirror trace."
+}

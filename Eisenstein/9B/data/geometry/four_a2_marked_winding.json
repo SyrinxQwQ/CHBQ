@@ -1,0 +1,44 @@
+{
+  "verified": true,
+  "ring": "Q[omega]/(omega^2+omega+1)",
+  "delta": [
+    "omega",
+    "1"
+  ],
+  "beta": [
+    "1/2",
+    "1/2"
+  ],
+  "Coxeter_on_delta_beta": [
+    [
+      "omega + 1",
+      "0"
+    ],
+    [
+      "0",
+      "-1"
+    ]
+  ],
+  "Coxeter_square_on_delta_beta": [
+    [
+      "omega",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "G4_degree4_in_fixed_beta_coordinates": "-y**4*(2*omega + 1)/16 + y*z*(-2*omega - 1)/2",
+  "G4_degree6_in_fixed_beta_coordinates": "-y**6/8 + 5*y**3*z/2 + z**2",
+  "C3_quotient_coordinate": "z=x^3",
+  "oriented_base_parameter": "t=q^2",
+  "rescaled_degree4": "-U*V/2 - V**4*q**2/16 + omega*(-U*V - V**4*q**2/8)",
+  "rescaled_degree6": "U**2 + 5*U*V**3*q**2/2 - V**6*q**4/8",
+  "IFT_Jacobian_at_q_zero": "2*U**2*omega + U**2",
+  "IFT_nonvanishing": "theta*U(0)^2=theta*v1 != 0",
+  "selected_branch": "z=q*unit(q^2), y=q*analytic(q^2)",
+  "positive_q_noose_z_winding": 1,
+  "four_block_noose": "delta_1 delta_2 delta_3 delta_4 in the completed local C2^4",
+  "scope": "The chordal-neighborhood lift only; no identification with the zero-section lift or deletion of mu3."
+}

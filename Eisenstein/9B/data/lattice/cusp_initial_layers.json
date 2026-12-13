@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "all_saved_root_words_exactly_replayed": true,
+  "positive_reflection_group_orders": [
+    648,
+    648,
+    24
+  ],
+  "positive_root_counts": [
+    72,
+    72,
+    24
+  ],
+  "complete_positive_norm3_orbits": true,
+  "all168_positive_roots_have_pairing_ideal_theta_E": true,
+  "translation_identity": "t_(rho+f)*t_rho^-1=T_(-omega^2*rho,-omega^2)",
+  "primitive_central_commutator": {
+    "rho": "a13",
+    "sigma": "omega*a12",
+    "vertical_shift": 1
+  },
+  "Heisenberg_horizontal_lattice": "2L3+L2",
+  "Heisenberg_vertical_lattice": "Z (no index defect)",
+  "all_height0_and_height1_norm3_triflections_in_R11": true,
+  "height1_normal_form": "(sigma;1,a+(h(sigma,sigma)/3-1)*omega), a in Z",
+  "all_cusps_have_roots": {
+    "discriminant_input": "lattice_basics.json: no nonzero isotropic class",
+    "argument": "Every primitive isotropic E-line has pairing ideal theta E, splits off H_theta, and has positive rank16 even complement of determinant36. If root-free, its minimum is at least4. The packing weight max(1-r^2/2,0) has total at most1 at every point, but its integral is256*pi^8/(9*8!)>6=covolume, contradiction.",
+    "exact_integer_bound_using_pi_gt_31_over_10": true
+  },
+  "scope": "Arithmetic reflection generation at heights0/1 only. All-cusp root existence rules out a mirror-free horoball of the type used at the Leech cusp. No full arithmetic or orbifold meridian generation follows.",
+  "seconds": 0.06657282699984535
+}

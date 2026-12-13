@@ -1,0 +1,1120 @@
+{
+  "field": "Q[zeta_36], zeta_36^12-zeta_36^6+1=0",
+  "sign_method": "Exact-zero tests, then outward-rounded 75-digit interval signs",
+  "candidate_count": 95,
+  "fixed_root_indices": [
+    69,
+    83,
+    84,
+    94
+  ],
+  "fixed_root_columns": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  ],
+  "ball_enclosures": [
+    {
+      "ball": 0,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            1466703815,
+            5592049645,
+            7030385105,
+            4113607000,
+            7030385105,
+            5592049645,
+            0,
+            -1461350315,
+            -2080534595,
+            -2056803500,
+            -4949850510,
+            -4130699330
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -315759435,
+            0,
+            0,
+            698685120,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -349342560,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -318575090,
+            0,
+            0,
+            447460800,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -223730400,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -202449890,
+            0,
+            0,
+            639714320,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -319857160,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            39085600,
+            0,
+            0,
+            1109903520,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -554951760,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -173667945,
+            0,
+            0,
+            793284390,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -396642195,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            139305585,
+            0,
+            0,
+            1037843160,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -518921580,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 1,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            679418283,
+            4802970089,
+            6192305957,
+            3255761824,
+            6192305957,
+            4802970089,
+            0,
+            -1318932655,
+            -1789337371,
+            -1627880912,
+            -4402968586,
+            -3484037434
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -352110963,
+            0,
+            0,
+            684411528,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -342205764,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -293902290,
+            0,
+            0,
+            486051408,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -243025704,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -310921470,
+            0,
+            0,
+            529294488,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -264647244,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 2,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            1062739206,
+            5187780758,
+            6606434894,
+            3676858528,
+            6606434894,
+            5187780758,
+            0,
+            -1385028790,
+            -1945071022,
+            -1838429264,
+            -4661363872,
+            -3802751968
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -315982146,
+            0,
+            0,
+            673463016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -336731508,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -321051900,
+            0,
+            0,
+            508656456,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -254328228,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -216217340,
+            0,
+            0,
+            575325656,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -287662828,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 3,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            2205617519,
+            6341907717,
+            7842778081,
+            4932223472,
+            7842778081,
+            6341907717,
+            0,
+            -1588902435,
+            -2392570503,
+            -2466111736,
+            -5450207578,
+            -4753005282
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -290879859,
+            0,
+            0,
+            718720704,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -359360352,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -251317650,
+            0,
+            0,
+            520723584,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -260361792,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -167067990,
+            0,
+            0,
+            660673944,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -330336972,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 4,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            3176351055,
+            7275628025,
+            8822662085,
+            5965190080,
+            8822662085,
+            7275628025,
+            0,
+            -1754057995,
+            -2733240775,
+            -2982595040,
+            -6089421310,
+            -5521570030
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -241330155,
+            0,
+            0,
+            729204000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -364602000,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -196554710,
+            0,
+            0,
+            609784240,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -304892120,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -240071610,
+            0,
+            0,
+            558546720,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -279273360,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 5,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            2452542324,
+            6575785172,
+            8080314476,
+            5188769032,
+            8080314476,
+            6575785172,
+            0,
+            -1634349220,
+            -2459876728,
+            -2594384516,
+            -5620437748,
+            -4941435952
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -272961084,
+            0,
+            0,
+            709636224,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -354818112,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -216713060,
+            0,
+            0,
+            595524704,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -297762352,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -181131980,
+            0,
+            0,
+            593116864,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -296558432,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 6,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            2573730365,
+            6707839655,
+            8212398435,
+            5320927800,
+            8212398435,
+            6707839655,
+            0,
+            -1666489465,
+            -2480019865,
+            -2660463900,
+            -5732378570,
+            -5041350190
+          ],
+          "denominator": 27
+        },
+        {
+          "numerator": [
+            -264910245,
+            0,
+            0,
+            716208720,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -358104360,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -185258430,
+            0,
+            0,
+            585479760,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -292739880,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -257598470,
+            0,
+            0,
+            561138240,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -280569120,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "ball": 7,
+      "strict_radius_margin_polynomials": [
+        {
+          "numerator": [
+            503811555,
+            1880407805,
+            2361276065,
+            1388344840,
+            2361276065,
+            1880407805,
+            0,
+            -490219375,
+            -699624415,
+            -694172420,
+            -1661651650,
+            -1390188430
+          ],
+          "denominator": 9
+        },
+        {
+          "numerator": [
+            -317252865,
+            0,
+            0,
+            697377840,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -348688920,
+            0,
+            0
+          ],
+          "denominator": 1
+        },
+        {
+          "numerator": [
+            -223898670,
+            0,
+            0,
+            615727440,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -307863720,
+            0,
+            0
+          ],
+          "denominator": 1
+        }
+      ]
+    }
+  ],
+  "cone_segments": [
+    {
+      "segment": [
+        0,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 4,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        0,
+        1
+      ],
+      "real_axis_crossings_in_open_segment": 6,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        1,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 4,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        1,
+        1
+      ],
+      "real_axis_crossings_in_open_segment": 4,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        2,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 3,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        2,
+        1
+      ],
+      "real_axis_crossings_in_open_segment": 4,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        3,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 3,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        3,
+        1
+      ],
+      "real_axis_crossings_in_open_segment": 4,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        4,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 8,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        4,
+        1
+      ],
+      "real_axis_crossings_in_open_segment": 1,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        5,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 5,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        5,
+        1
+      ],
+      "real_axis_crossings_in_open_segment": 5,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        6,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 6,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        6,
+        1
+      ],
+      "real_axis_crossings_in_open_segment": 6,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        9,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 7,
+      "boundary_root_incidence": []
+    },
+    {
+      "segment": [
+        10,
+        0
+      ],
+      "real_axis_crossings_in_open_segment": 3,
+      "boundary_root_incidence": []
+    }
+  ],
+  "bad_intersections": [],
+  "bad_boundary_intersections": [],
+  "detour_sector_checks": [
+    {
+      "tag": "a",
+      "initial_imaginary_sign": -1,
+      "final_imaginary_sign": 1,
+      "unnormalized_ratio": {
+        "numerator": [
+          2395509,
+          2178573,
+          1895447,
+          1554723,
+          1166708,
+          743283,
+          -2098152,
+          -2336340,
+          -2503432,
+          -2594469,
+          -2606638,
+          -2539725
+        ],
+        "denominator": 81
+      }
+    },
+    {
+      "tag": "b1",
+      "initial_imaginary_sign": -1,
+      "final_imaginary_sign": 1,
+      "unnormalized_ratio": {
+        "numerator": [
+          1669909,
+          1446308,
+          1178814,
+          875411,
+          545443,
+          198962,
+          -1823614,
+          -1947838,
+          -2013082,
+          -2016916,
+          -1959655,
+          -1842778
+        ],
+        "denominator": 81
+      }
+    },
+    {
+      "tag": "c1",
+      "initial_imaginary_sign": -1,
+      "final_imaginary_sign": 1,
+      "unnormalized_ratio": {
+        "numerator": [
+          902010,
+          715941,
+          507980,
+          284547,
+          52682,
+          -181062,
+          -1311105,
+          -1340634,
+          -1329451,
+          -1277718,
+          -1187326,
+          -1060833
+        ],
+        "denominator": 81
+      }
+    },
+    {
+      "tag": "d1",
+      "initial_imaginary_sign": -1,
+      "final_imaginary_sign": 1,
+      "unnormalized_ratio": {
+        "numerator": [
+          285689,
+          179319,
+          67304,
+          -46577,
+          -159070,
+          -266841,
+          -652050,
+          -634089,
+          -596843,
+          -541391,
+          -469641,
+          -383481
+        ],
+        "denominator": 81
+      }
+    },
+    {
+      "tag": "b2",
+      "initial_imaginary_sign": -1,
+      "final_imaginary_sign": 1,
+      "unnormalized_ratio": {
+        "numerator": [
+          527366,
+          485660,
+          429154,
+          359601,
+          279182,
+          190211,
+          -431873,
+          -487762,
+          -528832,
+          -553797,
+          -562024,
+          -553072
+        ],
+        "denominator": 27
+      }
+    },
+    {
+      "tag": "c2",
+      "initial_imaginary_sign": -1,
+      "final_imaginary_sign": 1,
+      "unnormalized_ratio": {
+        "numerator": [
+          699600,
+          605312,
+          492323,
+          364579,
+          225854,
+          80060,
+          -767712,
+          -819394,
+          -845995,
+          -847169,
+          -822532,
+          -772699
+        ],
+        "denominator": 81
+      }
+    },
+    {
+      "tag": "b3",
+      "initial_imaginary_sign": -1,
+      "final_imaginary_sign": 1,
+      "unnormalized_ratio": {
+        "numerator": [
+          1242738,
+          1182011,
+          1085621,
+          956162,
+          797575,
+          614756,
+          -829301,
+          -982654,
+          -1106390,
+          -1196242,
+          -1249825,
+          -1265503
+        ],
+        "denominator": 81
+      }
+    }
+  ],
+  "real_axis_crossings_tested": 73,
+  "interval_signs_checked": 3412,
+  "negative_eigenvalue": "zeta_9^(-1)",
+  "denominator_stays_in_left_halfplane": true,
+  "denominator_word_argument_change": "-2*pi/9",
+  "denominator_ninth_power_winding": -1,
+  "all_fixed_normal_coordinate_windings": 1,
+  "root_meridian_transport_checks": [],
+  "additional_full_loop_transports": [
+    "B2=2*a21-theta*a22-a23",
+    "plane span(d3,t3)"
+  ],
+  "inherited_factorization": "W^9=Delta_3 * M_B2, where Delta_3 is the full scalar loop about the five-line plane and M_B2 the full positive long-mirror meridian; both use tau and perpendicular-foot paths.",
+  "local_braid_identity": "The word ninth power is the positive scalar radial loop of the six-line local inherited arrangement.",
+  "square_quotient_identity": null
+}

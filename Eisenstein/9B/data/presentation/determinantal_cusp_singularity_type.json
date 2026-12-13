@@ -1,0 +1,82 @@
+{
+  "verified": true,
+  "cusp_factor_degree": 84,
+  "irreducible_over_Q": true,
+  "irreducibility_factor_degree_witnesses": [
+    {
+      "prime": 107,
+      "factor_degrees": [
+        1,
+        83
+      ],
+      "possible_subset_degrees": [
+        0,
+        1,
+        83,
+        84
+      ]
+    },
+    {
+      "prime": 109,
+      "factor_degrees": [
+        3,
+        15,
+        17,
+        49
+      ],
+      "possible_subset_degrees": [
+        0,
+        3,
+        15,
+        17,
+        18,
+        20,
+        32,
+        35,
+        49,
+        52,
+        64,
+        66,
+        67,
+        69,
+        81,
+        84
+      ]
+    }
+  ],
+  "remaining_possible_factor_degrees": [
+    0,
+    84
+  ],
+  "sample_prime": 101,
+  "sample_v": 99,
+  "sample_u": 60,
+  "sample_ell": [
+    59,
+    55,
+    43,
+    27,
+    62
+  ],
+  "sample_critical_point": [
+    16,
+    55,
+    89,
+    69,
+    56
+  ],
+  "local_polar_algebra_dimension": 2,
+  "sample_Hessian_rank": 4,
+  "sample_Hessian_kernel": [
+    14,
+    71,
+    78,
+    5,
+    1
+  ],
+  "Q_of_kernel_mod_p": 45,
+  "Hensel_7x7_Jacobian_determinant_mod_p": 37,
+  "conclusion": "All 84 characteristic-zero cusp singularities have A2, not A3, in F=Q-ell^3.",
+  "scope": "Uses unique critical point over each cusp value, local polar length2, nonzero Q(kernel), and irreducibility of the degree84 cusp factor.",
+  "seconds": 11.431040059000225
+}

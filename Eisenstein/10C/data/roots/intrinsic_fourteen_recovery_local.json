@@ -1,0 +1,1459 @@
+{
+  "scope": "Interval-certified local cubic-cover labels; outside transport is separate.",
+  "steps": [
+    {
+      "step": 0,
+      "action": [
+        "c2",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        1,
+        0,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6379913313695075,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6379913313116286,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.289911075699542,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "action": [
+        "b2",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6386816665415573,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.38009465144557036,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.22002308715876664,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "action": [
+        "a",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6387968458463216,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 67,
+          "rejected_step_proposals": 2,
+          "min_relative_Rouche_margin": 0.05192530721097087,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 66,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 83,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.020018029569369225,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 82,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "action": [
+        "b3",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.638830642520615,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 73,
+          "rejected_step_proposals": 5,
+          "min_relative_Rouche_margin": 0.0316743603306448,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 72,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 82,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.00283704308638041,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 81,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "action": [
+        "c3",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388416808219034,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 83,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.010583327692317838,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 82,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 89,
+          "rejected_step_proposals": 11,
+          "min_relative_Rouche_margin": 0.00946718572528463,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 88,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "action": [
+        "d3",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388416773826694,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 89,
+          "rejected_step_proposals": 11,
+          "min_relative_Rouche_margin": 0.009467185725315711,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 88,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 83,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.010583327692347844,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 82,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "action": [
+        "b1",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388495119769397,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 80,
+          "rejected_step_proposals": 8,
+          "min_relative_Rouche_margin": 0.016299340195275017,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 79,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 197,
+          "rejected_step_proposals": 43,
+          "min_relative_Rouche_margin": 0.0013777363801685772,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 196,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "action": [
+        "a",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388660403992916,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 100,
+          "rejected_step_proposals": 15,
+          "min_relative_Rouche_margin": 0.011212628309805283,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 99,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 182,
+          "rejected_step_proposals": 40,
+          "min_relative_Rouche_margin": 0.005881075362753106,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 181,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "action": [
+        "d2",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388695863126608,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 138,
+          "rejected_step_proposals": 27,
+          "min_relative_Rouche_margin": 0.008308523922291552,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 137,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 121,
+          "rejected_step_proposals": 21,
+          "min_relative_Rouche_margin": 0.004264066824297304,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 120,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "action": [
+        "d3",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388327644978856,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 125,
+          "rejected_step_proposals": 22,
+          "min_relative_Rouche_margin": 0.008155649545350228,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 124,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 128,
+          "rejected_step_proposals": 24,
+          "min_relative_Rouche_margin": 0.006208911356881433,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 127,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "action": [
+        "b2",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388327644978867,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 128,
+          "rejected_step_proposals": 24,
+          "min_relative_Rouche_margin": 0.006208911356892463,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 127,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 125,
+          "rejected_step_proposals": 22,
+          "min_relative_Rouche_margin": 0.008155649545343004,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 124,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "action": [
+        "b3",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388695854397964,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 121,
+          "rejected_step_proposals": 21,
+          "min_relative_Rouche_margin": 0.004264066824315604,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 120,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 138,
+          "rejected_step_proposals": 27,
+          "min_relative_Rouche_margin": 0.008308523922262886,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 137,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "action": [
+        "a",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388695846811531,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 138,
+          "rejected_step_proposals": 27,
+          "min_relative_Rouche_margin": 0.00830852392226699,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 137,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 121,
+          "rejected_step_proposals": 21,
+          "min_relative_Rouche_margin": 0.004264066824284686,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 120,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "action": [
+        "b1",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388653095314046,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 153,
+          "rejected_step_proposals": 31,
+          "min_relative_Rouche_margin": 0.004748525646093592,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 152,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 101,
+          "rejected_step_proposals": 15,
+          "min_relative_Rouche_margin": 0.004400251394274249,
+          "minimum_step": 0.001953125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 100,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "action": [
+        "t3",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6206032752668068,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.5667683167449539,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6171418205969744,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "action": [
+        "d2",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388416773826694,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 89,
+          "rejected_step_proposals": 11,
+          "min_relative_Rouche_margin": 0.009467185725315711,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 88,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 83,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.010583327692347844,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 82,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "action": [
+        "d3",
+        2
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        1,
+        2
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388416801662821,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 83,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.010583327692348387,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 82,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 89,
+          "rejected_step_proposals": 11,
+          "min_relative_Rouche_margin": 0.009467185725323648,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 88,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "action": [
+        "d3",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388416799705042,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 89,
+          "rejected_step_proposals": 11,
+          "min_relative_Rouche_margin": 0.009467185725311685,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 88,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 83,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.010583327692354105,
+          "minimum_step": 0.00390625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 82,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "action": [
+        "c3",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6388306461814052,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 82,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.0028370430863729037,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 81,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 73,
+          "rejected_step_proposals": 5,
+          "min_relative_Rouche_margin": 0.031674360330651116,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 72,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "action": [
+        "b3",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6387968490514904,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 83,
+          "rejected_step_proposals": 10,
+          "min_relative_Rouche_margin": 0.020018029569361988,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 82,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 67,
+          "rejected_step_proposals": 2,
+          "min_relative_Rouche_margin": 0.05192530721097578,
+          "minimum_step": 0.0078125,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 66,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "action": [
+        "a",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6386816677809717,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.2200230871587653,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.38009465144557303,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "action": [
+        "b2",
+        1
+      ],
+      "fixed_sheets_r_x_y": [
+        0,
+        2,
+        1
+      ],
+      "permutations_r_x_y": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "y_equals_r_x_r": true,
+      "x_recoverable_from_r_y": true,
+      "certificates": [
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6379913315162159,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.2899110756995427,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        },
+        {
+          "certified_segments": 64,
+          "rejected_step_proposals": 0,
+          "min_relative_Rouche_margin": 0.6379913305246214,
+          "minimum_step": 0.015625,
+          "interval_precision_decimal_digits": 55,
+          "initial_simple_root_containment": true,
+          "successive_disc_containments": 63,
+          "base_discs_pairwise_disjoint": true,
+          "final_label_interval_containment": true
+        }
+      ]
+    }
+  ],
+  "all_conjugacies": true,
+  "all_recoverable": true
+}

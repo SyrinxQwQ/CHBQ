@@ -1,0 +1,17 @@
+{
+  "nine_b/lattice/lattice_basics.py": {
+    "size": 9103
+  },
+  "ten_b/lattice/fi23_lattice_exact.json": {
+    "size": 39865
+  },
+  "ten_b/lattice/fi23_pair_primitivity.json": {
+    "size": 69927
+  },
+  "ten_b/lattice/fi23_trace_types.py": {
+    "size": 4221
+  },
+  "ten_c/roots/incidence_slice.json": {
+    "size": 24516
+  }
+}

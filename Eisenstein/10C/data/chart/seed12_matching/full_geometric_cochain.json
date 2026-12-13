@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "shape": [
+    296,
+    177144
+  ],
+  "applicable_cells": 46766016,
+  "nonzero_A_cells": 2451168,
+  "A_histogram": {
+    "0": 44314848,
+    "1": 817056,
+    "2": 817056,
+    "3": 817056
+  },
+  "invalid_kind_mark_sentinel": 255,
+  "all_tables_in_TC_mark_order": true,
+  "global18_old0_old27050_swap_applied": true
+}

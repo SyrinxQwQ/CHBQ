@@ -1,0 +1,385 @@
+{
+  "verified": true,
+  "irreducibility": [
+    {
+      "degree": 18,
+      "exponent": 1,
+      "irreducible_Q": true,
+      "witnesses": [
+        {
+          "prime": 101,
+          "factor_degrees": [
+            4,
+            14
+          ],
+          "linear_values": [],
+          "remaining_possible_degrees": [
+            0,
+            4,
+            14,
+            18
+          ]
+        },
+        {
+          "prime": 103,
+          "factor_degrees": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "linear_values": [
+            63
+          ],
+          "remaining_possible_degrees": [
+            0,
+            4,
+            14,
+            18
+          ]
+        },
+        {
+          "prime": 107,
+          "factor_degrees": [
+            1,
+            1,
+            5,
+            11
+          ],
+          "linear_values": [
+            79,
+            48
+          ],
+          "remaining_possible_degrees": [
+            0,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "degree": 159,
+      "exponent": 2,
+      "irreducible_Q": true,
+      "witnesses": [
+        {
+          "prime": 101,
+          "factor_degrees": [
+            1,
+            3,
+            5,
+            16,
+            20,
+            114
+          ],
+          "linear_values": [
+            89
+          ],
+          "remaining_possible_degrees": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            29,
+            36,
+            37,
+            39,
+            40,
+            41,
+            42,
+            44,
+            45,
+            114,
+            115,
+            117,
+            118,
+            119,
+            120,
+            122,
+            123,
+            130,
+            131,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            142,
+            143,
+            150,
+            151,
+            153,
+            154,
+            155,
+            156,
+            158,
+            159
+          ]
+        },
+        {
+          "prime": 103,
+          "factor_degrees": [
+            1,
+            14,
+            24,
+            46,
+            74
+          ],
+          "linear_values": [
+            73
+          ],
+          "remaining_possible_degrees": [
+            0,
+            1,
+            24,
+            25,
+            39,
+            120,
+            134,
+            135,
+            158,
+            159
+          ]
+        },
+        {
+          "prime": 107,
+          "factor_degrees": [
+            3,
+            5,
+            36,
+            115
+          ],
+          "linear_values": [],
+          "remaining_possible_degrees": [
+            0,
+            39,
+            120,
+            159
+          ]
+        },
+        {
+          "prime": 113,
+          "factor_degrees": [
+            2,
+            4,
+            26,
+            28,
+            32,
+            67
+          ],
+          "linear_values": [],
+          "remaining_possible_degrees": [
+            0,
+            159
+          ]
+        }
+      ]
+    },
+    {
+      "degree": 72,
+      "exponent": 3,
+      "irreducible_Q": true,
+      "witnesses": [
+        {
+          "prime": 101,
+          "factor_degrees": [
+            8,
+            10,
+            11,
+            11,
+            32
+          ],
+          "linear_values": [],
+          "remaining_possible_degrees": [
+            0,
+            8,
+            10,
+            11,
+            18,
+            19,
+            21,
+            22,
+            29,
+            30,
+            32,
+            40,
+            42,
+            43,
+            50,
+            51,
+            53,
+            54,
+            61,
+            62,
+            64,
+            72
+          ]
+        },
+        {
+          "prime": 103,
+          "factor_degrees": [
+            4,
+            12,
+            12,
+            20,
+            24
+          ],
+          "linear_values": [],
+          "remaining_possible_degrees": [
+            0,
+            32,
+            40,
+            72
+          ]
+        },
+        {
+          "prime": 107,
+          "factor_degrees": [
+            72
+          ],
+          "linear_values": [],
+          "remaining_possible_degrees": [
+            0,
+            72
+          ]
+        },
+        {
+          "prime": 109,
+          "factor_degrees": [
+            1,
+            1,
+            2,
+            4,
+            20,
+            44
+          ],
+          "linear_values": [
+            71,
+            55
+          ],
+          "remaining_possible_degrees": [
+            0,
+            72
+          ]
+        }
+      ]
+    }
+  ],
+  "nodes": {
+    "prime": 103,
+    "v": 73,
+    "u": 82,
+    "polar_algebra_dimension": 2,
+    "standard_monomials": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "groebner_basis": [
+      "mu**2 - 42*mu + 6",
+      "a - 36*mu + 47",
+      "b + 31*mu - 9",
+      "c + 27*mu + 14",
+      "d - 24*mu - 2",
+      "la - 29*mu + 38"
+    ],
+    "H1_characteristic_polynomial": "lambda**2 - 113*lambda + 1006",
+    "slope_discriminant": 93,
+    "norm_det_polar_Jacobian": 58,
+    "conclusion": "two distinct nonsingular critical points, each A1; distinct H1 slopes give transverse discriminant node and a nonsingular Hensel lift"
+  },
+  "cusps": {
+    "prime": 109,
+    "v": 55,
+    "u": 24,
+    "polar_algebra_dimension": 2,
+    "standard_monomials": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "groebner_basis": [
+      "mu**2 - 10*mu + 25",
+      "a + 11*mu + 2",
+      "b - 43*mu + 24",
+      "c + 29*mu + 54",
+      "d + 53*mu - 53",
+      "la + 35*mu - 2"
+    ],
+    "point": [
+      52,
+      82,
+      19,
+      6,
+      45,
+      5
+    ],
+    "polar_Jacobian_rank": 5,
+    "right_kernel": [
+      98,
+      43,
+      80,
+      56,
+      74,
+      1
+    ],
+    "left_kernel": [
+      13,
+      37,
+      29,
+      65,
+      17,
+      1
+    ],
+    "fold_second_derivative": 26,
+    "parameter_unfolding": 36,
+    "Hensel_7x7_Jacobian_determinant": 28,
+    "conclusion": "one length-two critical point on smooth K3 locus; corank-one Hessian, nonzero cubic in the critical direction, and versal (u,v) unfolding: A2"
+  },
+  "seconds": 1.1950828270000784
+}

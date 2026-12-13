@@ -1,0 +1,1605 @@
+{
+  "verified": true,
+  "pair_count": 27,
+  "triangle_count": 54,
+  "complete_norm3_candidates": 115,
+  "complete_long_candidates": 6,
+  "norm3_covering_bound": "|h(tau,r)|^2 <= 9+3sqrt(3)",
+  "long_covering_bound": "certified rational ball sinh^2(radius)<1/4",
+  "orthogonality": [
+    {
+      "long": "B1",
+      "nonorthogonal_standard_nodes": [
+        "d1",
+        "s",
+        "e23"
+      ]
+    },
+    {
+      "long": "B2",
+      "nonorthogonal_standard_nodes": [
+        "d2",
+        "s",
+        "e13"
+      ]
+    },
+    {
+      "long": "B3",
+      "nonorthogonal_standard_nodes": [
+        "d3",
+        "s",
+        "e12"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "long": "B1",
+      "node": "a",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -963452808,
+          949855824
+        ]
+      ],
+      "normal_roots": [
+        57
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "b1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        0
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "c1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        48
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "b2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        2
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "c2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        99
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "d2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        3
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            3
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            3
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "b3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        4
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "c3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        108
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B1",
+      "node": "d3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        5
+      ],
+      "normal_long_roots": [
+        0
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            5
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            5
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "a",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -963452808,
+          949855824
+        ]
+      ],
+      "normal_roots": [
+        57
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "b1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        0
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "c1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        48
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "d1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        1
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            1
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            1
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "b2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        2
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "c2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        99
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "b3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        4
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "c3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        108
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B2",
+      "node": "d3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        5
+      ],
+      "normal_long_roots": [
+        4
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            5
+          ],
+          "long_hits": [
+            4
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            5
+          ],
+          "long_hits": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "a",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -21931488,
+          1648617552
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -963452808,
+          949855824
+        ]
+      ],
+      "normal_roots": [
+        57
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "b1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        0
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "c1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        48
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "d1",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        1
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            1
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            1
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "b2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        2
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "c2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        99
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "d2",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        3
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            3
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            3
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "b3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -172904688,
+          1736264160
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -1063978560,
+          1008451944
+        ]
+      ],
+      "normal_roots": [
+        4
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "long": "B3",
+      "node": "c3",
+      "projection_loss_times_6": [
+        [
+          18,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "strict_long_ball_margins": [
+        [
+          -216444096,
+          2024824608
+        ],
+        [
+          -23070960,
+          1647838944
+        ],
+        [
+          -1038718512,
+          1365811848
+        ],
+        [
+          -964839168,
+          948994920
+        ]
+      ],
+      "normal_roots": [
+        108
+      ],
+      "normal_long_roots": [
+        5
+      ],
+      "triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            5
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            5
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "conclusion": "The three standard long half-circles commute, by complete exact transport corridors and local G4 x C3, with the nine Y333 meridians excluding the corresponding d_i."
+}

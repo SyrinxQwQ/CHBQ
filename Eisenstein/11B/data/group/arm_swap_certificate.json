@@ -1,0 +1,21 @@
+{
+  "degree": 920808,
+  "arm_swap_generator_indices": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    2,
+    3,
+    4,
+    5,
+    10,
+    11
+  ],
+  "normal_long_words_swapped": true,
+  "spider_mapped_to_conjugate_inverse": true,
+  "kernel_z_action": "fixed",
+  "implementing_unique_involution_parity": "even",
+  "all_checks_on_all_points": true
+}

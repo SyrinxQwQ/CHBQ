@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "actual_worker_reports_rebound": 8,
+  "disjoint_complete_intervals": [
+    [
+      0,
+      22143
+    ],
+    [
+      22143,
+      44286
+    ],
+    [
+      44286,
+      66429
+    ],
+    [
+      66429,
+      88572
+    ],
+    [
+      88572,
+      110715
+    ],
+    [
+      110715,
+      132858
+    ],
+    [
+      132858,
+      155001
+    ],
+    [
+      155001,
+      177144
+    ]
+  ],
+  "marks_checked": 177144,
+  "source_instances_checked": 43931712,
+  "local_instances_checked": 2834304,
+  "total_instances_checked": 46766016,
+  "normal_code_histogram": [
+    44314848,
+    817056,
+    817056,
+    817056
+  ],
+  "all296_kind_counts_match_each_worker_geometry": true,
+  "frozen_executable_and_all_sources_unchanged": true,
+  "finite_geometric_mismatches": 0,
+  "seconds": 0.12618235999980243,
+  "scope": "Exact independent coverage and frozen-build audit of the completed exhaustive run; no partial worker or pilot substitutes for a complete interval."
+}

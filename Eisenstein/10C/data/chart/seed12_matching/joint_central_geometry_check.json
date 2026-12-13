@@ -1,0 +1,205 @@
+{
+  "complete_targets": 8,
+  "total_targets": 8,
+  "all_complete_targets_match": true,
+  "results": [
+    {
+      "SLP_word": 814311,
+      "length_parity": 1,
+      "two_cells": 657,
+      "family_counts": {
+        "pair": 328,
+        "local3": 53,
+        "local2": 75,
+        "triangle": 200,
+        "full": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 1,
+        "local3": 0,
+        "local2": 0,
+        "triangle": 2,
+        "full": 0
+      },
+      "known_geometric_A_sum": 3,
+      "finite_1706_A": 3,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    },
+    {
+      "SLP_word": 436639,
+      "length_parity": 0,
+      "two_cells": 436,
+      "family_counts": {
+        "pair": 239,
+        "local3": 27,
+        "local2": 45,
+        "triangle": 124,
+        "local1": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 2,
+        "local3": 0,
+        "local2": 0,
+        "triangle": 2,
+        "local1": 3
+      },
+      "known_geometric_A_sum": 3,
+      "finite_1706_A": 3,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    },
+    {
+      "SLP_word": 441004,
+      "length_parity": 0,
+      "two_cells": 470,
+      "family_counts": {
+        "pair": 242,
+        "local3": 37,
+        "local2": 49,
+        "triangle": 141,
+        "local1": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 1,
+        "local3": 0,
+        "local2": 0,
+        "triangle": 1,
+        "local1": 3
+      },
+      "known_geometric_A_sum": 3,
+      "finite_1706_A": 3,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    },
+    {
+      "SLP_word": -445894,
+      "length_parity": 0,
+      "two_cells": 471,
+      "family_counts": {
+        "pair": 243,
+        "local3": 37,
+        "local2": 49,
+        "triangle": 141,
+        "local1": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 1,
+        "local3": 0,
+        "local2": 0,
+        "triangle": 1,
+        "local1": 3
+      },
+      "known_geometric_A_sum": 3,
+      "finite_1706_A": 3,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    },
+    {
+      "SLP_word": 448936,
+      "length_parity": 0,
+      "two_cells": 471,
+      "family_counts": {
+        "pair": 243,
+        "local3": 37,
+        "local2": 49,
+        "triangle": 141,
+        "local1": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 1,
+        "local3": 0,
+        "local2": 0,
+        "triangle": 1,
+        "local1": 3
+      },
+      "known_geometric_A_sum": 3,
+      "finite_1706_A": 3,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    },
+    {
+      "SLP_word": 455858,
+      "length_parity": 0,
+      "two_cells": 437,
+      "family_counts": {
+        "pair": 240,
+        "local3": 27,
+        "local2": 45,
+        "triangle": 124,
+        "local1": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 2,
+        "local3": 0,
+        "local2": 0,
+        "triangle": 2,
+        "local1": 3
+      },
+      "known_geometric_A_sum": 3,
+      "finite_1706_A": 3,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    },
+    {
+      "SLP_word": 787163,
+      "length_parity": 1,
+      "two_cells": 553,
+      "family_counts": {
+        "pair": 333,
+        "triangle": 118,
+        "local2": 80,
+        "full": 5,
+        "local3": 16,
+        "local1": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 1,
+        "triangle": 2,
+        "local2": 0,
+        "full": 0,
+        "local3": 0,
+        "local1": 3
+      },
+      "known_geometric_A_sum": 0,
+      "finite_1706_A": 0,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    },
+    {
+      "SLP_word": 787179,
+      "length_parity": 1,
+      "two_cells": 554,
+      "family_counts": {
+        "pair": 334,
+        "triangle": 118,
+        "local2": 80,
+        "full": 5,
+        "local3": 16,
+        "local1": 1
+      },
+      "geometric_family_A_sums": {
+        "pair": 1,
+        "triangle": 2,
+        "local2": 0,
+        "full": 0,
+        "local3": 0,
+        "local1": 3
+      },
+      "known_geometric_A_sum": 0,
+      "finite_1706_A": 0,
+      "pending_full_cells": [],
+      "complete": true,
+      "matched": true
+    }
+  ],
+  "seconds": 45.19722071599972,
+  "scope": "Eight selected complete central-defect comparisons only. Matching does not assert a global all-trace4.G cover."
+}

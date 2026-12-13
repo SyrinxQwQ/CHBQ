@@ -1,0 +1,310 @@
+{
+  "cases": [
+    {
+      "branch": 0,
+      "Prym_gamma": 3,
+      "Prym_reference": 0,
+      "stages": [
+        {
+          "name": "s",
+          "slices": [
+            {
+              "commutant_F4_dimension": 4,
+              "selfadjoint_F2_dimension": 4,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e12",
+          "slices": [
+            {
+              "commutant_F4_dimension": 6,
+              "selfadjoint_F2_dimension": 6,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e13",
+          "slices": [
+            {
+              "commutant_F4_dimension": 5,
+              "selfadjoint_F2_dimension": 5,
+              "affine_F2_dimension": 1,
+              "enumerated": 2,
+              "square_zero": 2,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e23",
+          "slices": [
+            {
+              "commutant_F4_dimension": 5,
+              "selfadjoint_F2_dimension": 5,
+              "affine_F2_dimension": 1,
+              "enumerated": 2,
+              "square_zero": 2,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        }
+      ],
+      "complete_extensions": 1,
+      "standard_matches": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "branch": 0,
+      "Prym_gamma": 2,
+      "Prym_reference": 1,
+      "stages": [
+        {
+          "name": "s",
+          "slices": [
+            {
+              "commutant_F4_dimension": 4,
+              "selfadjoint_F2_dimension": 4,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e12",
+          "slices": [
+            {
+              "commutant_F4_dimension": 6,
+              "selfadjoint_F2_dimension": 6,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 0,
+              "rank6": 0,
+              "braid": 0
+            }
+          ],
+          "remaining_states": 0
+        }
+      ],
+      "complete_extensions": 0,
+      "standard_matches": []
+    },
+    {
+      "branch": 1,
+      "Prym_gamma": 3,
+      "Prym_reference": 0,
+      "stages": [
+        {
+          "name": "s",
+          "slices": [
+            {
+              "commutant_F4_dimension": 5,
+              "selfadjoint_F2_dimension": 5,
+              "affine_F2_dimension": 1,
+              "enumerated": 2,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e12",
+          "slices": [
+            {
+              "commutant_F4_dimension": 8,
+              "selfadjoint_F2_dimension": 8,
+              "affine_F2_dimension": null,
+              "enumerated": 0,
+              "square_zero": 0,
+              "rank6": 0,
+              "braid": 0
+            }
+          ],
+          "remaining_states": 0
+        }
+      ],
+      "complete_extensions": 0,
+      "standard_matches": []
+    },
+    {
+      "branch": 1,
+      "Prym_gamma": 2,
+      "Prym_reference": 1,
+      "stages": [
+        {
+          "name": "s",
+          "slices": [
+            {
+              "commutant_F4_dimension": 5,
+              "selfadjoint_F2_dimension": 5,
+              "affine_F2_dimension": 1,
+              "enumerated": 2,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e12",
+          "slices": [
+            {
+              "commutant_F4_dimension": 8,
+              "selfadjoint_F2_dimension": 8,
+              "affine_F2_dimension": null,
+              "enumerated": 0,
+              "square_zero": 0,
+              "rank6": 0,
+              "braid": 0
+            }
+          ],
+          "remaining_states": 0
+        }
+      ],
+      "complete_extensions": 0,
+      "standard_matches": []
+    },
+    {
+      "branch": 2,
+      "Prym_gamma": 3,
+      "Prym_reference": 0,
+      "stages": [
+        {
+          "name": "s",
+          "slices": [
+            {
+              "commutant_F4_dimension": 4,
+              "selfadjoint_F2_dimension": 4,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e12",
+          "slices": [
+            {
+              "commutant_F4_dimension": 6,
+              "selfadjoint_F2_dimension": 6,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 0,
+              "rank6": 0,
+              "braid": 0
+            }
+          ],
+          "remaining_states": 0
+        }
+      ],
+      "complete_extensions": 0,
+      "standard_matches": []
+    },
+    {
+      "branch": 2,
+      "Prym_gamma": 2,
+      "Prym_reference": 1,
+      "stages": [
+        {
+          "name": "s",
+          "slices": [
+            {
+              "commutant_F4_dimension": 4,
+              "selfadjoint_F2_dimension": 4,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e12",
+          "slices": [
+            {
+              "commutant_F4_dimension": 6,
+              "selfadjoint_F2_dimension": 6,
+              "affine_F2_dimension": 0,
+              "enumerated": 1,
+              "square_zero": 1,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e13",
+          "slices": [
+            {
+              "commutant_F4_dimension": 5,
+              "selfadjoint_F2_dimension": 5,
+              "affine_F2_dimension": 1,
+              "enumerated": 2,
+              "square_zero": 2,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        },
+        {
+          "name": "e23",
+          "slices": [
+            {
+              "commutant_F4_dimension": 5,
+              "selfadjoint_F2_dimension": 5,
+              "affine_F2_dimension": 1,
+              "enumerated": 2,
+              "square_zero": 2,
+              "rank6": 1,
+              "braid": 1
+            }
+          ],
+          "remaining_states": 1
+        }
+      ],
+      "complete_extensions": 1,
+      "standard_matches": [
+        [
+          1
+        ]
+      ]
+    }
+  ],
+  "seconds": 26.716561020999507,
+  "geometric_Prym_source": "relations/k33_prym_phase.json",
+  "Prym_exact_label_matches_verified": 24,
+  "scope": "Exhaustive extensions in all Mat27(F4), with unitary rank-six involutions and exact labelled six-dimensional Prym blocks. No cubic or E6-Lie constraint imposed."
+}

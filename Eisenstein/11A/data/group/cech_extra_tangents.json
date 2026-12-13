@@ -1,0 +1,171 @@
+{
+  "verified": true,
+  "scope": "Actual source rewrites and matrices modulo physical T4; geometry of tangent placement is independently certified.",
+  "marked_source_objects": 59040,
+  "source_arrows": 34,
+  "input_relations": 2113,
+  "seed_node_indices_zero_based": [
+    5,
+    19,
+    24,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "weighted_SLP_nodes": 3011054,
+  "used_SLP_nodes": 648,
+  "queries": [
+    {
+      "signed_one_based_word": [
+        5,
+        21,
+        -5
+      ],
+      "seed_SLP_factors": [
+        0,
+        29512,
+        29512,
+        -29512,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": false
+    },
+    {
+      "signed_one_based_word": [
+        10,
+        24,
+        -10
+      ],
+      "seed_SLP_factors": [
+        0,
+        -3213,
+        -4007,
+        3213,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": true
+    },
+    {
+      "signed_one_based_word": [
+        24,
+        29,
+        -24
+      ],
+      "seed_SLP_factors": [
+        0,
+        3882,
+        9,
+        -3882,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": true
+    },
+    {
+      "signed_one_based_word": [
+        27,
+        3,
+        -27
+      ],
+      "seed_SLP_factors": [
+        0,
+        -3152,
+        9,
+        3152,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": true
+    },
+    {
+      "signed_one_based_word": [
+        27,
+        28,
+        -27
+      ],
+      "seed_SLP_factors": [
+        0,
+        -3152,
+        -3152,
+        3152,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": false
+    },
+    {
+      "signed_one_based_word": [
+        28,
+        5,
+        -28
+      ],
+      "seed_SLP_factors": [
+        0,
+        1755,
+        10344,
+        -1755,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": false
+    },
+    {
+      "signed_one_based_word": [
+        29,
+        10,
+        -29
+      ],
+      "seed_SLP_factors": [
+        0,
+        1721,
+        1721,
+        -1721,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": true
+    },
+    {
+      "signed_one_based_word": [
+        29,
+        28,
+        -29
+      ],
+      "seed_SLP_factors": [
+        0,
+        1721,
+        6,
+        -1721,
+        0
+      ],
+      "matrix_square_is_one": true,
+      "commutes_origin": true,
+      "commutes_node17_L7": true,
+      "commutes_node13_L12": true
+    }
+  ],
+  "checks_are_in_one_actual_pencil_dictionary": true,
+  "elapsed_seconds": 5.245868444442749
+}

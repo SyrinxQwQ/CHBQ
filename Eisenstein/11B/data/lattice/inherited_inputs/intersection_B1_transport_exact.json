@@ -1,0 +1,4186 @@
+{
+  "verified": true,
+  "mode": "B1",
+  "triangle_count_per_candidate_kind": 18,
+  "scope": "Complete all-ambient-trace common-local-chart transport certificates; global chart gluing and generators remain separate.",
+  "triangles": [
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          318130632,
+          1265260716
+        ]
+      ],
+      "support_indices": [
+        5468
+      ],
+      "hit_indices": [
+        5468
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "a"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -188702028,
+          1053829926
+        ],
+        [
+          318130632,
+          1265260716
+        ]
+      ],
+      "support_indices": [
+        5468
+      ],
+      "hit_indices": [
+        5468
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        5468
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "a"
+      ],
+      "side": "a",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          298316160,
+          1223385156
+        ]
+      ],
+      "support_indices": [
+        4839
+      ],
+      "hit_indices": [
+        4839
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b1"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -217524294,
+          1019327040
+        ],
+        [
+          298316160,
+          1223385156
+        ]
+      ],
+      "support_indices": [
+        4839
+      ],
+      "hit_indices": [
+        4839
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        4839
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b1"
+      ],
+      "side": "b1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          706823388,
+          1419984000
+        ]
+      ],
+      "support_indices": [
+        3238
+      ],
+      "hit_indices": [
+        3238
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c1"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          183061890,
+          1202910264
+        ],
+        [
+          706823388,
+          1419984000
+        ]
+      ],
+      "support_indices": [
+        3238
+      ],
+      "hit_indices": [
+        3238
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        3238
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c1"
+      ],
+      "side": "c1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          -903039570,
+          659862396
+        ]
+      ],
+      "support_indices": [
+        692,
+        1470
+      ],
+      "hit_indices": [
+        692,
+        1470
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d1"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -316819926,
+          990672192
+        ],
+        [
+          -903039570,
+          659862396
+        ]
+      ],
+      "support_indices": [
+        692,
+        1470
+      ],
+      "hit_indices": [
+        692,
+        1470
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        1470
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d1"
+      ],
+      "side": "d1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          563784372,
+          1384438680
+        ]
+      ],
+      "support_indices": [
+        5396
+      ],
+      "hit_indices": [
+        5396
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b2"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          40167216,
+          1172603862
+        ],
+        [
+          563784372,
+          1384438680
+        ]
+      ],
+      "support_indices": [
+        5396
+      ],
+      "hit_indices": [
+        5396
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        5396
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b2"
+      ],
+      "side": "b2",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          488364192,
+          1292300604
+        ]
+      ],
+      "support_indices": [
+        5341
+      ],
+      "hit_indices": [
+        5341
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c2"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -24036624,
+          1079013762
+        ],
+        [
+          488364192,
+          1292300604
+        ]
+      ],
+      "support_indices": [
+        5341
+      ],
+      "hit_indices": [
+        5341
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        5341
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c2"
+      ],
+      "side": "c2",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          271216404,
+          1218611304
+        ]
+      ],
+      "support_indices": [
+        5284
+      ],
+      "hit_indices": [
+        5284
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d2"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -243974376,
+          1015202862
+        ],
+        [
+          271216404,
+          1218611304
+        ]
+      ],
+      "support_indices": [
+        5284
+      ],
+      "hit_indices": [
+        5284
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        5284
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d2"
+      ],
+      "side": "d2",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          567525600,
+          1435238316
+        ]
+      ],
+      "support_indices": [
+        5465
+      ],
+      "hit_indices": [
+        5465
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b3"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          42218622,
+          1221713676
+        ],
+        [
+          567525600,
+          1435238316
+        ]
+      ],
+      "support_indices": [
+        5465
+      ],
+      "hit_indices": [
+        5465
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        5465
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b3"
+      ],
+      "side": "b3",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          300374748,
+          1189593288
+        ]
+      ],
+      "support_indices": [
+        5456
+      ],
+      "hit_indices": [
+        5456
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c3"
+      ],
+      "side": "B1",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -202572126,
+          979457760
+        ],
+        [
+          300374748,
+          1189593288
+        ]
+      ],
+      "support_indices": [
+        5456
+      ],
+      "hit_indices": [
+        5456
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [],
+      "target_foot_indices": [
+        5456
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c3"
+      ],
+      "side": "c3",
+      "candidate_norm": 3,
+      "candidate_count": 5469,
+      "candidate_source": "ten_c/roots/spider_fan_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          318130632,
+          1265260716
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "a"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -188702028,
+          1053829926
+        ],
+        [
+          318130632,
+          1265260716
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "a"
+      ],
+      "side": "a",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          298316160,
+          1223385156
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b1"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -217524294,
+          1019327040
+        ],
+        [
+          298316160,
+          1223385156
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b1"
+      ],
+      "side": "b1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          706823388,
+          1419984000
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c1"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          183061890,
+          1202910264
+        ],
+        [
+          706823388,
+          1419984000
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c1"
+      ],
+      "side": "c1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          -903039570,
+          659862396
+        ]
+      ],
+      "support_indices": [
+        2,
+        70,
+        224,
+        580
+      ],
+      "hit_indices": [
+        2,
+        70,
+        224,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d1"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -316819926,
+          990672192
+        ],
+        [
+          -903039570,
+          659862396
+        ]
+      ],
+      "support_indices": [
+        2,
+        70,
+        224,
+        580
+      ],
+      "hit_indices": [
+        2,
+        70,
+        224,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d1"
+      ],
+      "side": "d1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          563784372,
+          1384438680
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b2"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          40167216,
+          1172603862
+        ],
+        [
+          563784372,
+          1384438680
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b2"
+      ],
+      "side": "b2",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          488364192,
+          1292300604
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c2"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -24036624,
+          1079013762
+        ],
+        [
+          488364192,
+          1292300604
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c2"
+      ],
+      "side": "c2",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          271216404,
+          1218611304
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d2"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -243974376,
+          1015202862
+        ],
+        [
+          271216404,
+          1218611304
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "d2"
+      ],
+      "side": "d2",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          567525600,
+          1435238316
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b3"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          42218622,
+          1221713676
+        ],
+        [
+          567525600,
+          1435238316
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "b3"
+      ],
+      "side": "b3",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          313101936,
+          1527825132
+        ],
+        [
+          300374748,
+          1189593288
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [
+        2
+      ],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c3"
+      ],
+      "side": "B1",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "radius_margin_polynomials": [
+        [
+          -218301426,
+          1308204108
+        ],
+        [
+          -202572126,
+          979457760
+        ],
+        [
+          300374748,
+          1189593288
+        ]
+      ],
+      "support_indices": [
+        2,
+        580
+      ],
+      "hit_indices": [
+        2,
+        580
+      ],
+      "bad_indices": [],
+      "normal_containing_triangle_indices": [
+        580
+      ],
+      "target_foot_indices": [],
+      "bad_boundary": [],
+      "support_tags": [
+        "B1",
+        "c3"
+      ],
+      "side": "c3",
+      "candidate_norm": 6,
+      "candidate_count": 600,
+      "candidate_source": "ten_c/roots/spider_fan_long_candidates.json",
+      "support_root_columns": [
+        [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "failures": [],
+  "seconds": 5.42913519800004
+}

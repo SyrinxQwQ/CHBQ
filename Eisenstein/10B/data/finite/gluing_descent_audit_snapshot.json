@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Review of the actual ordered-line pair, whole-overlap and inertia-tuple descent in proof.md Sections 7-10, with the exact finite and arithmetic certificates listed below. Upstream Fi22, local completion and global generation are stated in proof.md Sections 2-6.",
+  "all_trace_triangle_rows_checked": 74,
+  "mixed_ribbon_rows": 18,
+  "further_common_source_rows": 56,
+  "strict_positive_exact_radius_margins_checked": 222,
+  "candidate_source_hash_links_checked": 74,
+  "primitive_supports_checked": 17,
+  "all_eight_pair_and_seven_recursive_root_line_identifications_pass": true,
+  "actual_ordered_line_pair_scope_reviewed": true,
+  "normal_inertia_tuple_cover_and_retained_band_identification_reviewed": true,
+  "A3_full_monodromy_not_required": true,
+  "new_exhaustive_candidate_enumeration_run_by_this_audit": false,
+  "perfectness_proved_directly_on_actual_ordered_line_source": true,
+  "entire_vector_framed_source_perfectness_asserted": false,
+  "vector_to_line_surjectivity_used_only_for_sign_coset_scope": true
+}

@@ -1,0 +1,117 @@
+{
+  "verified": true,
+  "scope": "Exact finite local root and phase actions; global sign cover is proved separately.",
+  "G_L3_order": 648,
+  "L2_normalizer_order": 72,
+  "tangential_kernel_order": 24,
+  "tangential_quotient_order": 3,
+  "normal_L2_frame": "first two chain coordinate vectors",
+  "perpendicular_vector": [
+    [
+      -1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "perpendicular_vector_norm": 6,
+  "P3_power_4_scalar": [
+    0,
+    1
+  ],
+  "P4_power_10_scalar": [
+    0,
+    1
+  ],
+  "scalar_normal_actions": [
+    {
+      "normal_scalar": [
+        1,
+        0
+      ],
+      "transverse_scalar": [
+        1,
+        0
+      ]
+    },
+    {
+      "normal_scalar": [
+        -1,
+        0
+      ],
+      "transverse_scalar": [
+        1,
+        0
+      ]
+    },
+    {
+      "normal_scalar": [
+        0,
+        -1
+      ],
+      "transverse_scalar": [
+        0,
+        1
+      ]
+    },
+    {
+      "normal_scalar": [
+        1,
+        1
+      ],
+      "transverse_scalar": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "normal_scalar": [
+        0,
+        1
+      ],
+      "transverse_scalar": [
+        0,
+        1
+      ]
+    },
+    {
+      "normal_scalar": [
+        -1,
+        -1
+      ],
+      "transverse_scalar": [
+        -1,
+        -1
+      ]
+    }
+  ],
+  "transverse_eigenvalue_histogram": {
+    "(1, 0)": 24,
+    "(0, 1)": 24,
+    "(-1, -1)": 24
+  },
+  "raw_generic_multiplicities": {
+    "ordinary": 3,
+    "filled_L3": 24
+  },
+  "effective_projective_generic_orders": {
+    "ordinary": 3,
+    "filled_L3": 3
+  },
+  "normalized_base_multiplicities": {
+    "ordinary": 1,
+    "filled_L3": 8
+  },
+  "signs": {
+    "ordinary_meridian": -1,
+    "filled_meridian": 1
+  },
+  "automorphic_weight": 24,
+  "square_root_weight": 12
+}

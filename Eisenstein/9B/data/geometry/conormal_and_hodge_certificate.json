@@ -1,0 +1,209 @@
+{
+  "verified": true,
+  "conormal_cubic": "25*y0**3 + 25*y1**3 + 25*y2**3 + 25*y3**3 + 25*y4**3 - (y0 + y1 + y2 + y3 + y4)**3",
+  "six_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    -5
+  ],
+  "proper_zero_sum_subsets": [],
+  "hessian_at_unique_node": [
+    [
+      120,
+      -30,
+      -30,
+      -30,
+      -30
+    ],
+    [
+      -30,
+      120,
+      -30,
+      -30,
+      -30
+    ],
+    [
+      -30,
+      -30,
+      120,
+      -30,
+      -30
+    ],
+    [
+      -30,
+      -30,
+      -30,
+      120,
+      -30
+    ],
+    [
+      -30,
+      -30,
+      -30,
+      -30,
+      120
+    ]
+  ],
+  "projective_hessian_rank": 4,
+  "algebraic_lattice_gram": [
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      -2
+    ],
+    [
+      0,
+      -2,
+      4
+    ]
+  ],
+  "determinant": 36,
+  "prime_overlattice_tests": {
+    "2": [
+      {
+        "numerator": [
+          0,
+          0,
+          1
+        ],
+        "denominator": 2,
+        "norm": "1",
+        "degree": "0",
+        "integral": true,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          0,
+          1,
+          0
+        ],
+        "denominator": 2,
+        "norm": "1",
+        "degree": "0",
+        "integral": true,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          0,
+          1,
+          1
+        ],
+        "denominator": 2,
+        "norm": "1",
+        "degree": "0",
+        "integral": true,
+        "compatible_with_characteristic_h_squared": false
+      }
+    ],
+    "3": [
+      {
+        "numerator": [
+          0,
+          1,
+          2
+        ],
+        "denominator": 3,
+        "norm": "4/3",
+        "degree": "0",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          0,
+          2,
+          1
+        ],
+        "denominator": 3,
+        "norm": "4/3",
+        "degree": "0",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          1,
+          0,
+          0
+        ],
+        "denominator": 3,
+        "norm": "1/3",
+        "degree": "1",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          1,
+          1,
+          2
+        ],
+        "denominator": 3,
+        "norm": "5/3",
+        "degree": "1",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          1,
+          2,
+          1
+        ],
+        "denominator": 3,
+        "norm": "5/3",
+        "degree": "1",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          2,
+          0,
+          0
+        ],
+        "denominator": 3,
+        "norm": "4/3",
+        "degree": "2",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          2,
+          1,
+          2
+        ],
+        "denominator": 3,
+        "norm": "8/3",
+        "degree": "2",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      },
+      {
+        "numerator": [
+          2,
+          2,
+          1
+        ],
+        "denominator": 3,
+        "norm": "8/3",
+        "degree": "2",
+        "integral": false,
+        "compatible_with_characteristic_h_squared": false
+      }
+    ]
+  },
+  "all_characteristic_integral_overlattices_excluded": true,
+  "scope": "Small algebraic inputs; geometric singular-point uniqueness and the period argument are proved in the companion markdown."
+}

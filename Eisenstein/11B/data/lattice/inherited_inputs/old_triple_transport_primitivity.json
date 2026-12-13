@@ -1,0 +1,451 @@
+{
+  "verified": true,
+  "primitive_supports": [
+    {
+      "kind": "mixed_ribbon",
+      "labels": [
+        "f1",
+        "e1",
+        "a",
+        "b1",
+        "b2"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "pair_ribbon_standardization",
+      "labels": [
+        "f1",
+        "a",
+        "b1",
+        "b2"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "mixed_ribbon",
+      "labels": [
+        "f1",
+        "e1",
+        "a",
+        "b1",
+        "b3"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "pair_ribbon_standardization",
+      "labels": [
+        "f1",
+        "a",
+        "b1",
+        "b3"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "mixed_ribbon",
+      "labels": [
+        "f1",
+        "e1",
+        "a",
+        "b2",
+        "b3"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "pair_ribbon_standardization",
+      "labels": [
+        "f1",
+        "a",
+        "b2",
+        "b3"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "mixed_direct",
+      "labels": [
+        "f1",
+        "e1",
+        "a",
+        "c1"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "mixed_direct",
+      "labels": [
+        "f1",
+        "e1",
+        "a",
+        "c2"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "mixed_direct",
+      "labels": [
+        "f1",
+        "e1",
+        "a",
+        "d2"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "mixed_direct",
+      "labels": [
+        "f1",
+        "e1",
+        "a",
+        "c3"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "orthogonal_direct",
+      "labels": [
+        "f1",
+        "a",
+        "c1",
+        "c2"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "orthogonal_direct",
+      "labels": [
+        "f1",
+        "a",
+        "c1",
+        "d2"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "orthogonal_direct",
+      "labels": [
+        "f1",
+        "a",
+        "c1",
+        "c3"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "orthogonal_direct",
+      "labels": [
+        "f1",
+        "a",
+        "c1",
+        "x8"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "orthogonal_recursive_ribbon",
+      "labels": [
+        "f1",
+        "a",
+        "d1",
+        "c1",
+        "x6"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "orthogonal_recursive_ribbon",
+      "labels": [
+        "f1",
+        "a",
+        "d1",
+        "c1",
+        "x7"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "orthogonal_recursive_ribbon",
+      "labels": [
+        "f1",
+        "a",
+        "x6",
+        "c1",
+        "x7"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "all_eight_pair_root_lines_match_finite_source_words": true,
+  "all_seven_recursive_root_lines_match_finite_source_words": true,
+  "scope": "Actual primitive complete supports and root-line calibration. Based-word identity additionally uses the all-trace common-local-chart certificates."
+}

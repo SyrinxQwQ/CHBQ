@@ -1,0 +1,458 @@
+{
+  "verified": true,
+  "actual_source_labels": [
+    "origin",
+    "node5",
+    "node19",
+    "node24",
+    "node10",
+    "node11",
+    "node12",
+    "node13",
+    "node14",
+    "node15",
+    "node16",
+    "node17",
+    "node18"
+  ],
+  "physical_root_lines_in_integrally_selected_frame110": [
+    "L8",
+    "P0",
+    "P2",
+    "P11",
+    "L9",
+    "L2",
+    "L3",
+    "L12",
+    "L11",
+    "L5",
+    "L1",
+    "L7",
+    "L0"
+  ],
+  "initial_indices": [
+    0,
+    11,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "initial_dimension_steps": [
+    477,
+    307,
+    195,
+    123,
+    63,
+    32,
+    11,
+    10,
+    6,
+    6,
+    5,
+    5
+  ],
+  "initial_commutant_dimension": 5,
+  "extra_meridians": [
+    {
+      "word": [
+        5,
+        21,
+        -5
+      ],
+      "commutes_L12": false,
+      "commutant_dimension": 4
+    },
+    {
+      "word": [
+        10,
+        24,
+        -10
+      ],
+      "commutes_L12": true,
+      "commutant_dimension": 5
+    },
+    {
+      "word": [
+        24,
+        29,
+        -24
+      ],
+      "commutes_L12": true,
+      "commutant_dimension": 5
+    },
+    {
+      "word": [
+        27,
+        3,
+        -27
+      ],
+      "commutes_L12": true,
+      "commutant_dimension": 5
+    },
+    {
+      "word": [
+        27,
+        28,
+        -27
+      ],
+      "commutes_L12": false,
+      "commutant_dimension": 4
+    },
+    {
+      "word": [
+        28,
+        5,
+        -28
+      ],
+      "commutes_L12": false,
+      "commutant_dimension": 4
+    },
+    {
+      "word": [
+        29,
+        10,
+        -29
+      ],
+      "commutes_L12": true,
+      "commutant_dimension": 5
+    },
+    {
+      "word": [
+        29,
+        28,
+        -29
+      ],
+      "commutes_L12": true,
+      "commutant_dimension": 5
+    }
+  ],
+  "first_extra_final_commutant_dimension": 4,
+  "first_extra_commutant_is_F4_span_I_origin_L7_origin_times_L7": true,
+  "invariant_cubic_squarefree_monomials_zero_based": [
+    [
+      0,
+      13,
+      26
+    ],
+    [
+      0,
+      14,
+      25
+    ],
+    [
+      0,
+      17,
+      24
+    ],
+    [
+      0,
+      19,
+      23
+    ],
+    [
+      0,
+      20,
+      22
+    ],
+    [
+      1,
+      11,
+      26
+    ],
+    [
+      1,
+      12,
+      25
+    ],
+    [
+      1,
+      16,
+      24
+    ],
+    [
+      1,
+      18,
+      23
+    ],
+    [
+      1,
+      20,
+      21
+    ],
+    [
+      2,
+      9,
+      26
+    ],
+    [
+      2,
+      10,
+      25
+    ],
+    [
+      2,
+      15,
+      24
+    ],
+    [
+      2,
+      18,
+      22
+    ],
+    [
+      2,
+      19,
+      21
+    ],
+    [
+      3,
+      7,
+      26
+    ],
+    [
+      3,
+      8,
+      25
+    ],
+    [
+      3,
+      15,
+      23
+    ],
+    [
+      3,
+      16,
+      22
+    ],
+    [
+      3,
+      17,
+      21
+    ],
+    [
+      4,
+      6,
+      26
+    ],
+    [
+      4,
+      8,
+      24
+    ],
+    [
+      4,
+      10,
+      23
+    ],
+    [
+      4,
+      12,
+      22
+    ],
+    [
+      4,
+      14,
+      21
+    ],
+    [
+      5,
+      6,
+      25
+    ],
+    [
+      5,
+      7,
+      24
+    ],
+    [
+      5,
+      9,
+      23
+    ],
+    [
+      5,
+      11,
+      22
+    ],
+    [
+      5,
+      13,
+      21
+    ],
+    [
+      6,
+      15,
+      20
+    ],
+    [
+      6,
+      16,
+      19
+    ],
+    [
+      6,
+      17,
+      18
+    ],
+    [
+      7,
+      10,
+      20
+    ],
+    [
+      7,
+      12,
+      19
+    ],
+    [
+      7,
+      14,
+      18
+    ],
+    [
+      8,
+      9,
+      20
+    ],
+    [
+      8,
+      11,
+      19
+    ],
+    [
+      8,
+      13,
+      18
+    ],
+    [
+      9,
+      12,
+      17
+    ],
+    [
+      9,
+      14,
+      16
+    ],
+    [
+      10,
+      11,
+      17
+    ],
+    [
+      10,
+      13,
+      16
+    ],
+    [
+      11,
+      14,
+      15
+    ],
+    [
+      12,
+      13,
+      15
+    ]
+  ],
+  "all_old_fourteen_and_actual_matrices_preserve_H_and_cubic": true,
+  "ranks_N_origin_N_L7_product": [
+    6,
+    6,
+    1
+  ],
+  "normalized_unitary_units_coefficients_N_origin_N_L7_product": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "normalized_unitary_and_cubic_units": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "excluded_rank_one_unit_cubic_witness": {
+    "monomial_zero_based": [
+      0,
+      1,
+      13
+    ],
+    "original_coefficient": 0,
+    "transformed_coefficient": 1
+  },
+  "finite_projective_centralizer_bound": "<origin,node17> = C2^2",
+  "finite_full_parent_centralizer_bound": "Z(H_i) times <j,k> = <nu2,nu3,i,j,k>",
+  "full_pair_source_centralizer": {
+    "constraints": "actual origin and all twelve actual seed nooses",
+    "linear_commutant_dimension": 2,
+    "linear_commutant_basis": "I,origin",
+    "unitary_units": 6,
+    "cubic_unitary_units": 6,
+    "projective_centralizer_bound": "<origin>",
+    "full_group_centralizer": "T4=<nu2,nu3,i,j>",
+    "reason_for_equality": "The displayed involutions give the upper bound; T4 is already central in the full pair source F, giving the reverse inclusion."
+  },
+  "scope": "The exact parent centralizer bound follows from the displayed invariant forms and the known projective27 kernel Z(H_i). The actual overlap must contain the certified tangent meridians and its two calibrated normal inertias; the separate geometric transport/orbit argument supplies that hypothesis.",
+  "seconds": 1.8766303062438965
+}

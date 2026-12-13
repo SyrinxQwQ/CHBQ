@@ -1,0 +1,38 @@
+{
+  "verified": true,
+  "scope": "Literal lattice and inequalities for the complete ambient-mirror exclusion theorem. No arithmetic root orbit is being substituted for a based access.",
+  "coordinate_formula": "v=delta-sum(z_i L_i), i=0,...,12",
+  "radius": "3/16",
+  "theta_integral_ambient_Gram": true,
+  "orthogonal_frame_Gram_diagonal": [
+    -3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "height_zero_glue_weight_enumerator": {
+    "0": 1,
+    "6": 156,
+    "9": 494,
+    "12": 78
+  },
+  "height_zero_complete_root_system": "13L1",
+  "height_one_margin": "1-4R=1/4",
+  "higher_height_squared_ratio_bound": "117/128",
+  "negative_norm_ratio_bound": "117/256",
+  "canonical_a4_coordinates": "z_i=1/(4+sqrt3) on nine ordinary lines; z_i=0 on four normals",
+  "canonical_a4_strictly_inside": true,
+  "all_other_ambient_root_mirrors_excluded": true,
+  "normalization": "delta coefficient1 fixes the projective scalar and tautological frame throughout the polydisc",
+  "seconds": 0.08099865913391113
+}

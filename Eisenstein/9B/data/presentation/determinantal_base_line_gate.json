@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "base_v_exact": "-1/2 + i/64",
+  "degree": 30,
+  "constant_nonzero_u30_coefficient": "1042570916622997196664666894280981243613770597755733935",
+  "actual_line_has_thirty_distinct_certified_intersections": true,
+  "line_at_infinity_avoids_projective_discriminant": true,
+  "conclusion": "This actual affine line is transverse to D30 and avoids its singular locus. The affine Lefschetz line theorem gives a surjection of its complement fundamental group onto pi1(C5 minus D30). Only this surjection is used; no isomorphism for the specially chosen two-plane is asserted."
+}

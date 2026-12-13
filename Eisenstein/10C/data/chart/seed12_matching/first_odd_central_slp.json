@@ -1,0 +1,29 @@
+{
+  "target_words": [
+    814311
+  ],
+  "ancestor_nodes": 25114,
+  "internal_nodes": 25102,
+  "peak_live_matrix_pairs": 3034,
+  "matrix_products": 50033,
+  "results": [
+    {
+      "SLP_word": 814311,
+      "central_code": 3,
+      "central_bits": [
+        1,
+        1
+      ],
+      "rank_minus_identity": 1,
+      "events": [
+        {
+          "event": 338167,
+          "word": 814311,
+          "proof_record": 600453
+        }
+      ]
+    }
+  ],
+  "seconds": 287.8100132769996,
+  "scope": "Values of exact intrinsic-TC relations on the concrete recovered4.G lifts; all-trace geometric residue factors are not inferred here."
+}

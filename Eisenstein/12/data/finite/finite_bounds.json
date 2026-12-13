@@ -1,0 +1,13 @@
+{
+  "theorem": "E12 finite centralizer interfaces",
+  "proof": "proof.md",
+  "ambient": "C2 x Monster",
+  "whole_pair_centralizer": "C2^3",
+  "braid_source": "C2 x Fi23",
+  "braid_centralizer_order": 12,
+  "mixed_tangent_centralizer_order": 24,
+  "dependencies": [
+    "E11A complete ordered pair source",
+    "E10C full ordered triple source"
+  ]
+}

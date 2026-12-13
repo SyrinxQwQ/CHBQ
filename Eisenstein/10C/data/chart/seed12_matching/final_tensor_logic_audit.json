@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "symbolic_typed_requests": 3562,
+  "symbolic_product_endpoint_and_word_checks": 1807,
+  "original_signed_source_relators": 248,
+  "local_power_paths": 48,
+  "full_mark_action_instances": 2834304,
+  "all16_actions_fix_radical_zeta": true,
+  "all_local_power_kinds_match_original_input": true,
+  "power_counts": {
+    "1": 96,
+    "2": 944640,
+    "3": 1889568
+  },
+  "special_cells_per_HL_generator": 6,
+  "all_special_cells_have_their_geometric_A_defect": true,
+  "ordinary_and_moving_power_defects_are_zero": true,
+  "all_source_geometric_table_entries_rebound": 43931712,
+  "only_full18_table_required_old_to_TC_state_swap": true,
+  "base_conjugator_word": -42793,
+  "complete_finite_SLP_gate_already_passed": true,
+  "seconds": 1.5624685250004404,
+  "scope": "Complete symbolic binding of signed typed paths and applicable local kinds. The full finite source-cell verification is a separate calculation; no central equality is inferred from these binding checks."
+}

@@ -1,0 +1,82 @@
+{
+  "verified": true,
+  "nested_normal_Coxeter_maps": [
+    {
+      "ambient_Coxeter": "S3",
+      "normal": "S3",
+      "old_normal_order": 2,
+      "new_normal_order": 6,
+      "old_ordered_centralizer_order": 2,
+      "new_centralizer_order": 1,
+      "new_normal_center_order": 1,
+      "new_normalizer_order": 6,
+      "old_effective_local_order": 1,
+      "new_effective_local_order": 1,
+      "new_effective_to_old_effective_injective": true,
+      "normalized_restriction_normalizer_identity": true
+    },
+    {
+      "ambient_Coxeter": "S4",
+      "normal": "S3",
+      "old_normal_order": 2,
+      "new_normal_order": 6,
+      "old_ordered_centralizer_order": 4,
+      "new_centralizer_order": 1,
+      "new_normal_center_order": 1,
+      "new_normalizer_order": 6,
+      "old_effective_local_order": 2,
+      "new_effective_local_order": 1,
+      "new_effective_to_old_effective_injective": true,
+      "normalized_restriction_normalizer_identity": true
+    },
+    {
+      "ambient_Coxeter": "S5",
+      "normal": "S3",
+      "old_normal_order": 2,
+      "new_normal_order": 6,
+      "old_ordered_centralizer_order": 12,
+      "new_centralizer_order": 2,
+      "new_normal_center_order": 1,
+      "new_normalizer_order": 12,
+      "old_effective_local_order": 6,
+      "new_effective_local_order": 2,
+      "new_effective_to_old_effective_injective": true,
+      "normalized_restriction_normalizer_identity": true
+    },
+    {
+      "ambient_Coxeter": "S5",
+      "normal": "S3xC2",
+      "old_normal_order": 4,
+      "new_normal_order": 12,
+      "old_ordered_centralizer_order": 4,
+      "new_centralizer_order": 2,
+      "new_normal_center_order": 2,
+      "new_normalizer_order": 12,
+      "old_effective_local_order": 1,
+      "new_effective_local_order": 1,
+      "new_effective_to_old_effective_injective": true,
+      "normalized_restriction_normalizer_identity": true
+    }
+  ],
+  "L4_with_normal_L2_intrinsic_square_group": "S3",
+  "L4_with_normal_L2_effective_group": "C2",
+  "L4_with_normal_L2_kernel": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ]
+  ],
+  "scope": "Finite maps only. The actual Young marking, arithmetic component and cone completion are proved separately in the accompanying note.",
+  "seconds": 0.009810675000153424
+}

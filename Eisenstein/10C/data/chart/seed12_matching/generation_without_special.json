@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "special_sidecar_omitted": true,
+  "order_one_relator_applications": 0,
+  "original_relation_length_histogram": {
+    "2": 77938,
+    "3": 105905,
+    "4": 1339855,
+    "6": 892401,
+    "8": 473490,
+    "48": 249,
+    "68": 4494,
+    "80": 302
+  },
+  "independent_checker": {
+    "verified": true,
+    "marks": 177144,
+    "index": 1,
+    "raw_cosets": 353602,
+    "live_cosets": 177144,
+    "edge_definitions": 353601,
+    "relator_applications": 2894634,
+    "independent_unions": 176458,
+    "records": 3248236
+  },
+  "seconds": 23.62325801500083,
+  "scope": "Generation of the full marked-chart isotropy group by the12 fixed seeds, before killing special loops. This does not remove additional all-trace long mirrors."
+}

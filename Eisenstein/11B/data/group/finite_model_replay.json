@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "degree": 920808,
+  "generator_count": 11,
+  "relator_count": 67,
+  "checked_relator_cells": 61694136,
+  "two_E7_words_are_nonidentity_commuting_involutions": true,
+  "z_length_unreduced": 272,
+  "z_order": 3,
+  "z_fixed_points": 0,
+  "z_cycles_of_length_three": 306936,
+  "all_generators_invert_z": true,
+  "quotient_degree": 306936,
+  "seconds": 3.203,
+  "scope": "Exact representation verification; geometric descent is a separate proof."
+}

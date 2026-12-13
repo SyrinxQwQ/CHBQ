@@ -1,0 +1,34 @@
+{
+  "verified": true,
+  "kind": "caustic",
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "software": "python-flint 0.9.0 / Arb, exact dyadic paths, 192-bit interval arithmetic",
+  "certificate": "Uniform one-root Rouche discs for every full closed parameter segment; twelve disjoint convex discs give a straight-motion homotopy; all projection crossing orders and signs are interval certified.",
+  "statistics": {
+    "attempted_segments": 71862,
+    "accepted_segments": 35976,
+    "max_depth": 48,
+    "minimum_relative_Rouche_gap": 1.077668566623953e-05
+  },
+  "seconds": 313.60825419425964,
+  "scope": "Actual B12 words for the specified pencil nooses. No identification with the Q222 canonical paths or either finite parent is inferred."
+}

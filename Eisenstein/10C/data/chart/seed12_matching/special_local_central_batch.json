@@ -1,0 +1,170 @@
+{
+  "target_words": [
+    436639,
+    441004,
+    445894,
+    455858,
+    448936,
+    787163,
+    787179
+  ],
+  "ancestor_nodes": 5991,
+  "internal_nodes": 5963,
+  "peak_live_matrix_pairs": 575,
+  "matrix_products": 11870,
+  "results": [
+    {
+      "SLP_word": 436639,
+      "central_code": 3,
+      "central_bits": [
+        1,
+        1
+      ],
+      "rank_minus_identity": 1,
+      "exponent_vector_bits": 54,
+      "total_length_parity": 0,
+      "events": []
+    },
+    {
+      "SLP_word": 441004,
+      "central_code": 3,
+      "central_bits": [
+        1,
+        1
+      ],
+      "rank_minus_identity": 1,
+      "exponent_vector_bits": 2135,
+      "total_length_parity": 0,
+      "events": []
+    },
+    {
+      "SLP_word": 445894,
+      "central_code": 3,
+      "central_bits": [
+        1,
+        1
+      ],
+      "rank_minus_identity": 1,
+      "exponent_vector_bits": 2135,
+      "total_length_parity": 0,
+      "events": []
+    },
+    {
+      "SLP_word": 448936,
+      "central_code": 3,
+      "central_bits": [
+        1,
+        1
+      ],
+      "rank_minus_identity": 1,
+      "exponent_vector_bits": 2135,
+      "total_length_parity": 0,
+      "events": []
+    },
+    {
+      "SLP_word": 455858,
+      "central_code": 3,
+      "central_bits": [
+        1,
+        1
+      ],
+      "rank_minus_identity": 1,
+      "exponent_vector_bits": 54,
+      "total_length_parity": 0,
+      "events": []
+    },
+    {
+      "SLP_word": 787163,
+      "central_code": 0,
+      "central_bits": [
+        0,
+        0
+      ],
+      "rank_minus_identity": 0,
+      "exponent_vector_bits": 79,
+      "total_length_parity": 1,
+      "events": []
+    },
+    {
+      "SLP_word": 787179,
+      "central_code": 0,
+      "central_bits": [
+        0,
+        0
+      ],
+      "rank_minus_identity": 0,
+      "exponent_vector_bits": 79,
+      "total_length_parity": 1,
+      "events": []
+    }
+  ],
+  "certified_cuts_source": "ten_c/chart/seed12_matching/central_cut_propagation.cuts.txt",
+  "certified_cuts_used": {
+    "112": [
+      0,
+      2049
+    ],
+    "114": [
+      0,
+      2049
+    ],
+    "432": [
+      0,
+      3072
+    ],
+    "4143": [
+      0,
+      3072
+    ],
+    "5598": [
+      0,
+      1025
+    ],
+    "11419": [
+      0,
+      0
+    ],
+    "15269": [
+      0,
+      2049
+    ],
+    "46917": [
+      0,
+      0
+    ],
+    "75875": [
+      0,
+      0
+    ],
+    "79826": [
+      0,
+      0
+    ],
+    "83127": [
+      0,
+      0
+    ],
+    "90144": [
+      0,
+      0
+    ],
+    "106568": [
+      0,
+      3072
+    ],
+    "117535": [
+      0,
+      0
+    ],
+    "121595": [
+      0,
+      0
+    ],
+    "121604": [
+      0,
+      0
+    ]
+  },
+  "seconds": 83.83623243799957,
+  "scope": "Values of exact intrinsic-TC relations on the concrete recovered4.G lifts; all-trace geometric residue factors are not inferred here."
+}

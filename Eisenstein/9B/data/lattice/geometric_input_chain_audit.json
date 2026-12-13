@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "both_free_C2_basis_compositions_checked": 60,
+  "actual_C3_conjugation_actions_checked": 30,
+  "actual_strict_branch_actions_rebuilt": 383,
+  "actual_seventh_wall_meridians_matched": 30,
+  "raw_relators_reconstructed_literally": 414,
+  "omitted_preview_relations_used": 0,
+  "Tietze_generator_labels_unchanged": true,
+  "scope": "Word compiler only; interval geometry and GAP Tietze equivalence have their separate certificates.",
+  "seconds": 0.2915998890002811
+}

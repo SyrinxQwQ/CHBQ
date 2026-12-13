@@ -1,0 +1,68 @@
+{
+  "scope": "Intrinsic norm-three arrangement only; t3 standard path is blocked by a long mirror in the inherited arrangement.",
+  "roots": [
+    "c3=a32",
+    "t3=a31-theta*a32-a33"
+  ],
+  "complete_root_candidates": 71,
+  "normal_L2_root_indices": [
+    59,
+    60,
+    63,
+    65
+  ],
+  "triangle_hits": [
+    [
+      59,
+      60,
+      63,
+      65
+    ],
+    [
+      59,
+      60,
+      63,
+      65
+    ]
+  ],
+  "outside_mirror_hits": [],
+  "covering_ball_sinh_squared_bound": "11/40",
+  "root_ellipsoid_bound": "31/10",
+  "strict_radius_margins": [
+    [
+      -574615338,
+      392867184
+    ],
+    [
+      -14969477520,
+      11958423264
+    ],
+    [
+      -12931405632,
+      18493367616
+    ],
+    [
+      -12827744928,
+      12289321728
+    ]
+  ],
+  "local_basepoint_parameter": "h(c3,b_q)=-sqrt(3), h(t3,b_q)=theta*q; 1<=q<=2+sqrt(3)",
+  "local_isotopy_real_parts": {
+    "r_path_other_mirrors": [
+      "sqrt(3)*(T - 1)/2",
+      "sqrt(3)*(1 - T)/2"
+    ],
+    "s_path_other_mirrors": [
+      "-Q*T/2 - sqrt(3)/2",
+      "Q*T/2 + sqrt(3)/2"
+    ]
+  },
+  "r_path_endpoint_other_imaginary_parts": "sqrt(3)*q+1 > 0",
+  "other_named_mirror_pairings": [
+    "i*(sqrt(3)*q+t)",
+    "-sqrt(3)-t*q"
+  ],
+  "standard_endpoint": "q=1: same marked equal-height G4 chart as c3,d3",
+  "local_standard_braid_source": "Basak arXiv:0811.0062, proof of Theorem 4.7, Lemmas 4.8-4.9; its local four-mirror perturbation proof.",
+  "conclusion": "The same-tau positive meridians satisfy t3*c3*t3=c3*t3*c3."
+}

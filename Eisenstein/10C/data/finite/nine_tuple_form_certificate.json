@@ -1,0 +1,57 @@
+{
+  "outer_twelve_form": "SL2 alternating form tensor Prym H6",
+  "middle_fifteen_form": "determinant exterior-square pairing on W6 dual",
+  "S3_trivial_idempotent": "I+cd+(cd)^2",
+  "idempotent_rank": 15,
+  "H6": [
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "scope": "Verifies the exact finite normal form to which the separate geometric A2 lemma must identify the local system."
+}

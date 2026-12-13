@@ -1,0 +1,396 @@
+{
+  "verified": true,
+  "scope": "Literal parent embedding and marked path-word transfer with the old common normal f2 retained; exact fourfold flag primitivity. Global homotopy and descent use the compact/full-local-chart lemma stated in the companion audit.",
+  "old_M_equals_new_M_plus_f2": true,
+  "old_N_equals_f2_perpendicular_literally": true,
+  "all_old_root_and_reflection_identities": [
+    {
+      "label": "a",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "b1",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "c1",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "d1",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "e1",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "f1",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "b2",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "c2",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "d2",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "b3",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    },
+    {
+      "label": "c3",
+      "literal_root_equality": true,
+      "triflection_restriction_equality": true,
+      "f2_fixed": true
+    }
+  ],
+  "old_compact_triangles": 74,
+  "old_primitive_supports": 17,
+  "fourfold_flags": [
+    {
+      "type": "A1^4",
+      "labels": [
+        "f2",
+        "f1",
+        "a",
+        "c1"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "old_flag_labels": [
+        "f1",
+        "a",
+        "c1"
+      ],
+      "old_complete_normal_columns_equal_up_to_order": true,
+      "normal_root_Gram": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "A2+2A1",
+      "labels": [
+        "f2",
+        "f1",
+        "e1",
+        "a"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "old_flag_labels": [
+        "f1",
+        "e1",
+        "a"
+      ],
+      "old_complete_normal_columns_equal_up_to_order": true,
+      "normal_root_Gram": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "A3+A1",
+      "labels": [
+        "f2",
+        "f1",
+        "e1",
+        "d1"
+      ],
+      "Allcock_Smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "old_flag_labels": [
+        "f1",
+        "e1",
+        "d1"
+      ],
+      "old_complete_normal_columns_equal_up_to_order": true,
+      "normal_root_Gram": [
+        [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "central_bit_rule": "In H_f2=C2 x Fi23 the new full image of any old meridian word w is (length(w) mod2,old_image(w)); retained f2=(1,1).",
+  "new_triple_image_orders": {
+    "orthogonal": 73574645760,
+    "mixed": 9170703360
+  },
+  "new_fourfold_monodromy_orders_from_old_74": {
+    "A1^4": 106168320,
+    "A2+2A1": 26127360
+  }
+}

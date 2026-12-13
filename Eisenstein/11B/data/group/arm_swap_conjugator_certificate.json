@@ -1,0 +1,8 @@
+{
+  "degree": 920808,
+  "base_image_one_based": 103325,
+  "labeled_edges_checked": 10128888,
+  "is_involution": true,
+  "fixed_points": 10536,
+  "membership_proof": "Completeness of E and trivial centralizer of its coset action, since N_E(C_E(t))=C_E(t)."
+}

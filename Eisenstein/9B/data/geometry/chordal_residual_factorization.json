@@ -1,0 +1,42 @@
+{
+  "verified": true,
+  "chordal_cubic": "x0*x2*x4 - x0*x3**2 - x1**2*x4 + 2*x1*x2*x3 - x2**3",
+  "primal_I": "x0*x4 - 4*x1*x3 + 3*x2**2",
+  "dual_I": "12*l0*l4 - 3*l1*l3 + l2**2",
+  "dual_J": "72*l0*l2*l4 - 27*l0*l3**2 - 27*l1**2*l4 + 9*l1*l2*l3 - 2*l2**3",
+  "gradient_identities": {
+    "Idual(gradQ)": "I^2",
+    "Jdual(gradQ)": "-2 I^3+108 Q^2"
+  },
+  "true_dual_sextic": "6912*l0**3*l4**3 - 5184*l0**2*l1*l3*l4**2 - 3456*l0**2*l2**2*l4**2 + 3888*l0**2*l2*l3**2*l4 - 729*l0**2*l3**4 + 3888*l0*l1**2*l2*l4**2 - 162*l0*l1**2*l3**2*l4 - 2160*l0*l1*l2**2*l3*l4 + 486*l0*l1*l2*l3**3 + 432*l0*l2**4*l4 - 108*l0*l2**3*l3**2 + 576*l0*l2*l4 - 216*l0*l3**2 - 729*l1**4*l4**2 + 486*l1**3*l2*l3*l4 - 108*l1**3*l3**3 - 108*l1**2*l2**3*l4 + 27*l1**2*l2**2*l3**2 - 216*l1**2*l4 + 72*l1*l2*l3 - 16*l2**3 - 16",
+  "invariant_equation": "4 Idual^3-(Jdual-4)^2 = 27 Disc(ell|R)+8 Jdual-16",
+  "old_node_collision_discriminant": "-b**3*t**2*(27*b + 4*t)",
+  "two_A2_collision_discriminant": "46656*t**4*(ss**3 + t)",
+  "two_A2_residual_after_t4": "46656*(ss**3 + t)",
+  "quartic_discriminant_multiplicity": 3,
+  "simple_dual_contact": {
+    "point": [
+      1,
+      0,
+      1,
+      0,
+      2
+    ],
+    "ell": [
+      "2/3",
+      "0",
+      "-1/3",
+      "0",
+      "1/3"
+    ],
+    "quartic_discriminant": "1568/729",
+    "A1_hessian_determinant": "20/3"
+  },
+  "limit_factorization_up_to_nonzero_scalar": "D30(Q_chordal,ell)= product_i ell(p_i) * Disc(ell|R)^3 * D6(ell)",
+  "degree_accounting": [
+    6,
+    18,
+    6
+  ],
+  "no_claim_of_braid_transport": true
+}

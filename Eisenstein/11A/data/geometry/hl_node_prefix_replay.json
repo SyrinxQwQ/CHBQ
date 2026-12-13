@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "accepted_cells_replayed": 1400,
+  "raw_braid_letters": 116,
+  "minimum_Krawczyk_gap": 0.0004019688656591744,
+  "normal_smoothing_band": "All nonorigin values avoid |u|<=2^-80 on every entire cell.",
+  "seconds": 68.60948252677917
+}

@@ -1,0 +1,508 @@
+{
+  "verified": true,
+  "actual_parent_frame_selected": false,
+  "scope": "Exact geometric-candidate classification for each of eight separately retained integral period markings. A weight-one row gives an actual L3+3L1 five-line chart after that physical marking is selected. It is not licensed for the intended parents until that frame and the stated common-tail Hurwitz comparison have been bound. Weight-four rows are explicitly rejected.",
+  "source_pair_count": 292,
+  "faithful_Artin_pairs_replayed": true,
+  "all_pairs_have_disjoint_branch_endpoints": true,
+  "all_pairs_have_exact_integral_Gram_3I2": true,
+  "candidate_count": 10512,
+  "candidates_per_pair": 36,
+  "transport_states_in_ancestor_closure": 10125,
+  "rooted_actual_base_vector": [
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    2,
+    2,
+    1,
+    0
+  ],
+  "base_original_state": 12477,
+  "full_relative_lifts_retained": true,
+  "normal_labels": [
+    "f1",
+    "d1",
+    "nu2",
+    "nu3"
+  ],
+  "normal_matrix_mod_theta": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "physical_discriminant_frame_changes": [
+    [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        2,
+        1
+      ]
+    ]
+  ],
+  "parent_A_fold_axis_counts_f1_d1_nu2_nu3": {
+    "001": [
+      1168,
+      0,
+      1168,
+      1168
+    ],
+    "110": [
+      1168,
+      0,
+      1168,
+      1168
+    ]
+  },
+  "markings": [
+    {
+      "bits": "000",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_000.bin",
+      "base_state_folds": []
+    },
+    {
+      "bits": "001",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_001.bin",
+      "base_state_folds": []
+    },
+    {
+      "bits": "010",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_010.bin",
+      "base_state_folds": []
+    },
+    {
+      "bits": "011",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_011.bin",
+      "base_state_folds": []
+    },
+    {
+      "bits": "100",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_100.bin",
+      "base_state_folds": []
+    },
+    {
+      "bits": "101",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_101.bin",
+      "base_state_folds": []
+    },
+    {
+      "bits": "110",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_110.bin",
+      "base_state_folds": []
+    },
+    {
+      "bits": "111",
+      "fold_count": 3504,
+      "nonfold_weight4_count": 7008,
+      "per_pair_fold_counts": [
+        12
+      ],
+      "file": "kondo_five_line_folds_111.bin",
+      "base_state_folds": []
+    }
+  ],
+  "pairwise_mask_symmetric_difference_counts": [
+    [
+      0,
+      7008,
+      7008,
+      0,
+      7008,
+      0,
+      0,
+      7008
+    ],
+    [
+      7008,
+      0,
+      0,
+      7008,
+      0,
+      7008,
+      7008,
+      0
+    ],
+    [
+      7008,
+      0,
+      0,
+      7008,
+      0,
+      7008,
+      7008,
+      0
+    ],
+    [
+      0,
+      7008,
+      7008,
+      0,
+      7008,
+      0,
+      0,
+      7008
+    ],
+    [
+      7008,
+      0,
+      0,
+      7008,
+      0,
+      7008,
+      7008,
+      0
+    ],
+    [
+      0,
+      7008,
+      7008,
+      0,
+      7008,
+      0,
+      0,
+      7008
+    ],
+    [
+      0,
+      7008,
+      7008,
+      0,
+      7008,
+      0,
+      0,
+      7008
+    ],
+    [
+      7008,
+      0,
+      0,
+      7008,
+      0,
+      7008,
+      7008,
+      0
+    ]
+  ],
+  "binary_format": "uint32 row_count, followed by little-endian int32 triples (base-swapped groupoid state, node_i_zero_based, node_j_zero_based). The requested comparison relation is n_i n_j^-1 at that state.",
+  "seconds": 2.6557
+}

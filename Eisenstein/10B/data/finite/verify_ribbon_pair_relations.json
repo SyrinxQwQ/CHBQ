@@ -1,0 +1,504 @@
+{
+  "scope": "Verify the used band-generator identities in faithful Artin free-group actions.\nEach non-original braid identity is supported on an original A4 chain. For\ncommutations we use disjoint supports or a common explicit conjugator. No\nidentity is inferred from Hermitian matrices or from the finite quotient.\n",
+  "checks": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        3,
+        4
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          2,
+          3,
+          -2,
+          -1
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        1,
+        6
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        3,
+        2,
+        1,
+        6
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          2,
+          5,
+          -2,
+          -1
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          1,
+          -5,
+          3,
+          5,
+          -1
+        ],
+        [
+          1,
+          -5,
+          4,
+          5,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        1,
+        7
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        3,
+        2,
+        1,
+        9
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          2,
+          5,
+          -2,
+          -1
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          1,
+          -5,
+          3,
+          5,
+          -1
+        ],
+        [
+          1,
+          -5,
+          4,
+          5,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        7,
+        8
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          2,
+          3,
+          -2,
+          -1
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        3,
+        6
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        2,
+        1,
+        6,
+        7
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -5,
+          -4,
+          2,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -5,
+          -4,
+          3,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        3,
+        8
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        7,
+        6,
+        1,
+        9
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          2,
+          5,
+          -2,
+          -1
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          1,
+          -5,
+          3,
+          5,
+          -1
+        ],
+        [
+          1,
+          -5,
+          4,
+          5,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        5,
+        7
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        2,
+        1,
+        9,
+        10
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -5,
+          -4,
+          2,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -5,
+          -4,
+          3,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        5,
+        8
+      ],
+      "type": "braid3",
+      "original_A_chain": [
+        6,
+        1,
+        9,
+        10
+      ],
+      "common_free_group_images": [
+        [
+          1,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -5,
+          -4,
+          2,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -5,
+          -4,
+          3,
+          4,
+          5,
+          -4,
+          -1
+        ],
+        [
+          1,
+          4,
+          -1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        1,
+        5
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        1,
+        8
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        2,
+        5
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        2,
+        6
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        2,
+        7
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        2,
+        8
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        3,
+        7
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        4,
+        6
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        4,
+        7
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        4,
+        8
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "type": "commute",
+      "proof": "all letters commute in the original Y332 Artin presentation"
+    },
+    {
+      "pair": [
+        6,
+        7
+      ],
+      "type": "commute",
+      "proof": "same conjugator (b1 a), commuting seeds b2,b3"
+    }
+  ],
+  "proved_relations": 26,
+  "omitted_pairs": [
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      8
+    ]
+  ]
+}

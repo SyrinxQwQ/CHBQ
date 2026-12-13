@@ -1,0 +1,112 @@
+{
+  "dimension": 1706,
+  "filtration_dimensions": [
+    2,
+    1702,
+    2
+  ],
+  "fixed_dimension": 2,
+  "dual_fixed_dimension": 2,
+  "central_image_dimension": 1,
+  "central_common_kernel_codimension": 2,
+  "central_corner_matrices": [
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "alternating_form": {
+    "attempt": 5,
+    "fingerprint_words": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "glue_H1_span_dimension": 3,
+  "zero_glue_combinations": [
+    0,
+    13
+  ],
+  "invariant_quadratic_refinement_exists": true,
+  "quadratic_Arf_invariant": 0,
+  "faithful_quotient_dimension": 1705,
+  "quotient_filtration": [
+    1,
+    1702,
+    2
+  ],
+  "quotient_central_corners": [
+    [
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "seconds": 17.885091242998897,
+  "scope": "Finite module analysis. The four glues provide three independent H1 classes. This does not by itself trivialize their central H2 obstruction on the geometric fundamental group."
+}

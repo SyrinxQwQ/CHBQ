@@ -1,0 +1,461 @@
+{
+  "verified": true,
+  "scope": "Exhaustive finite classification in marked-centralizer Coxeter charts. Arithmetic orbit uniqueness additionally uses the marked primitive embedding theorem.",
+  "single_branch": [
+    {
+      "hull": "L1+L1+L1",
+      "index": 1,
+      "classification": "ordinary primitive 3L1",
+      "basis": []
+    },
+    {
+      "hull": "L3",
+      "index": 3,
+      "classification": "filled special L3; both fixed normals occupy this factor",
+      "basis": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L3",
+      "index": 3,
+      "classification": "filled special L3; both fixed normals occupy this factor",
+      "basis": [
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L3",
+      "index": 3,
+      "classification": "filled special L3; both fixed normals occupy this factor",
+      "basis": [
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L3",
+      "index": 3,
+      "classification": "filled special L3; both fixed normals occupy this factor",
+      "basis": [
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    }
+  ],
+  "orthogonal_raw_pairs": [
+    {
+      "hull": "L1+L1+L1+L1",
+      "index": 1,
+      "classification": "two distinct ordinary branches; primitive orthogonal",
+      "basis": []
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          1,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          1,
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          1,
+          0,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "one special plus one ordinary; not an ordinary double overlap",
+      "basis": [
+        [
+          1,
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L1+L3",
+      "index": 3,
+      "classification": "two raw ordinary mirrors folded to the same completed branch",
+      "basis": [
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "L4",
+      "index": 9,
+      "classification": "no ordinary branch; both normals in L4",
+      "basis": [
+        [
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "orthogonal_classification_counts": {
+    "two distinct ordinary branches; primitive orthogonal": 1,
+    "two raw ordinary mirrors folded to the same completed branch": 8,
+    "one special plus one ordinary; not an ordinary double overlap": 8,
+    "no ordinary branch; both normals in L4": 8
+  },
+  "braid_pairs": "always primitive 2L1+L2; no permitted strict hull",
+  "actual_distinct_double_overlap_types": [
+    "primitive 4L1 orthogonal",
+    "primitive 2L1+L2 braid"
+  ],
+  "primitive_domain_psi": {
+    "3L1": 2,
+    "4L1": 2,
+    "2L1+L2": 2,
+    "2L1+L3": 2
+  },
+  "based_switch_words": {
+    "braid": [
+      "f1",
+      "e1"
+    ],
+    "orthogonal": [
+      "f1",
+      "e1",
+      "d1",
+      "f1",
+      "e1",
+      "f1"
+    ]
+  },
+  "based_switch_certificate": "A3_access.json",
+  "folded_comparison": "identity on the same normalized completed branch"
+}

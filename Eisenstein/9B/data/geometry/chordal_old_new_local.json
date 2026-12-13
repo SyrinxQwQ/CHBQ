@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "core": "v1^2+v2^2+v3^2+t*u^2-(u-b)^3",
+  "cubic_discriminant": "-b**3*t**2*(27*b + 4*t)",
+  "old_wall": "b=0",
+  "old_wall_multiplicity": 3,
+  "new_wall": "b=-4*t/27",
+  "new_wall_multiplicity": 1,
+  "old_critical_u": "0",
+  "new_critical_u": "8*t/27",
+  "old_hessian_along_u": "2*t",
+  "new_hessian_along_u": "-2*t/3",
+  "new_transverse_b_derivative": "16*t**2/27",
+  "conclusion": "For fixed nonzero t, the old moving-cube wall and one ordinary dual-discriminant wall collide to the same A2 at t=b=0.",
+  "scope": "This is the analytic normal-form core. Applying it to the global family requires the fixed-node chordal transverse deformation and its marked A2 block."
+}

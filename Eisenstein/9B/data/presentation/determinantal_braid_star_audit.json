@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "stems": 387,
+  "other_value_tests": 149382,
+  "base": [
+    -0.5,
+    0.015625
+  ],
+  "minimum_separation_lower": "[1.6293592593954342391835546130555451377954041480093769613673838516256117538261947859686440808856e-8 +/- 2.17e-103]",
+  "minimum_pair": [
+    109,
+    110
+  ],
+  "uniform_lower_power_of_two": -70,
+  "binary128_vertex_deviation_bound_power_of_two": -100,
+  "reason_for_vertex_bound": "All parameter coordinates have modulus below 10; the controller forms each vertex from a fixed affine segment with four binary128 operations. The 2^-100 bound exceeds the accumulated rounding by more than eight ulps.",
+  "seconds": 0.6184310850003385
+}

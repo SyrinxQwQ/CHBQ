@@ -1,0 +1,322 @@
+{
+  "verified": true,
+  "positive_norm3_roots_exhaustively_enumerated": 168,
+  "finite_test_pool_size": 706,
+  "non_nearest_roots_tested_until_failure": 42,
+  "failure": {
+    "P_coordinates": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "N_coordinates": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "norm": 3,
+    "h_p_root_squared": [
+      21,
+      12
+    ],
+    "cusp_height_alpha_norm": 0,
+    "special_divisibility3": false,
+    "all22_exact_differences": [
+      {
+        "nearest": "a",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "a",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "b1",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "b1",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "c1",
+        "power": 1,
+        "delta_times81": [
+          16362,
+          9882
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "c1",
+        "power": 2,
+        "delta_times81": [
+          16362,
+          9882
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "d1",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "d1",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "b2",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "b2",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "c2",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "c2",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "d2",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "d2",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "b3",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "b3",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "c3",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "c3",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "e13",
+        "power": 1,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "e13",
+        "power": 2,
+        "delta_times81": [
+          4617,
+          3159
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "e23",
+        "power": 1,
+        "delta_times81": [
+          25515,
+          15309
+        ],
+        "sign": 1
+      },
+      {
+        "nearest": "e23",
+        "power": 2,
+        "delta_times81": [
+          25515,
+          15309
+        ],
+        "sign": 1
+      }
+    ],
+    "independent_explicit_vector_comparisons": 22
+  },
+  "difference_definition": "81*(|h(R_s^k p,projection_H p)|^2-|h(p,projection_H p)|^2); same norms cancel in the hyperbolic-distance comparison",
+  "p_norm": "-11-9sqrt(3)",
+  "nearest_mirrors": [
+    "a",
+    "b1",
+    "c1",
+    "d1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3",
+    "e13",
+    "e23"
+  ],
+  "theorem_source": "https://web.ma.utexas.edu/users/allcock/research/braidlike.pdf Theorem1.2",
+  "scope": "A negative difference is required by Theorem1.2. A recorded failure disproves this sufficient eleven-nearest-mirror criterion, not geometric meridian generation in general.",
+  "seconds": 0.2464861110000811
+}

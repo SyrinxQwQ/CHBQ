@@ -1,0 +1,166 @@
+{
+  "dimension": 1706,
+  "tags": [
+    "a",
+    "b1",
+    "c1",
+    "d1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3",
+    "d3",
+    "s",
+    "e12",
+    "e13",
+    "e23"
+  ],
+  "pair_failures": [],
+  "spider_relation": true,
+  "central_word_base_words": [
+    [
+      "a",
+      "b1",
+      "c1",
+      "d1",
+      "b2",
+      "c2",
+      "b3"
+    ],
+    [
+      "a",
+      "b2",
+      "c2",
+      "d2",
+      "b1",
+      "c1",
+      "b3"
+    ],
+    [
+      "a",
+      "b3",
+      "c3",
+      "d3",
+      "b1",
+      "c1",
+      "b2"
+    ]
+  ],
+  "central_word_power": 9,
+  "central_ranks_minus_I": [
+    1,
+    1,
+    1
+  ],
+  "centre_order": 4,
+  "diagonal_product_killed_by_common_central_shift": true,
+  "cycle_data": [
+    {
+      "cycle": [
+        "a",
+        "b1",
+        "c1",
+        "e12",
+        "c2",
+        "b2"
+      ],
+      "translation_order": 3,
+      "translation_p_power_centre": 0,
+      "cycle_product_order": 5,
+      "product_base_power_centre": 0
+    },
+    {
+      "cycle": [
+        "a",
+        "b1",
+        "c1",
+        "e13",
+        "c3",
+        "b3"
+      ],
+      "translation_order": 3,
+      "translation_p_power_centre": 0,
+      "cycle_product_order": 5,
+      "product_base_power_centre": 0
+    },
+    {
+      "cycle": [
+        "a",
+        "b2",
+        "c2",
+        "e23",
+        "c3",
+        "b3"
+      ],
+      "translation_order": 3,
+      "translation_p_power_centre": 0,
+      "cycle_product_order": 5,
+      "product_base_power_centre": 0
+    },
+    {
+      "cycle": [
+        "c1",
+        "e12",
+        "c2",
+        "e23",
+        "c3",
+        "e13"
+      ],
+      "translation_order": 3,
+      "translation_p_power_centre": 0,
+      "cycle_product_order": 5,
+      "product_base_power_centre": 0
+    },
+    {
+      "cycle": [
+        "a",
+        "b1",
+        "c1",
+        "e12",
+        "c2",
+        "e23",
+        "c3",
+        "b3"
+      ],
+      "translation_order": 2,
+      "translation_p_power_centre": 0,
+      "cycle_product_order": 7,
+      "product_base_power_centre": 0
+    },
+    {
+      "cycle": [
+        "a",
+        "b1",
+        "c1",
+        "e13",
+        "c3",
+        "e23",
+        "c2",
+        "b2"
+      ],
+      "translation_order": 2,
+      "translation_p_power_centre": 0,
+      "cycle_product_order": 7,
+      "product_base_power_centre": 0
+    },
+    {
+      "cycle": [
+        "a",
+        "b2",
+        "c2",
+        "e12",
+        "c1",
+        "e13",
+        "c3",
+        "b3"
+      ],
+      "translation_order": 2,
+      "translation_p_power_centre": 0,
+      "cycle_product_order": 7,
+      "product_base_power_centre": 0
+    }
+  ],
+  "seconds": 11.271190294999542,
+  "scope": "Exact finite 4.2E6(2) representation and central survival. No global geometric descent is asserted."
+}

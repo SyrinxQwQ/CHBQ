@@ -1,0 +1,226 @@
+{
+  "verified": true,
+  "possible_h_over3_of_intersecting_long_mirrors": [
+    {
+      "c": [
+        -2,
+        -1
+      ],
+      "type": "different_axes",
+      "unit_multiplier": [
+        -1,
+        0
+      ],
+      "normalized_c": [
+        2,
+        1
+      ],
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        -1,
+        -2
+      ],
+      "type": "different_axes",
+      "unit_multiplier": [
+        0,
+        1
+      ],
+      "normalized_c": [
+        2,
+        1
+      ],
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        -1,
+        -1
+      ],
+      "type": "same_axis",
+      "sign_to_equal_class": -1,
+      "unit_multiplier": [
+        -1,
+        -1
+      ],
+      "normalized_c": [
+        0,
+        -1
+      ],
+      "norm_u_minus_v": 9,
+      "divisor_norm_theta": 3,
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        -1,
+        0
+      ],
+      "type": "same_axis",
+      "sign_to_equal_class": 1,
+      "unit_multiplier": [
+        0,
+        1
+      ],
+      "normalized_c": [
+        0,
+        -1
+      ],
+      "norm_u_minus_v": 9,
+      "divisor_norm_theta": 3,
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        -1,
+        1
+      ],
+      "type": "different_axes",
+      "unit_multiplier": [
+        -1,
+        -1
+      ],
+      "normalized_c": [
+        2,
+        1
+      ],
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        0,
+        -1
+      ],
+      "type": "same_axis",
+      "sign_to_equal_class": 1,
+      "unit_multiplier": [
+        1,
+        0
+      ],
+      "normalized_c": [
+        0,
+        -1
+      ],
+      "norm_u_minus_v": 9,
+      "divisor_norm_theta": 3,
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        0,
+        0
+      ],
+      "type": "orthogonal",
+      "different_discriminant_axes": true
+    },
+    {
+      "c": [
+        0,
+        1
+      ],
+      "type": "same_axis",
+      "sign_to_equal_class": -1,
+      "unit_multiplier": [
+        1,
+        0
+      ],
+      "normalized_c": [
+        0,
+        -1
+      ],
+      "norm_u_minus_v": 9,
+      "divisor_norm_theta": 3,
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        1,
+        -1
+      ],
+      "type": "different_axes",
+      "unit_multiplier": [
+        1,
+        1
+      ],
+      "normalized_c": [
+        2,
+        1
+      ],
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        1,
+        0
+      ],
+      "type": "same_axis",
+      "sign_to_equal_class": -1,
+      "unit_multiplier": [
+        0,
+        1
+      ],
+      "normalized_c": [
+        0,
+        -1
+      ],
+      "norm_u_minus_v": 9,
+      "divisor_norm_theta": 3,
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        1,
+        1
+      ],
+      "type": "same_axis",
+      "sign_to_equal_class": 1,
+      "unit_multiplier": [
+        -1,
+        -1
+      ],
+      "normalized_c": [
+        0,
+        -1
+      ],
+      "norm_u_minus_v": 9,
+      "divisor_norm_theta": 3,
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        1,
+        2
+      ],
+      "type": "different_axes",
+      "unit_multiplier": [
+        0,
+        -1
+      ],
+      "normalized_c": [
+        2,
+        1
+      ],
+      "new_N_root_norm": 3
+    },
+    {
+      "c": [
+        2,
+        1
+      ],
+      "type": "different_axes",
+      "unit_multiplier": [
+        1,
+        0
+      ],
+      "normalized_c": [
+        2,
+        1
+      ],
+      "new_N_root_norm": 3
+    }
+  ],
+  "long_discriminant_form": "q=-x1^2-x2^2-x3^2 over F3",
+  "long_discriminant_axis_norm": 2,
+  "conclusion": "Every nonorthogonal intersection of long mirrors lies on an intrinsic norm3 mirror. Off H3, intersecting long mirrors belong to distinct axes and are mutually orthogonal, so at most three meet and their divisors have simple normal crossings."
+}

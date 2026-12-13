@@ -1,0 +1,128 @@
+{
+  "verified": true,
+  "geometric_input_branches": 383,
+  "omitted_branches": [
+    383,
+    384,
+    385,
+    386
+  ],
+  "raw_relators": 414,
+  "Tietze_relators": 231,
+  "generator_images_identity": true,
+  "centralizer_words": 41,
+  "commutator_steps": 160,
+  "used_proof_relators": [
+    15,
+    18,
+    19,
+    21,
+    25,
+    29,
+    35,
+    37,
+    40,
+    42,
+    46,
+    48,
+    55,
+    59,
+    62,
+    65,
+    93,
+    132
+  ],
+  "normal_closure_tree": {
+    "8": null,
+    "3": 8,
+    "4": 8,
+    "6": 8,
+    "7": 8,
+    "10": 8,
+    "5": 3,
+    "9": 4,
+    "1": 10,
+    "2": 5
+  },
+  "direct_braid_edges": [
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      10
+    ]
+  ],
+  "tables": [
+    {
+      "file": "relation383_centralizer_table.json",
+      "cosets": 3510,
+      "relator_cells": 810810,
+      "labelled_edges": 77220,
+      "Fischer_action_match": true
+    },
+    {
+      "file": "relation383_centralizer_independent_table.json",
+      "cosets": 3510,
+      "relator_cells": 810810,
+      "labelled_edges": 77220,
+      "Fischer_action_match": true
+    }
+  ],
+  "two_completed_exact_TC_runs": true,
+  "upper_bound_basis": "Two completed exact Todd-Coxeter runs with reversed relator/subgroup order. Merely checking an action is not used as an upper-bound argument.",
+  "seconds": 0.5597434999999678
+}

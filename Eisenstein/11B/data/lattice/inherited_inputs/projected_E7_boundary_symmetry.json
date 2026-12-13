@@ -1,0 +1,167 @@
+{
+  "verified": true,
+  "boundary_matching": [
+    {
+      "segment": [
+        0,
+        0
+      ],
+      "candidate": 798,
+      "root_tag": "a",
+      "unit_index": 2
+    },
+    {
+      "segment": [
+        0,
+        1
+      ],
+      "candidate": 798,
+      "root_tag": "a",
+      "unit_index": 2
+    },
+    {
+      "segment": [
+        1,
+        0
+      ],
+      "candidate": 645,
+      "root_tag": "b1",
+      "unit_index": 5
+    },
+    {
+      "segment": [
+        1,
+        1
+      ],
+      "candidate": 645,
+      "root_tag": "b1",
+      "unit_index": 5
+    },
+    {
+      "segment": [
+        2,
+        0
+      ],
+      "candidate": 548,
+      "root_tag": "c1",
+      "unit_index": 2
+    },
+    {
+      "segment": [
+        2,
+        1
+      ],
+      "candidate": 548,
+      "root_tag": "c1",
+      "unit_index": 2
+    },
+    {
+      "segment": [
+        3,
+        0
+      ],
+      "candidate": 273,
+      "root_tag": "d1",
+      "unit_index": 5
+    },
+    {
+      "segment": [
+        3,
+        1
+      ],
+      "candidate": 273,
+      "root_tag": "d1",
+      "unit_index": 5
+    },
+    {
+      "segment": [
+        4,
+        0
+      ],
+      "candidate": 760,
+      "root_tag": "b2",
+      "unit_index": 5
+    },
+    {
+      "segment": [
+        4,
+        1
+      ],
+      "candidate": 760,
+      "root_tag": "b2",
+      "unit_index": 5
+    },
+    {
+      "segment": [
+        5,
+        0
+      ],
+      "candidate": 745,
+      "root_tag": "c2",
+      "unit_index": 2
+    },
+    {
+      "segment": [
+        5,
+        1
+      ],
+      "candidate": 745,
+      "root_tag": "c2",
+      "unit_index": 2
+    },
+    {
+      "segment": [
+        6,
+        0
+      ],
+      "candidate": 797,
+      "root_tag": "b3",
+      "unit_index": 5
+    },
+    {
+      "segment": [
+        6,
+        1
+      ],
+      "candidate": 797,
+      "root_tag": "b3",
+      "unit_index": 5
+    }
+  ],
+  "ordinary_axis_tests": 551,
+  "long_axis_tests": 62,
+  "ambient_coordinate_permutation_old_to_new": [
+    0,
+    2,
+    1,
+    3,
+    4,
+    5,
+    8,
+    11,
+    6,
+    9,
+    12,
+    7,
+    10,
+    13
+  ],
+  "old_N_coordinate_permutation": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "allcock_code_generator_permutation_verified": true,
+  "normal_swap": "nu1 <-> nu2; nu3 fixed",
+  "projected_basepoint_and_B3_fixed": true,
+  "word_conjugation": "W123 -> W213",
+  "scope": "Symmetry transfers the projected ALL-trace fan certificate. The new N itself is not invariant under this arm swap; normal thickening is done after the swap."
+}

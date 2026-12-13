@@ -1,0 +1,131 @@
+{
+  "verified": true,
+  "node_factor_degree": 279,
+  "irreducible_over_Q": true,
+  "irreducibility_witnesses": [
+    {
+      "prime": 103,
+      "factor_degrees": [
+        1,
+        18,
+        34,
+        88,
+        138
+      ],
+      "remaining_possible_factor_degrees": [
+        0,
+        1,
+        18,
+        19,
+        34,
+        35,
+        52,
+        53,
+        88,
+        89,
+        106,
+        107,
+        122,
+        123,
+        138,
+        139,
+        140,
+        141,
+        156,
+        157,
+        172,
+        173,
+        190,
+        191,
+        226,
+        227,
+        244,
+        245,
+        260,
+        261,
+        278,
+        279
+      ]
+    },
+    {
+      "prime": 107,
+      "factor_degrees": [
+        1,
+        1,
+        4,
+        6,
+        28,
+        35,
+        68,
+        136
+      ],
+      "remaining_possible_factor_degrees": [
+        0,
+        1,
+        34,
+        35,
+        106,
+        107,
+        138,
+        139,
+        140,
+        141,
+        172,
+        173,
+        244,
+        245,
+        278,
+        279
+      ]
+    },
+    {
+      "prime": 109,
+      "factor_degrees": [
+        1,
+        2,
+        276
+      ],
+      "remaining_possible_factor_degrees": [
+        0,
+        1,
+        278,
+        279
+      ]
+    },
+    {
+      "prime": 113,
+      "factor_degrees": [
+        2,
+        2,
+        22,
+        26,
+        28,
+        56,
+        64,
+        79
+      ],
+      "remaining_possible_factor_degrees": [
+        0,
+        279
+      ]
+    }
+  ],
+  "sample_prime": 103,
+  "sample_v": 54,
+  "sample_u": 25,
+  "local_polar_dimension": 2,
+  "sample_local_groebner_basis": [
+    "x4**2 - 17*x4 + 6",
+    "x0 - 48*x4 - 26",
+    "x1 + 24*x4 - 4",
+    "x2 + 43*x4 + 37",
+    "x3 - 34*x4 - 8"
+  ],
+  "sample_x4_polynomial": "lambda**2 - 17*lambda + 6",
+  "sample_x4_discriminant_mod_p": 59,
+  "norm_of_Hessian_determinant_mod_p": 19,
+  "slope_polynomial_mod_p": "lambda**2 + 4*lambda - 3",
+  "slope_discriminant_mod_p": 28,
+  "conclusion": "Every characteristic-zero nodal event is two distinct nondegenerate A1 singularities of F, not one A3 singularity.",
+  "seconds": 17.35373984600028
+}

@@ -1,0 +1,1014 @@
+{
+  "verified": true,
+  "normal": "L2",
+  "scope": "Complete exact finite discriminant and root-hull calculation. Geometric chart and marked-embedding theorem are separate inputs.",
+  "field_conventions": {
+    "F4": "alpha^2=alpha+1",
+    "q2": "nonzero coordinate weight mod2",
+    "q3": "sum A2 squares minus sum E6 squares mod3"
+  },
+  "cases": [
+    {
+      "added_normal": "2L1",
+      "factors": [
+        [
+          "M_L2",
+          2
+        ],
+        [
+          "s1",
+          1
+        ],
+        [
+          "s2",
+          1
+        ]
+      ],
+      "k1_k2_k3_k4": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "psi": 2,
+      "all_F4_subspaces_examined": 2,
+      "all_F3_subspaces_examined": 6,
+      "two_primary_isotropic_by_dimension": {
+        "0": 1
+      },
+      "three_primary_isotropic_by_dimension": {
+        "0": 1
+      },
+      "hull_counts": {
+        "L1+L1+L2": 1
+      },
+      "overlattices": [
+        {
+          "two_dimension": 0,
+          "three_dimension": 0,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [],
+          "index": 1,
+          "root_hull_type": "L1+L1+L2",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s1"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s2"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": []
+        }
+      ],
+      "two_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        }
+      ],
+      "three_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        }
+      ]
+    },
+    {
+      "added_normal": "L2",
+      "factors": [
+        [
+          "M_L2",
+          2
+        ],
+        [
+          "S_L2",
+          2
+        ]
+      ],
+      "k1_k2_k3_k4": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "psi": 2,
+      "all_F4_subspaces_examined": 7,
+      "all_F3_subspaces_examined": 1,
+      "two_primary_isotropic_by_dimension": {
+        "0": 1,
+        "1": 3
+      },
+      "three_primary_isotropic_by_dimension": {
+        "0": 1
+      },
+      "hull_counts": {
+        "L2+L2": 1,
+        "L4": 3
+      },
+      "overlattices": [
+        {
+          "two_dimension": 0,
+          "three_dimension": 0,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [],
+          "index": 1,
+          "root_hull_type": "L2+L2",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "S_L2"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": []
+        },
+        {
+          "two_dimension": 1,
+          "three_dimension": 0,
+          "two_RREF_basis": [
+            [
+              1,
+              1
+            ]
+          ],
+          "three_RREF_basis": [],
+          "index": 4,
+          "root_hull_type": "L4",
+          "components": [
+            {
+              "type": "L4",
+              "underlying_rank": 8,
+              "determinant": 1,
+              "index": 4,
+              "old_factors": [
+                "M_L2",
+                "S_L2"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "1",
+              "1/2",
+              "0",
+              "-1/2",
+              "1",
+              "1/2",
+              "0",
+              "-1/2"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2"
+            ]
+          ]
+        },
+        {
+          "two_dimension": 1,
+          "three_dimension": 0,
+          "two_RREF_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "three_RREF_basis": [],
+          "index": 4,
+          "root_hull_type": "L4",
+          "components": [
+            {
+              "type": "L4",
+              "underlying_rank": 8,
+              "determinant": 1,
+              "index": 4,
+              "old_factors": [
+                "M_L2",
+                "S_L2"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "1",
+              "1/2",
+              "0",
+              "-1/2",
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "-1/2",
+              "-1",
+              "-1/2",
+              "0"
+            ]
+          ]
+        },
+        {
+          "two_dimension": 1,
+          "three_dimension": 0,
+          "two_RREF_basis": [
+            [
+              1,
+              3
+            ]
+          ],
+          "three_RREF_basis": [],
+          "index": 4,
+          "root_hull_type": "L4",
+          "components": [
+            {
+              "type": "L4",
+              "underlying_rank": 8,
+              "determinant": 1,
+              "index": 4,
+              "old_factors": [
+                "M_L2",
+                "S_L2"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "1",
+              "1/2",
+              "0",
+              "-1/2",
+              "1/2",
+              "1",
+              "1/2",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "-1",
+              "-1/2",
+              "0",
+              "1/2"
+            ]
+          ]
+        }
+      ],
+      "two_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        },
+        {
+          "dimension": 1,
+          "size": 3,
+          "representative_RREF": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "three_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        }
+      ]
+    },
+    {
+      "added_normal": "3L1",
+      "factors": [
+        [
+          "M_L2",
+          2
+        ],
+        [
+          "s1",
+          1
+        ],
+        [
+          "s2",
+          1
+        ],
+        [
+          "s3",
+          1
+        ]
+      ],
+      "k1_k2_k3_k4": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "psi": 2,
+      "all_F4_subspaces_examined": 2,
+      "all_F3_subspaces_examined": 28,
+      "two_primary_isotropic_by_dimension": {
+        "0": 1
+      },
+      "three_primary_isotropic_by_dimension": {
+        "0": 1,
+        "1": 4
+      },
+      "hull_counts": {
+        "L1+L1+L1+L2": 1,
+        "L2+L3": 4
+      },
+      "overlattices": [
+        {
+          "two_dimension": 0,
+          "three_dimension": 0,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [],
+          "index": 1,
+          "root_hull_type": "L1+L1+L1+L2",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s1"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s2"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": []
+        },
+        {
+          "two_dimension": 0,
+          "three_dimension": 1,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "index": 3,
+          "root_hull_type": "L2+L3",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L3",
+              "underlying_rank": 6,
+              "determinant": 3,
+              "index": 3,
+              "old_factors": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "2/3",
+              "1/3",
+              "2/3",
+              "1/3",
+              "2/3",
+              "1/3"
+            ]
+          ]
+        },
+        {
+          "two_dimension": 0,
+          "three_dimension": 1,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [
+            [
+              1,
+              1,
+              2
+            ]
+          ],
+          "index": 3,
+          "root_hull_type": "L2+L3",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L3",
+              "underlying_rank": 6,
+              "determinant": 3,
+              "index": 3,
+              "old_factors": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "2/3",
+              "1/3",
+              "2/3",
+              "1/3",
+              "-2/3",
+              "-1/3"
+            ]
+          ]
+        },
+        {
+          "two_dimension": 0,
+          "three_dimension": 1,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "index": 3,
+          "root_hull_type": "L2+L3",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L3",
+              "underlying_rank": 6,
+              "determinant": 3,
+              "index": 3,
+              "old_factors": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "2/3",
+              "1/3",
+              "-2/3",
+              "-1/3",
+              "2/3",
+              "1/3"
+            ]
+          ]
+        },
+        {
+          "two_dimension": 0,
+          "three_dimension": 1,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "index": 3,
+          "root_hull_type": "L2+L3",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L3",
+              "underlying_rank": 6,
+              "determinant": 3,
+              "index": 3,
+              "old_factors": [
+                "s1",
+                "s2",
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "2/3",
+              "1/3",
+              "-2/3",
+              "-1/3",
+              "-2/3",
+              "-1/3"
+            ]
+          ]
+        }
+      ],
+      "two_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        }
+      ],
+      "three_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        },
+        {
+          "dimension": 1,
+          "size": 4,
+          "representative_RREF": [
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "added_normal": "L2+L1",
+      "factors": [
+        [
+          "M_L2",
+          2
+        ],
+        [
+          "S_L2",
+          2
+        ],
+        [
+          "s3",
+          1
+        ]
+      ],
+      "k1_k2_k3_k4": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "psi": 2,
+      "all_F4_subspaces_examined": 7,
+      "all_F3_subspaces_examined": 2,
+      "two_primary_isotropic_by_dimension": {
+        "0": 1,
+        "1": 3
+      },
+      "three_primary_isotropic_by_dimension": {
+        "0": 1
+      },
+      "hull_counts": {
+        "L1+L2+L2": 1,
+        "L1+L4": 3
+      },
+      "overlattices": [
+        {
+          "two_dimension": 0,
+          "three_dimension": 0,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [],
+          "index": 1,
+          "root_hull_type": "L1+L2+L2",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "S_L2"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": []
+        },
+        {
+          "two_dimension": 1,
+          "three_dimension": 0,
+          "two_RREF_basis": [
+            [
+              1,
+              1
+            ]
+          ],
+          "three_RREF_basis": [],
+          "index": 4,
+          "root_hull_type": "L1+L4",
+          "components": [
+            {
+              "type": "L4",
+              "underlying_rank": 8,
+              "determinant": 1,
+              "index": 4,
+              "old_factors": [
+                "M_L2",
+                "S_L2"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "1",
+              "1/2",
+              "0",
+              "-1/2",
+              "1",
+              "1/2",
+              "0",
+              "-1/2",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "two_dimension": 1,
+          "three_dimension": 0,
+          "two_RREF_basis": [
+            [
+              1,
+              2
+            ]
+          ],
+          "three_RREF_basis": [],
+          "index": 4,
+          "root_hull_type": "L1+L4",
+          "components": [
+            {
+              "type": "L4",
+              "underlying_rank": 8,
+              "determinant": 1,
+              "index": 4,
+              "old_factors": [
+                "M_L2",
+                "S_L2"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "1",
+              "1/2",
+              "0",
+              "-1/2",
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "-1/2",
+              "-1",
+              "-1/2",
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "two_dimension": 1,
+          "three_dimension": 0,
+          "two_RREF_basis": [
+            [
+              1,
+              3
+            ]
+          ],
+          "three_RREF_basis": [],
+          "index": 4,
+          "root_hull_type": "L1+L4",
+          "components": [
+            {
+              "type": "L4",
+              "underlying_rank": 8,
+              "determinant": 1,
+              "index": 4,
+              "old_factors": [
+                "M_L2",
+                "S_L2"
+              ]
+            },
+            {
+              "type": "L1",
+              "underlying_rank": 2,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "s3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": [
+            [
+              "1",
+              "1/2",
+              "0",
+              "-1/2",
+              "1/2",
+              "1",
+              "1/2",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-1/2",
+              "1/2",
+              "1/2",
+              "1/2",
+              "-1",
+              "-1/2",
+              "0",
+              "1/2",
+              "0",
+              "0"
+            ]
+          ]
+        }
+      ],
+      "two_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        },
+        {
+          "dimension": 1,
+          "size": 3,
+          "representative_RREF": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "three_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        }
+      ]
+    },
+    {
+      "added_normal": "L3",
+      "factors": [
+        [
+          "M_L2",
+          2
+        ],
+        [
+          "S_L3",
+          3
+        ]
+      ],
+      "k1_k2_k3_k4": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "psi": 2,
+      "all_F4_subspaces_examined": 2,
+      "all_F3_subspaces_examined": 2,
+      "two_primary_isotropic_by_dimension": {
+        "0": 1
+      },
+      "three_primary_isotropic_by_dimension": {
+        "0": 1
+      },
+      "hull_counts": {
+        "L2+L3": 1
+      },
+      "overlattices": [
+        {
+          "two_dimension": 0,
+          "three_dimension": 0,
+          "two_RREF_basis": [],
+          "three_RREF_basis": [],
+          "index": 1,
+          "root_hull_type": "L2+L3",
+          "components": [
+            {
+              "type": "L2",
+              "underlying_rank": 4,
+              "determinant": 4,
+              "index": 1,
+              "old_factors": [
+                "M_L2"
+              ]
+            },
+            {
+              "type": "L3",
+              "underlying_rank": 6,
+              "determinant": 3,
+              "index": 1,
+              "old_factors": [
+                "S_L3"
+              ]
+            }
+          ],
+          "norm2_glue_lifts": []
+        }
+      ],
+      "two_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        }
+      ],
+      "three_glue_orbits_fixing_M": [
+        {
+          "dimension": 0,
+          "size": 1,
+          "representative_RREF": []
+        }
+      ]
+    }
+  ],
+  "conclusions": {
+    "pair_orbits": [
+      "primitive orthogonal",
+      "primitive braid",
+      "braid folded in L4"
+    ],
+    "orthogonal_pair_always_primitive": true,
+    "strict_3L1_hull": "L2+L3; complete added A3-type chart, no fixed-normal fold",
+    "strict_L2_plus_L1_hull": "L4+L1; old braid pair is already folded",
+    "L3_always_primitive": true
+  },
+  "marked_embedding_reference": "Looijenga arXiv:2310.20124v3 Lemma5.4: psi=2 <=3 for all five primitive domains, applied to maps identical on M."
+}

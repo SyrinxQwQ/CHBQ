@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "scope": "Rational-only complete root enumeration and uniform convex-hull replay; no floating arithmetic or C++ output trusted.",
+  "results": [
+    {
+      "type": "ordinary",
+      "exact_Fraction_enumeration_nodes": 7341,
+      "exact_real_roots": 90,
+      "mirror_count": 15,
+      "uniform_sign_polynomials": 20
+    },
+    {
+      "type": "long",
+      "exact_Fraction_enumeration_nodes": 283,
+      "exact_real_roots": 0,
+      "mirror_count": 0,
+      "uniform_sign_polynomials": 0
+    }
+  ],
+  "seconds": 0.6668271119997371
+}

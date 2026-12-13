@@ -1,0 +1,8206 @@
+{
+  "verified": true,
+  "generator_numbering": "signed1..34 = actual node nooses0..33",
+  "witness_numbering": "signed1..34 = actual node nooses; signed35..52 = actual caustics0..17",
+  "state_walk_convention": "Read signed lists left to right; update column states by A_letter, equivalently M <- A_letter M.",
+  "relators": [
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        11,
+        28,
+        -11
+      ],
+      "rhs_extended_word": [
+        24
+      ],
+      "word": [
+        11,
+        28,
+        -11,
+        -24
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -11,
+        24,
+        11
+      ],
+      "rhs_extended_word": [
+        28
+      ],
+      "word": [
+        -11,
+        24,
+        11,
+        -28
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        14,
+        26,
+        -14
+      ],
+      "rhs_extended_word": [
+        22
+      ],
+      "word": [
+        14,
+        26,
+        -14,
+        -22
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -14,
+        22,
+        14
+      ],
+      "rhs_extended_word": [
+        26
+      ],
+      "word": [
+        -14,
+        22,
+        14,
+        -26
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        15,
+        28,
+        -15
+      ],
+      "rhs_extended_word": [
+        22
+      ],
+      "word": [
+        15,
+        28,
+        -15,
+        -22
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -15,
+        22,
+        15
+      ],
+      "rhs_extended_word": [
+        28
+      ],
+      "word": [
+        -15,
+        22,
+        15,
+        -28
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        22,
+        14,
+        -22
+      ],
+      "rhs_extended_word": [
+        26
+      ],
+      "word": [
+        22,
+        14,
+        -22,
+        -26
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        22,
+        15,
+        -22
+      ],
+      "rhs_extended_word": [
+        28
+      ],
+      "word": [
+        22,
+        15,
+        -22,
+        -28
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -22,
+        26,
+        22
+      ],
+      "rhs_extended_word": [
+        14
+      ],
+      "word": [
+        -22,
+        26,
+        22,
+        -14
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -22,
+        28,
+        22
+      ],
+      "rhs_extended_word": [
+        15
+      ],
+      "word": [
+        -22,
+        28,
+        22,
+        -15
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        24,
+        11,
+        -24
+      ],
+      "rhs_extended_word": [
+        28
+      ],
+      "word": [
+        24,
+        11,
+        -24,
+        -28
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -24,
+        28,
+        24
+      ],
+      "rhs_extended_word": [
+        11
+      ],
+      "word": [
+        -24,
+        28,
+        24,
+        -11
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        26,
+        22,
+        -26
+      ],
+      "rhs_extended_word": [
+        14
+      ],
+      "word": [
+        26,
+        22,
+        -26,
+        -14
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -26,
+        14,
+        26
+      ],
+      "rhs_extended_word": [
+        22
+      ],
+      "word": [
+        -26,
+        14,
+        26,
+        -22
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        28,
+        22,
+        -28
+      ],
+      "rhs_extended_word": [
+        15
+      ],
+      "word": [
+        28,
+        22,
+        -28,
+        -15
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        28,
+        24,
+        -28
+      ],
+      "rhs_extended_word": [
+        11
+      ],
+      "word": [
+        28,
+        24,
+        -28,
+        -11
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -28,
+        11,
+        28
+      ],
+      "rhs_extended_word": [
+        24
+      ],
+      "word": [
+        -28,
+        11,
+        28,
+        -24
+      ],
+      "core": true
+    },
+    {
+      "kind": "retained_old_conjugacy",
+      "lhs_extended_word": [
+        -28,
+        15,
+        28
+      ],
+      "rhs_extended_word": [
+        22
+      ],
+      "word": [
+        -28,
+        15,
+        28,
+        -22
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -34,
+        30,
+        34
+      ],
+      "word": [
+        16,
+        -34,
+        -30,
+        34
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -33,
+        30,
+        33
+      ],
+      "word": [
+        16,
+        -33,
+        -30,
+        33
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -29,
+        30,
+        29
+      ],
+      "word": [
+        16,
+        -29,
+        -30,
+        29
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -28,
+        30,
+        28
+      ],
+      "word": [
+        16,
+        -28,
+        -30,
+        28
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -27,
+        30,
+        27
+      ],
+      "word": [
+        16,
+        -27,
+        -30,
+        27
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -26,
+        30,
+        26
+      ],
+      "word": [
+        16,
+        -26,
+        -30,
+        26
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -24,
+        30,
+        24
+      ],
+      "word": [
+        16,
+        -24,
+        -30,
+        24
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -23,
+        30,
+        23
+      ],
+      "word": [
+        16,
+        -23,
+        -30,
+        23
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -22,
+        30,
+        22
+      ],
+      "word": [
+        16,
+        -22,
+        -30,
+        22
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -20,
+        30,
+        20
+      ],
+      "word": [
+        16,
+        -20,
+        -30,
+        20
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -18,
+        30,
+        18
+      ],
+      "word": [
+        16,
+        -18,
+        -30,
+        18
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -17,
+        30,
+        17
+      ],
+      "word": [
+        16,
+        -17,
+        -30,
+        17
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -15,
+        30,
+        15
+      ],
+      "word": [
+        16,
+        -15,
+        -30,
+        15
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -14,
+        30,
+        14
+      ],
+      "word": [
+        16,
+        -14,
+        -30,
+        14
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -12,
+        30,
+        12
+      ],
+      "word": [
+        16,
+        -12,
+        -30,
+        12
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -11,
+        30,
+        11
+      ],
+      "word": [
+        16,
+        -11,
+        -30,
+        11
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -10,
+        30,
+        10
+      ],
+      "word": [
+        16,
+        -10,
+        -30,
+        10
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -7,
+        30,
+        7
+      ],
+      "word": [
+        16,
+        -7,
+        -30,
+        7
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -3,
+        30,
+        3
+      ],
+      "word": [
+        16,
+        -3,
+        -30,
+        3
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        -1,
+        30,
+        1
+      ],
+      "word": [
+        16,
+        -1,
+        -30,
+        1
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        1,
+        30,
+        -1
+      ],
+      "word": [
+        16,
+        1,
+        -30,
+        -1
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        3,
+        30,
+        -3
+      ],
+      "word": [
+        16,
+        3,
+        -30,
+        -3
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        7,
+        30,
+        -7
+      ],
+      "word": [
+        16,
+        7,
+        -30,
+        -7
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        10,
+        30,
+        -10
+      ],
+      "word": [
+        16,
+        10,
+        -30,
+        -10
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        11,
+        30,
+        -11
+      ],
+      "word": [
+        16,
+        11,
+        -30,
+        -11
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        12,
+        30,
+        -12
+      ],
+      "word": [
+        16,
+        12,
+        -30,
+        -12
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        14,
+        30,
+        -14
+      ],
+      "word": [
+        16,
+        14,
+        -30,
+        -14
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        15,
+        30,
+        -15
+      ],
+      "word": [
+        16,
+        15,
+        -30,
+        -15
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        17,
+        30,
+        -17
+      ],
+      "word": [
+        16,
+        17,
+        -30,
+        -17
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        18,
+        30,
+        -18
+      ],
+      "word": [
+        16,
+        18,
+        -30,
+        -18
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        20,
+        30,
+        -20
+      ],
+      "word": [
+        16,
+        20,
+        -30,
+        -20
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        22,
+        30,
+        -22
+      ],
+      "word": [
+        16,
+        22,
+        -30,
+        -22
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        23,
+        30,
+        -23
+      ],
+      "word": [
+        16,
+        23,
+        -30,
+        -23
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        24,
+        30,
+        -24
+      ],
+      "word": [
+        16,
+        24,
+        -30,
+        -24
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        26,
+        30,
+        -26
+      ],
+      "word": [
+        16,
+        26,
+        -30,
+        -26
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        27,
+        30,
+        -27
+      ],
+      "word": [
+        16,
+        27,
+        -30,
+        -27
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        28,
+        30,
+        -28
+      ],
+      "word": [
+        16,
+        28,
+        -30,
+        -28
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        29,
+        30,
+        -29
+      ],
+      "word": [
+        16,
+        29,
+        -30,
+        -29
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        33,
+        30,
+        -33
+      ],
+      "word": [
+        16,
+        33,
+        -30,
+        -33
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16
+      ],
+      "rhs_extended_word": [
+        34,
+        30,
+        -34
+      ],
+      "word": [
+        16,
+        34,
+        -30,
+        -34
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -29,
+        24,
+        29
+      ],
+      "rhs_extended_word": [
+        -3,
+        27,
+        3
+      ],
+      "word": [
+        -29,
+        24,
+        29,
+        -3,
+        -27,
+        3
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -29,
+        24,
+        29
+      ],
+      "rhs_extended_word": [
+        27,
+        3,
+        -27
+      ],
+      "word": [
+        -29,
+        24,
+        29,
+        27,
+        -3,
+        -27
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        39,
+        12,
+        -39
+      ],
+      "rhs_extended_word": [
+        -27,
+        24,
+        27
+      ],
+      "word": [
+        12,
+        -27,
+        -24,
+        27
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        39,
+        12,
+        -39
+      ],
+      "rhs_extended_word": [
+        -3,
+        29,
+        3
+      ],
+      "word": [
+        12,
+        -3,
+        -29,
+        3
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        39,
+        12,
+        -39
+      ],
+      "rhs_extended_word": [
+        24,
+        27,
+        -24
+      ],
+      "word": [
+        12,
+        24,
+        -27,
+        -24
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        39,
+        12,
+        -39
+      ],
+      "rhs_extended_word": [
+        29,
+        3,
+        -29
+      ],
+      "word": [
+        12,
+        29,
+        -3,
+        -29
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -22,
+        12,
+        22
+      ],
+      "rhs_extended_word": [
+        -11,
+        10,
+        11
+      ],
+      "word": [
+        -22,
+        12,
+        22,
+        -11,
+        -10,
+        11
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -22,
+        12,
+        22
+      ],
+      "rhs_extended_word": [
+        10,
+        11,
+        -10
+      ],
+      "word": [
+        -22,
+        12,
+        22,
+        10,
+        -11,
+        -10
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -24,
+        15,
+        24
+      ],
+      "rhs_extended_word": [
+        -22,
+        11,
+        22
+      ],
+      "word": [
+        -24,
+        15,
+        24,
+        -22,
+        -11,
+        22
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -24,
+        15,
+        24
+      ],
+      "rhs_extended_word": [
+        -12,
+        10,
+        12
+      ],
+      "word": [
+        -24,
+        15,
+        24,
+        -12,
+        -10,
+        12
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -24,
+        15,
+        24
+      ],
+      "rhs_extended_word": [
+        10,
+        12,
+        -10
+      ],
+      "word": [
+        -24,
+        15,
+        24,
+        10,
+        -12,
+        -10
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -24,
+        15,
+        24
+      ],
+      "rhs_extended_word": [
+        11,
+        22,
+        -11
+      ],
+      "word": [
+        -24,
+        15,
+        24,
+        11,
+        -22,
+        -11
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -47,
+        27,
+        47
+      ],
+      "rhs_extended_word": [
+        12,
+        24,
+        -12
+      ],
+      "word": [
+        27,
+        12,
+        -24,
+        -12
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -47,
+        3,
+        47
+      ],
+      "rhs_extended_word": [
+        12,
+        29,
+        -12
+      ],
+      "word": [
+        3,
+        12,
+        -29,
+        -12
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -48,
+        31,
+        48
+      ],
+      "rhs_extended_word": [
+        13,
+        16,
+        -13
+      ],
+      "word": [
+        31,
+        13,
+        -16,
+        -13
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -48,
+        31,
+        48
+      ],
+      "rhs_extended_word": [
+        13,
+        30,
+        -13
+      ],
+      "word": [
+        31,
+        13,
+        -30,
+        -13
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -15,
+        26,
+        15
+      ],
+      "rhs_extended_word": [
+        -14,
+        28,
+        14
+      ],
+      "word": [
+        -15,
+        26,
+        15,
+        -14,
+        -28,
+        14
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -15,
+        26,
+        15
+      ],
+      "rhs_extended_word": [
+        28,
+        14,
+        -28
+      ],
+      "word": [
+        -15,
+        26,
+        15,
+        28,
+        -14,
+        -28
+      ],
+      "core": true
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        2,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        2,
+        -30
+      ],
+      "word": [
+        16,
+        2,
+        -16,
+        30,
+        -2,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        4,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        4,
+        -30
+      ],
+      "word": [
+        16,
+        4,
+        -16,
+        30,
+        -4,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        5,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        5,
+        -30
+      ],
+      "word": [
+        16,
+        5,
+        -16,
+        30,
+        -5,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        6,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        6,
+        -30
+      ],
+      "word": [
+        16,
+        6,
+        -16,
+        30,
+        -6,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        8,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        8,
+        -30
+      ],
+      "word": [
+        16,
+        8,
+        -16,
+        30,
+        -8,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        9,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        9,
+        -30
+      ],
+      "word": [
+        16,
+        9,
+        -16,
+        30,
+        -9,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        13,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        13,
+        -30
+      ],
+      "word": [
+        16,
+        13,
+        -16,
+        30,
+        -13,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        19,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        19,
+        -30
+      ],
+      "word": [
+        16,
+        19,
+        -16,
+        30,
+        -19,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -21,
+        16,
+        21
+      ],
+      "rhs_extended_word": [
+        30,
+        21,
+        -30
+      ],
+      "word": [
+        -21,
+        16,
+        21,
+        30,
+        -21,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -25,
+        16,
+        25
+      ],
+      "rhs_extended_word": [
+        30,
+        25,
+        -30
+      ],
+      "word": [
+        -25,
+        16,
+        25,
+        30,
+        -25,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        31,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        31,
+        -30
+      ],
+      "word": [
+        16,
+        31,
+        -16,
+        30,
+        -31,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        16,
+        32,
+        -16
+      ],
+      "rhs_extended_word": [
+        30,
+        32,
+        -30
+      ],
+      "word": [
+        16,
+        32,
+        -16,
+        30,
+        -32,
+        -30
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        2,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        2,
+        16
+      ],
+      "word": [
+        -30,
+        2,
+        30,
+        -16,
+        -2,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        4,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        4,
+        16
+      ],
+      "word": [
+        -30,
+        4,
+        30,
+        -16,
+        -4,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        5,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        5,
+        16
+      ],
+      "word": [
+        -30,
+        5,
+        30,
+        -16,
+        -5,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        6,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        6,
+        16
+      ],
+      "word": [
+        -30,
+        6,
+        30,
+        -16,
+        -6,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        8,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        8,
+        16
+      ],
+      "word": [
+        -30,
+        8,
+        30,
+        -16,
+        -8,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        9,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        9,
+        16
+      ],
+      "word": [
+        -30,
+        9,
+        30,
+        -16,
+        -9,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        13,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        13,
+        16
+      ],
+      "word": [
+        -30,
+        13,
+        30,
+        -16,
+        -13,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        19,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        19,
+        16
+      ],
+      "word": [
+        -30,
+        19,
+        30,
+        -16,
+        -19,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        21,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        21,
+        16
+      ],
+      "word": [
+        -30,
+        21,
+        30,
+        -16,
+        -21,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        21,
+        30
+      ],
+      "rhs_extended_word": [
+        21,
+        16,
+        -21
+      ],
+      "word": [
+        -30,
+        21,
+        30,
+        21,
+        -16,
+        -21
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        25,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        25,
+        16
+      ],
+      "word": [
+        -30,
+        25,
+        30,
+        -16,
+        -25,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        25,
+        30
+      ],
+      "rhs_extended_word": [
+        25,
+        16,
+        -25
+      ],
+      "word": [
+        -30,
+        25,
+        30,
+        25,
+        -16,
+        -25
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        31,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        31,
+        16
+      ],
+      "word": [
+        -30,
+        31,
+        30,
+        -16,
+        -31,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        -30,
+        32,
+        30
+      ],
+      "rhs_extended_word": [
+        -16,
+        32,
+        16
+      ],
+      "word": [
+        -30,
+        32,
+        30,
+        -16,
+        -32,
+        16
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        36,
+        18,
+        -36
+      ],
+      "rhs_extended_word": [
+        -27,
+        34,
+        27
+      ],
+      "word": [
+        18,
+        -27,
+        -34,
+        27
+      ],
+      "core": false
+    },
+    {
+      "kind": "one_step_equal_conjugates",
+      "lhs_extended_word": [
+        35,
+        17,
+        -35
+      ],
+      "rhs_extended_word": [
+        -29,
+        33,
+        29
+      ],
+      "word": [
+        17,
+        -29,
+        -33,
+        29
+      ],
+      "core": false
+    },
+    {
+      "kind": "fixed_seed_caustic_conjugacy",
+      "target_zero_based": 6,
+      "seed_zero_based": 19,
+      "conjugator_extended_word": [
+        15,
+        44,
+        18
+      ],
+      "lhs_extended_word": [
+        7
+      ],
+      "rhs_extended_word": [
+        15,
+        44,
+        18,
+        20,
+        -18,
+        -44,
+        -15
+      ],
+      "word": [
+        7,
+        15,
+        18,
+        -20,
+        -18,
+        -15
+      ],
+      "core": true
+    },
+    {
+      "kind": "fixed_seed_caustic_conjugacy",
+      "target_zero_based": 1,
+      "seed_zero_based": 24,
+      "conjugator_extended_word": [
+        -49,
+        -45,
+        -16,
+        39,
+        12
+      ],
+      "lhs_extended_word": [
+        2
+      ],
+      "rhs_extended_word": [
+        -49,
+        -45,
+        -16,
+        39,
+        12,
+        25,
+        -12,
+        -39,
+        16,
+        45,
+        49
+      ],
+      "word": [
+        2,
+        -16,
+        12,
+        -25,
+        -12,
+        16
+      ],
+      "core": true
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        15,
+        35,
+        7,
+        -35,
+        15
+      ],
+      "rhs_extended_word": [
+        35,
+        7,
+        -35,
+        15,
+        35,
+        7,
+        -35
+      ],
+      "word": [
+        7,
+        15,
+        7,
+        -15,
+        -7,
+        -15
+      ],
+      "core": true,
+      "caustic_index": 0,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        14,
+        6
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        24,
+        35,
+        7,
+        -35,
+        24
+      ],
+      "rhs_extended_word": [
+        35,
+        7,
+        -35,
+        24,
+        35,
+        7,
+        -35
+      ],
+      "word": [
+        7,
+        24,
+        7,
+        -24,
+        -7,
+        -24
+      ],
+      "core": true,
+      "caustic_index": 0,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        23,
+        6
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        25,
+        35,
+        7,
+        -35,
+        25
+      ],
+      "rhs_extended_word": [
+        35,
+        7,
+        -35,
+        25,
+        35,
+        7,
+        -35
+      ],
+      "word": [
+        7,
+        25,
+        7,
+        -25,
+        -7,
+        -25
+      ],
+      "core": true,
+      "caustic_index": 0,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        24,
+        6
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        28,
+        35,
+        7,
+        -35,
+        28
+      ],
+      "rhs_extended_word": [
+        35,
+        7,
+        -35,
+        28,
+        35,
+        7,
+        -35
+      ],
+      "word": [
+        7,
+        28,
+        7,
+        -28,
+        -7,
+        -28
+      ],
+      "core": true,
+      "caustic_index": 0,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        27,
+        6
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        29,
+        35,
+        7,
+        -35,
+        29
+      ],
+      "rhs_extended_word": [
+        35,
+        7,
+        -35,
+        29,
+        35,
+        7,
+        -35
+      ],
+      "word": [
+        7,
+        29,
+        7,
+        -29,
+        -7,
+        -29
+      ],
+      "core": true,
+      "caustic_index": 0,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        28,
+        6
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        29,
+        35,
+        9,
+        -35,
+        29
+      ],
+      "rhs_extended_word": [
+        35,
+        9,
+        -35,
+        29,
+        35,
+        9,
+        -35
+      ],
+      "word": [
+        9,
+        29,
+        9,
+        -29,
+        -9,
+        -29
+      ],
+      "core": true,
+      "caustic_index": 0,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        28,
+        8
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        20,
+        35,
+        10,
+        -35,
+        20
+      ],
+      "rhs_extended_word": [
+        35,
+        10,
+        -35,
+        20,
+        35,
+        10,
+        -35
+      ],
+      "word": [
+        10,
+        20,
+        10,
+        -20,
+        -10,
+        -20
+      ],
+      "core": true,
+      "caustic_index": 0,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        19,
+        9
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        27,
+        36,
+        7,
+        -36,
+        27
+      ],
+      "rhs_extended_word": [
+        36,
+        7,
+        -36,
+        27,
+        36,
+        7,
+        -36
+      ],
+      "word": [
+        7,
+        27,
+        7,
+        -27,
+        -7,
+        -27
+      ],
+      "core": true,
+      "caustic_index": 1,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        26,
+        6
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        24,
+        36,
+        8,
+        -36,
+        24
+      ],
+      "rhs_extended_word": [
+        36,
+        8,
+        -36,
+        24,
+        36,
+        8,
+        -36
+      ],
+      "word": [
+        8,
+        24,
+        8,
+        -24,
+        -8,
+        -24
+      ],
+      "core": true,
+      "caustic_index": 1,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        23,
+        7
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        27,
+        36,
+        8,
+        -36,
+        27
+      ],
+      "rhs_extended_word": [
+        36,
+        8,
+        -36,
+        27,
+        36,
+        8,
+        -36
+      ],
+      "word": [
+        8,
+        27,
+        8,
+        -27,
+        -8,
+        -27
+      ],
+      "core": true,
+      "caustic_index": 1,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        26,
+        7
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        4,
+        37,
+        2,
+        -37,
+        4
+      ],
+      "rhs_extended_word": [
+        37,
+        2,
+        -37,
+        4,
+        37,
+        2,
+        -37
+      ],
+      "word": [
+        2,
+        4,
+        2,
+        -4,
+        -2,
+        -4
+      ],
+      "core": true,
+      "caustic_index": 2,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        3,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        12,
+        37,
+        2,
+        -37,
+        12
+      ],
+      "rhs_extended_word": [
+        37,
+        2,
+        -37,
+        12,
+        37,
+        2,
+        -37
+      ],
+      "word": [
+        2,
+        12,
+        2,
+        -12,
+        -2,
+        -12
+      ],
+      "core": true,
+      "caustic_index": 2,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        11,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        22,
+        37,
+        2,
+        -37,
+        22
+      ],
+      "rhs_extended_word": [
+        37,
+        2,
+        -37,
+        22,
+        37,
+        2,
+        -37
+      ],
+      "word": [
+        2,
+        22,
+        2,
+        -22,
+        -2,
+        -22
+      ],
+      "core": true,
+      "caustic_index": 2,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        21,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        26,
+        37,
+        2,
+        -37,
+        26
+      ],
+      "rhs_extended_word": [
+        37,
+        2,
+        -37,
+        26,
+        37,
+        2,
+        -37
+      ],
+      "word": [
+        2,
+        26,
+        2,
+        -26,
+        -2,
+        -26
+      ],
+      "core": true,
+      "caustic_index": 2,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        25,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        4,
+        37,
+        5,
+        -37,
+        4
+      ],
+      "rhs_extended_word": [
+        37,
+        5,
+        -37,
+        4,
+        37,
+        5,
+        -37
+      ],
+      "word": [
+        4,
+        5,
+        4,
+        -5,
+        -4,
+        -5
+      ],
+      "core": true,
+      "caustic_index": 2,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        3,
+        4
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        3,
+        38,
+        1,
+        -38,
+        3
+      ],
+      "rhs_extended_word": [
+        38,
+        1,
+        -38,
+        3,
+        38,
+        1,
+        -38
+      ],
+      "word": [
+        1,
+        3,
+        1,
+        -3,
+        -1,
+        -3
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        2,
+        0
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        5,
+        38,
+        1,
+        -38,
+        5
+      ],
+      "rhs_extended_word": [
+        38,
+        1,
+        -38,
+        5,
+        38,
+        1,
+        -38
+      ],
+      "word": [
+        1,
+        5,
+        1,
+        -5,
+        -1,
+        -5
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        4,
+        0
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        5,
+        38,
+        6,
+        -38,
+        5
+      ],
+      "rhs_extended_word": [
+        38,
+        6,
+        -38,
+        5,
+        38,
+        6,
+        -38
+      ],
+      "word": [
+        5,
+        6,
+        5,
+        -6,
+        -5,
+        -6
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        4,
+        5
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        3,
+        38,
+        11,
+        -38,
+        3
+      ],
+      "rhs_extended_word": [
+        38,
+        11,
+        -38,
+        3,
+        38,
+        11,
+        -38
+      ],
+      "word": [
+        3,
+        11,
+        3,
+        -11,
+        -3,
+        -11
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        2,
+        10
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        5,
+        38,
+        11,
+        -38,
+        5
+      ],
+      "rhs_extended_word": [
+        38,
+        11,
+        -38,
+        5,
+        38,
+        11,
+        -38
+      ],
+      "word": [
+        5,
+        11,
+        5,
+        -11,
+        -5,
+        -11
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        4,
+        10
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        17,
+        38,
+        11,
+        -38
+      ],
+      "rhs_extended_word": [
+        38,
+        11,
+        -38,
+        17
+      ],
+      "word": [
+        11,
+        17,
+        -11,
+        -17
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        16,
+        10
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        23,
+        38,
+        11,
+        -38,
+        23
+      ],
+      "rhs_extended_word": [
+        38,
+        11,
+        -38,
+        23,
+        38,
+        11,
+        -38
+      ],
+      "word": [
+        11,
+        23,
+        11,
+        -23,
+        -11,
+        -23
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        22,
+        10
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        29,
+        38,
+        11,
+        -38,
+        29
+      ],
+      "rhs_extended_word": [
+        38,
+        11,
+        -38,
+        29,
+        38,
+        11,
+        -38
+      ],
+      "word": [
+        11,
+        29,
+        11,
+        -29,
+        -11,
+        -29
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        28,
+        10
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        17,
+        38,
+        14,
+        -38
+      ],
+      "rhs_extended_word": [
+        38,
+        14,
+        -38,
+        17
+      ],
+      "word": [
+        14,
+        17,
+        -14,
+        -17
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        16,
+        13
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        5,
+        38,
+        22,
+        -38,
+        5
+      ],
+      "rhs_extended_word": [
+        38,
+        22,
+        -38,
+        5,
+        38,
+        22,
+        -38
+      ],
+      "word": [
+        5,
+        22,
+        5,
+        -22,
+        -5,
+        -22
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        4,
+        21
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        17,
+        38,
+        22,
+        -38
+      ],
+      "rhs_extended_word": [
+        38,
+        22,
+        -38,
+        17
+      ],
+      "word": [
+        17,
+        22,
+        -17,
+        -22
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        16,
+        21
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        23,
+        38,
+        22,
+        -38,
+        23
+      ],
+      "rhs_extended_word": [
+        38,
+        22,
+        -38,
+        23,
+        38,
+        22,
+        -38
+      ],
+      "word": [
+        22,
+        23,
+        22,
+        -23,
+        -22,
+        -23
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        22,
+        21
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        29,
+        38,
+        22,
+        -38,
+        29
+      ],
+      "rhs_extended_word": [
+        38,
+        22,
+        -38,
+        29,
+        38,
+        22,
+        -38
+      ],
+      "word": [
+        22,
+        29,
+        22,
+        -29,
+        -22,
+        -29
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        28,
+        21
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        17,
+        38,
+        23,
+        -38,
+        17
+      ],
+      "rhs_extended_word": [
+        38,
+        23,
+        -38,
+        17,
+        38,
+        23,
+        -38
+      ],
+      "word": [
+        17,
+        23,
+        17,
+        -23,
+        -17,
+        -23
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        16,
+        22
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        5,
+        38,
+        28,
+        -38,
+        5
+      ],
+      "rhs_extended_word": [
+        38,
+        28,
+        -38,
+        5,
+        38,
+        28,
+        -38
+      ],
+      "word": [
+        5,
+        28,
+        5,
+        -28,
+        -5,
+        -28
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        4,
+        27
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        17,
+        38,
+        28,
+        -38
+      ],
+      "rhs_extended_word": [
+        38,
+        28,
+        -38,
+        17
+      ],
+      "word": [
+        17,
+        28,
+        -17,
+        -28
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        16,
+        27
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        23,
+        38,
+        28,
+        -38,
+        23
+      ],
+      "rhs_extended_word": [
+        38,
+        28,
+        -38,
+        23,
+        38,
+        28,
+        -38
+      ],
+      "word": [
+        23,
+        28,
+        23,
+        -28,
+        -23,
+        -28
+      ],
+      "core": true,
+      "caustic_index": 3,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        22,
+        27
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        3,
+        39,
+        4,
+        -39,
+        3
+      ],
+      "rhs_extended_word": [
+        39,
+        4,
+        -39,
+        3,
+        39,
+        4,
+        -39
+      ],
+      "word": [
+        3,
+        4,
+        3,
+        -4,
+        -3,
+        -4
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        3,
+        39,
+        12,
+        -39,
+        3
+      ],
+      "rhs_extended_word": [
+        39,
+        12,
+        -39,
+        3,
+        39,
+        12,
+        -39
+      ],
+      "word": [
+        3,
+        12,
+        3,
+        -12,
+        -3,
+        -12
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        2,
+        11
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        18,
+        39,
+        12,
+        -39
+      ],
+      "rhs_extended_word": [
+        39,
+        12,
+        -39,
+        18
+      ],
+      "word": [
+        12,
+        18,
+        -12,
+        -18
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        17,
+        11
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        23,
+        39,
+        12,
+        -39,
+        23
+      ],
+      "rhs_extended_word": [
+        39,
+        12,
+        -39,
+        23,
+        39,
+        12,
+        -39
+      ],
+      "word": [
+        12,
+        23,
+        12,
+        -23,
+        -12,
+        -23
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        22,
+        11
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        27,
+        39,
+        12,
+        -39,
+        27
+      ],
+      "rhs_extended_word": [
+        39,
+        12,
+        -39,
+        27,
+        39,
+        12,
+        -39
+      ],
+      "word": [
+        12,
+        27,
+        12,
+        -27,
+        -12,
+        -27
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        26,
+        11
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        18,
+        39,
+        15,
+        -39
+      ],
+      "rhs_extended_word": [
+        39,
+        15,
+        -39,
+        18
+      ],
+      "word": [
+        15,
+        18,
+        -15,
+        -18
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        17,
+        14
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        18,
+        39,
+        22,
+        -39
+      ],
+      "rhs_extended_word": [
+        39,
+        22,
+        -39,
+        18
+      ],
+      "word": [
+        18,
+        22,
+        -18,
+        -22
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        17,
+        21
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        27,
+        39,
+        22,
+        -39,
+        27
+      ],
+      "rhs_extended_word": [
+        39,
+        22,
+        -39,
+        27,
+        39,
+        22,
+        -39
+      ],
+      "word": [
+        22,
+        27,
+        22,
+        -27,
+        -22,
+        -27
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        26,
+        21
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        18,
+        39,
+        23,
+        -39,
+        18
+      ],
+      "rhs_extended_word": [
+        39,
+        23,
+        -39,
+        18,
+        39,
+        23,
+        -39
+      ],
+      "word": [
+        18,
+        23,
+        18,
+        -23,
+        -18,
+        -23
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        17,
+        22
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        18,
+        39,
+        26,
+        -39
+      ],
+      "rhs_extended_word": [
+        39,
+        26,
+        -39,
+        18
+      ],
+      "word": [
+        18,
+        26,
+        -18,
+        -26
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        17,
+        25
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        23,
+        39,
+        26,
+        -39,
+        23
+      ],
+      "rhs_extended_word": [
+        39,
+        26,
+        -39,
+        23,
+        39,
+        26,
+        -39
+      ],
+      "word": [
+        23,
+        26,
+        23,
+        -26,
+        -23,
+        -26
+      ],
+      "core": true,
+      "caustic_index": 4,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        22,
+        25
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        2,
+        42,
+        13,
+        -42,
+        2
+      ],
+      "rhs_extended_word": [
+        42,
+        13,
+        -42,
+        2,
+        42,
+        13,
+        -42
+      ],
+      "word": [
+        2,
+        13,
+        2,
+        -13,
+        -2,
+        -13
+      ],
+      "core": true,
+      "caustic_index": 7,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        1,
+        12
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        5,
+        42,
+        13,
+        -42,
+        5
+      ],
+      "rhs_extended_word": [
+        42,
+        13,
+        -42,
+        5,
+        42,
+        13,
+        -42
+      ],
+      "word": [
+        5,
+        13,
+        5,
+        -13,
+        -5,
+        -13
+      ],
+      "core": true,
+      "caustic_index": 7,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        4,
+        12
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        19,
+        42,
+        13,
+        -42
+      ],
+      "rhs_extended_word": [
+        42,
+        13,
+        -42,
+        19
+      ],
+      "word": [
+        13,
+        19,
+        -13,
+        -19
+      ],
+      "core": true,
+      "caustic_index": 7,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        18,
+        12
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        19,
+        42,
+        16,
+        -42
+      ],
+      "rhs_extended_word": [
+        42,
+        16,
+        -42,
+        19
+      ],
+      "word": [
+        16,
+        19,
+        -16,
+        -19
+      ],
+      "core": true,
+      "caustic_index": 7,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        18,
+        15
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        19,
+        42,
+        30,
+        -42
+      ],
+      "rhs_extended_word": [
+        42,
+        30,
+        -42,
+        19
+      ],
+      "word": [
+        19,
+        30,
+        -19,
+        -30
+      ],
+      "core": true,
+      "caustic_index": 7,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        18,
+        29
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        7,
+        43,
+        1,
+        -43,
+        7
+      ],
+      "rhs_extended_word": [
+        43,
+        1,
+        -43,
+        7,
+        43,
+        1,
+        -43
+      ],
+      "word": [
+        1,
+        7,
+        1,
+        -7,
+        -1,
+        -7
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        6,
+        0
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        43,
+        1,
+        -43,
+        9
+      ],
+      "rhs_extended_word": [
+        43,
+        1,
+        -43,
+        9,
+        43,
+        1,
+        -43
+      ],
+      "word": [
+        1,
+        9,
+        1,
+        -9,
+        -1,
+        -9
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        0
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        14,
+        43,
+        1,
+        -43
+      ],
+      "rhs_extended_word": [
+        43,
+        1,
+        -43,
+        14
+      ],
+      "word": [
+        1,
+        14,
+        -1,
+        -14
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        13,
+        0
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        43,
+        6,
+        -43,
+        9
+      ],
+      "rhs_extended_word": [
+        43,
+        6,
+        -43,
+        9,
+        43,
+        6,
+        -43
+      ],
+      "word": [
+        6,
+        9,
+        6,
+        -9,
+        -6,
+        -9
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        5
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        14,
+        43,
+        6,
+        -43
+      ],
+      "rhs_extended_word": [
+        43,
+        6,
+        -43,
+        14
+      ],
+      "word": [
+        6,
+        14,
+        -6,
+        -14
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        13,
+        5
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        14,
+        43,
+        7,
+        -43,
+        14
+      ],
+      "rhs_extended_word": [
+        43,
+        7,
+        -43,
+        14,
+        43,
+        7,
+        -43
+      ],
+      "word": [
+        7,
+        14,
+        7,
+        -14,
+        -7,
+        -14
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        13,
+        6
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        14,
+        43,
+        9,
+        -43,
+        14
+      ],
+      "rhs_extended_word": [
+        43,
+        9,
+        -43,
+        14,
+        43,
+        9,
+        -43
+      ],
+      "word": [
+        9,
+        14,
+        9,
+        -14,
+        -9,
+        -14
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        13,
+        8
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        14,
+        43,
+        20,
+        -43,
+        14
+      ],
+      "rhs_extended_word": [
+        43,
+        20,
+        -43,
+        14,
+        43,
+        20,
+        -43
+      ],
+      "word": [
+        14,
+        20,
+        14,
+        -20,
+        -14,
+        -20
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        13,
+        19
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        22,
+        43,
+        20,
+        -43,
+        22
+      ],
+      "rhs_extended_word": [
+        43,
+        20,
+        -43,
+        22,
+        43,
+        20,
+        -43
+      ],
+      "word": [
+        20,
+        22,
+        20,
+        -22,
+        -20,
+        -22
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        21,
+        19
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        7,
+        43,
+        33,
+        -43,
+        7
+      ],
+      "rhs_extended_word": [
+        43,
+        33,
+        -43,
+        7,
+        43,
+        33,
+        -43
+      ],
+      "word": [
+        7,
+        33,
+        7,
+        -33,
+        -7,
+        -33
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        6,
+        32
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        43,
+        33,
+        -43,
+        9
+      ],
+      "rhs_extended_word": [
+        43,
+        33,
+        -43,
+        9,
+        43,
+        33,
+        -43
+      ],
+      "word": [
+        9,
+        33,
+        9,
+        -33,
+        -9,
+        -33
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        32
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        11,
+        43,
+        33,
+        -43
+      ],
+      "rhs_extended_word": [
+        43,
+        33,
+        -43,
+        11
+      ],
+      "word": [
+        11,
+        33,
+        -11,
+        -33
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        10,
+        32
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        14,
+        43,
+        33,
+        -43
+      ],
+      "rhs_extended_word": [
+        43,
+        33,
+        -43,
+        14
+      ],
+      "word": [
+        14,
+        33,
+        -14,
+        -33
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        13,
+        32
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        20,
+        43,
+        33,
+        -43,
+        20
+      ],
+      "rhs_extended_word": [
+        43,
+        33,
+        -43,
+        20,
+        43,
+        33,
+        -43
+      ],
+      "word": [
+        20,
+        33,
+        20,
+        -33,
+        -20,
+        -33
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        19,
+        32
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        22,
+        43,
+        33,
+        -43
+      ],
+      "rhs_extended_word": [
+        43,
+        33,
+        -43,
+        22
+      ],
+      "word": [
+        22,
+        33,
+        -22,
+        -33
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        21,
+        32
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        28,
+        43,
+        33,
+        -43
+      ],
+      "rhs_extended_word": [
+        43,
+        33,
+        -43,
+        28
+      ],
+      "word": [
+        28,
+        33,
+        -28,
+        -33
+      ],
+      "core": true,
+      "caustic_index": 8,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        27,
+        32
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        15,
+        44,
+        1,
+        -44
+      ],
+      "rhs_extended_word": [
+        44,
+        1,
+        -44,
+        15
+      ],
+      "word": [
+        1,
+        15,
+        -1,
+        -15
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        14,
+        0
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        7,
+        44,
+        4,
+        -44,
+        7
+      ],
+      "rhs_extended_word": [
+        44,
+        4,
+        -44,
+        7,
+        44,
+        4,
+        -44
+      ],
+      "word": [
+        4,
+        7,
+        4,
+        -7,
+        -4,
+        -7
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        6,
+        3
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        8,
+        44,
+        4,
+        -44,
+        8
+      ],
+      "rhs_extended_word": [
+        44,
+        4,
+        -44,
+        8,
+        44,
+        4,
+        -44
+      ],
+      "word": [
+        4,
+        8,
+        4,
+        -8,
+        -4,
+        -8
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        7,
+        3
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        15,
+        44,
+        4,
+        -44
+      ],
+      "rhs_extended_word": [
+        44,
+        4,
+        -44,
+        15
+      ],
+      "word": [
+        4,
+        15,
+        -4,
+        -15
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        14,
+        3
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        15,
+        44,
+        8,
+        -44,
+        15
+      ],
+      "rhs_extended_word": [
+        44,
+        8,
+        -44,
+        15,
+        44,
+        8,
+        -44
+      ],
+      "word": [
+        8,
+        15,
+        8,
+        -15,
+        -8,
+        -15
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        14,
+        7
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        15,
+        44,
+        20,
+        -44,
+        15
+      ],
+      "rhs_extended_word": [
+        44,
+        20,
+        -44,
+        15,
+        44,
+        20,
+        -44
+      ],
+      "word": [
+        15,
+        20,
+        15,
+        -20,
+        -15,
+        -20
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        14,
+        19
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        7,
+        44,
+        34,
+        -44,
+        7
+      ],
+      "rhs_extended_word": [
+        44,
+        34,
+        -44,
+        7,
+        44,
+        34,
+        -44
+      ],
+      "word": [
+        7,
+        34,
+        7,
+        -34,
+        -7,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        6,
+        33
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        8,
+        44,
+        34,
+        -44,
+        8
+      ],
+      "rhs_extended_word": [
+        44,
+        34,
+        -44,
+        8,
+        44,
+        34,
+        -44
+      ],
+      "word": [
+        8,
+        34,
+        8,
+        -34,
+        -8,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        7,
+        33
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        12,
+        44,
+        34,
+        -44
+      ],
+      "rhs_extended_word": [
+        44,
+        34,
+        -44,
+        12
+      ],
+      "word": [
+        12,
+        34,
+        -12,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        11,
+        33
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        15,
+        44,
+        34,
+        -44
+      ],
+      "rhs_extended_word": [
+        44,
+        34,
+        -44,
+        15
+      ],
+      "word": [
+        15,
+        34,
+        -15,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        14,
+        33
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        20,
+        44,
+        34,
+        -44,
+        20
+      ],
+      "rhs_extended_word": [
+        44,
+        34,
+        -44,
+        20,
+        44,
+        34,
+        -44
+      ],
+      "word": [
+        20,
+        34,
+        20,
+        -34,
+        -20,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        19,
+        33
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        22,
+        44,
+        34,
+        -44
+      ],
+      "rhs_extended_word": [
+        44,
+        34,
+        -44,
+        22
+      ],
+      "word": [
+        22,
+        34,
+        -22,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        21,
+        33
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        26,
+        44,
+        34,
+        -44
+      ],
+      "rhs_extended_word": [
+        44,
+        34,
+        -44,
+        26
+      ],
+      "word": [
+        26,
+        34,
+        -26,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 9,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        25,
+        33
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        45,
+        4,
+        -45,
+        9
+      ],
+      "rhs_extended_word": [
+        45,
+        4,
+        -45,
+        9,
+        45,
+        4,
+        -45
+      ],
+      "word": [
+        4,
+        9,
+        4,
+        -9,
+        -4,
+        -9
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        3
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        16,
+        45,
+        4,
+        -45
+      ],
+      "rhs_extended_word": [
+        45,
+        4,
+        -45,
+        16
+      ],
+      "word": [
+        4,
+        16,
+        -4,
+        -16
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        15,
+        3
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        30,
+        45,
+        4,
+        -45
+      ],
+      "rhs_extended_word": [
+        45,
+        4,
+        -45,
+        30
+      ],
+      "word": [
+        4,
+        30,
+        -4,
+        -30
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        29,
+        3
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        16,
+        45,
+        6,
+        -45
+      ],
+      "rhs_extended_word": [
+        45,
+        6,
+        -45,
+        16
+      ],
+      "word": [
+        6,
+        16,
+        -6,
+        -16
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        15,
+        5
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        30,
+        45,
+        6,
+        -45
+      ],
+      "rhs_extended_word": [
+        45,
+        6,
+        -45,
+        30
+      ],
+      "word": [
+        6,
+        30,
+        -6,
+        -30
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        29,
+        5
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        16,
+        45,
+        8,
+        -45,
+        16
+      ],
+      "rhs_extended_word": [
+        45,
+        8,
+        -45,
+        16,
+        45,
+        8,
+        -45
+      ],
+      "word": [
+        8,
+        16,
+        8,
+        -16,
+        -8,
+        -16
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        15,
+        7
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        30,
+        45,
+        8,
+        -45,
+        30
+      ],
+      "rhs_extended_word": [
+        45,
+        8,
+        -45,
+        30,
+        45,
+        8,
+        -45
+      ],
+      "word": [
+        8,
+        30,
+        8,
+        -30,
+        -8,
+        -30
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        29,
+        7
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        16,
+        45,
+        9,
+        -45,
+        16
+      ],
+      "rhs_extended_word": [
+        45,
+        9,
+        -45,
+        16,
+        45,
+        9,
+        -45
+      ],
+      "word": [
+        9,
+        16,
+        9,
+        -16,
+        -9,
+        -16
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        15,
+        8
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        30,
+        45,
+        9,
+        -45,
+        30
+      ],
+      "rhs_extended_word": [
+        45,
+        9,
+        -45,
+        30,
+        45,
+        9,
+        -45
+      ],
+      "word": [
+        9,
+        30,
+        9,
+        -30,
+        -9,
+        -30
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        29,
+        8
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        8,
+        45,
+        32,
+        -45,
+        8
+      ],
+      "rhs_extended_word": [
+        45,
+        32,
+        -45,
+        8,
+        45,
+        32,
+        -45
+      ],
+      "word": [
+        8,
+        32,
+        8,
+        -32,
+        -8,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        7,
+        31
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        45,
+        32,
+        -45,
+        9
+      ],
+      "rhs_extended_word": [
+        45,
+        32,
+        -45,
+        9,
+        45,
+        32,
+        -45
+      ],
+      "word": [
+        9,
+        32,
+        9,
+        -32,
+        -9,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        31
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        13,
+        45,
+        32,
+        -45
+      ],
+      "rhs_extended_word": [
+        45,
+        32,
+        -45,
+        13
+      ],
+      "word": [
+        13,
+        32,
+        -13,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        12,
+        31
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        16,
+        45,
+        32,
+        -45
+      ],
+      "rhs_extended_word": [
+        45,
+        32,
+        -45,
+        16
+      ],
+      "word": [
+        16,
+        32,
+        -16,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        15,
+        31
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        30,
+        45,
+        32,
+        -45
+      ],
+      "rhs_extended_word": [
+        45,
+        32,
+        -45,
+        30
+      ],
+      "word": [
+        30,
+        32,
+        -30,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 10,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        29,
+        31
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        8,
+        49,
+        2,
+        -49,
+        8
+      ],
+      "rhs_extended_word": [
+        49,
+        2,
+        -49,
+        8,
+        49,
+        2,
+        -49
+      ],
+      "word": [
+        2,
+        8,
+        2,
+        -8,
+        -2,
+        -8
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        7,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        49,
+        2,
+        -49,
+        9
+      ],
+      "rhs_extended_word": [
+        49,
+        2,
+        -49,
+        9,
+        49,
+        2,
+        -49
+      ],
+      "word": [
+        2,
+        9,
+        2,
+        -9,
+        -2,
+        -9
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        32,
+        49,
+        2,
+        -49
+      ],
+      "rhs_extended_word": [
+        49,
+        2,
+        -49,
+        32
+      ],
+      "word": [
+        2,
+        32,
+        -2,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        31,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        49,
+        5,
+        -49,
+        9
+      ],
+      "rhs_extended_word": [
+        49,
+        5,
+        -49,
+        9,
+        49,
+        5,
+        -49
+      ],
+      "word": [
+        5,
+        9,
+        5,
+        -9,
+        -5,
+        -9
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        4
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        32,
+        49,
+        5,
+        -49
+      ],
+      "rhs_extended_word": [
+        49,
+        5,
+        -49,
+        32
+      ],
+      "word": [
+        5,
+        32,
+        -5,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        31,
+        4
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        32,
+        49,
+        19,
+        -49
+      ],
+      "rhs_extended_word": [
+        49,
+        19,
+        -49,
+        32
+      ],
+      "word": [
+        19,
+        32,
+        -19,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        31,
+        18
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        32,
+        49,
+        19,
+        -49,
+        32
+      ],
+      "rhs_extended_word": [
+        49,
+        19,
+        -49,
+        32,
+        49,
+        19,
+        -49
+      ],
+      "word": [
+        19,
+        32,
+        19,
+        -32,
+        -19,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        31,
+        18
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        8,
+        49,
+        31,
+        -49,
+        8
+      ],
+      "rhs_extended_word": [
+        49,
+        31,
+        -49,
+        8,
+        49,
+        31,
+        -49
+      ],
+      "word": [
+        8,
+        31,
+        8,
+        -31,
+        -8,
+        -31
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        7,
+        30
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        9,
+        49,
+        31,
+        -49,
+        9
+      ],
+      "rhs_extended_word": [
+        49,
+        31,
+        -49,
+        9,
+        49,
+        31,
+        -49
+      ],
+      "word": [
+        9,
+        31,
+        9,
+        -31,
+        -9,
+        -31
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        8,
+        30
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        32,
+        49,
+        31,
+        -49
+      ],
+      "rhs_extended_word": [
+        49,
+        31,
+        -49,
+        32
+      ],
+      "word": [
+        31,
+        32,
+        -31,
+        -32
+      ],
+      "core": true,
+      "caustic_index": 14,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        31,
+        30
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        7,
+        51,
+        2,
+        -51,
+        7
+      ],
+      "rhs_extended_word": [
+        51,
+        2,
+        -51,
+        7,
+        51,
+        2,
+        -51
+      ],
+      "word": [
+        2,
+        7,
+        2,
+        -7,
+        -2,
+        -7
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        6,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        34,
+        51,
+        2,
+        -51
+      ],
+      "rhs_extended_word": [
+        51,
+        2,
+        -51,
+        34
+      ],
+      "word": [
+        2,
+        34,
+        -2,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        33,
+        1
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        7,
+        51,
+        3,
+        -51,
+        7
+      ],
+      "rhs_extended_word": [
+        51,
+        3,
+        -51,
+        7,
+        51,
+        3,
+        -51
+      ],
+      "word": [
+        3,
+        7,
+        3,
+        -7,
+        -3,
+        -7
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        6,
+        2
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        34,
+        51,
+        3,
+        -51
+      ],
+      "rhs_extended_word": [
+        51,
+        3,
+        -51,
+        34
+      ],
+      "word": [
+        3,
+        34,
+        -3,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        33,
+        2
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        34,
+        51,
+        18,
+        -51
+      ],
+      "rhs_extended_word": [
+        51,
+        18,
+        -51,
+        34
+      ],
+      "word": [
+        18,
+        34,
+        -18,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        33,
+        17
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        34,
+        51,
+        18,
+        -51,
+        34
+      ],
+      "rhs_extended_word": [
+        51,
+        18,
+        -51,
+        34,
+        51,
+        18,
+        -51
+      ],
+      "word": [
+        18,
+        34,
+        18,
+        -34,
+        -18,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        33,
+        17
+      ]
+    },
+    {
+      "kind": "caustic_corrected_braid",
+      "lhs_extended_word": [
+        23,
+        51,
+        20,
+        -51,
+        23
+      ],
+      "rhs_extended_word": [
+        51,
+        20,
+        -51,
+        23,
+        51,
+        20,
+        -51
+      ],
+      "word": [
+        20,
+        23,
+        20,
+        -23,
+        -20,
+        -23
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        22,
+        19
+      ]
+    },
+    {
+      "kind": "caustic_corrected_commute",
+      "lhs_extended_word": [
+        34,
+        51,
+        27,
+        -51
+      ],
+      "rhs_extended_word": [
+        51,
+        27,
+        -51,
+        34
+      ],
+      "word": [
+        27,
+        34,
+        -27,
+        -34
+      ],
+      "core": true,
+      "caustic_index": 16,
+      "caustic_sign": 1,
+      "nodes_zero_based": [
+        33,
+        26
+      ]
+    }
+  ],
+  "relator_words": [
+    [
+      11,
+      28,
+      -11,
+      -24
+    ],
+    [
+      -11,
+      24,
+      11,
+      -28
+    ],
+    [
+      14,
+      26,
+      -14,
+      -22
+    ],
+    [
+      -14,
+      22,
+      14,
+      -26
+    ],
+    [
+      15,
+      28,
+      -15,
+      -22
+    ],
+    [
+      -15,
+      22,
+      15,
+      -28
+    ],
+    [
+      22,
+      14,
+      -22,
+      -26
+    ],
+    [
+      22,
+      15,
+      -22,
+      -28
+    ],
+    [
+      -22,
+      26,
+      22,
+      -14
+    ],
+    [
+      -22,
+      28,
+      22,
+      -15
+    ],
+    [
+      24,
+      11,
+      -24,
+      -28
+    ],
+    [
+      -24,
+      28,
+      24,
+      -11
+    ],
+    [
+      26,
+      22,
+      -26,
+      -14
+    ],
+    [
+      -26,
+      14,
+      26,
+      -22
+    ],
+    [
+      28,
+      22,
+      -28,
+      -15
+    ],
+    [
+      28,
+      24,
+      -28,
+      -11
+    ],
+    [
+      -28,
+      11,
+      28,
+      -24
+    ],
+    [
+      -28,
+      15,
+      28,
+      -22
+    ],
+    [
+      16,
+      -34,
+      -30,
+      34
+    ],
+    [
+      16,
+      -33,
+      -30,
+      33
+    ],
+    [
+      16,
+      -29,
+      -30,
+      29
+    ],
+    [
+      16,
+      -28,
+      -30,
+      28
+    ],
+    [
+      16,
+      -27,
+      -30,
+      27
+    ],
+    [
+      16,
+      -26,
+      -30,
+      26
+    ],
+    [
+      16,
+      -24,
+      -30,
+      24
+    ],
+    [
+      16,
+      -23,
+      -30,
+      23
+    ],
+    [
+      16,
+      -22,
+      -30,
+      22
+    ],
+    [
+      16,
+      -20,
+      -30,
+      20
+    ],
+    [
+      16,
+      -18,
+      -30,
+      18
+    ],
+    [
+      16,
+      -17,
+      -30,
+      17
+    ],
+    [
+      16,
+      -15,
+      -30,
+      15
+    ],
+    [
+      16,
+      -14,
+      -30,
+      14
+    ],
+    [
+      16,
+      -12,
+      -30,
+      12
+    ],
+    [
+      16,
+      -11,
+      -30,
+      11
+    ],
+    [
+      16,
+      -10,
+      -30,
+      10
+    ],
+    [
+      16,
+      -7,
+      -30,
+      7
+    ],
+    [
+      16,
+      -3,
+      -30,
+      3
+    ],
+    [
+      16,
+      -1,
+      -30,
+      1
+    ],
+    [
+      16,
+      1,
+      -30,
+      -1
+    ],
+    [
+      16,
+      3,
+      -30,
+      -3
+    ],
+    [
+      16,
+      7,
+      -30,
+      -7
+    ],
+    [
+      16,
+      10,
+      -30,
+      -10
+    ],
+    [
+      16,
+      11,
+      -30,
+      -11
+    ],
+    [
+      16,
+      12,
+      -30,
+      -12
+    ],
+    [
+      16,
+      14,
+      -30,
+      -14
+    ],
+    [
+      16,
+      15,
+      -30,
+      -15
+    ],
+    [
+      16,
+      17,
+      -30,
+      -17
+    ],
+    [
+      16,
+      18,
+      -30,
+      -18
+    ],
+    [
+      16,
+      20,
+      -30,
+      -20
+    ],
+    [
+      16,
+      22,
+      -30,
+      -22
+    ],
+    [
+      16,
+      23,
+      -30,
+      -23
+    ],
+    [
+      16,
+      24,
+      -30,
+      -24
+    ],
+    [
+      16,
+      26,
+      -30,
+      -26
+    ],
+    [
+      16,
+      27,
+      -30,
+      -27
+    ],
+    [
+      16,
+      28,
+      -30,
+      -28
+    ],
+    [
+      16,
+      29,
+      -30,
+      -29
+    ],
+    [
+      16,
+      33,
+      -30,
+      -33
+    ],
+    [
+      16,
+      34,
+      -30,
+      -34
+    ],
+    [
+      -29,
+      24,
+      29,
+      -3,
+      -27,
+      3
+    ],
+    [
+      -29,
+      24,
+      29,
+      27,
+      -3,
+      -27
+    ],
+    [
+      12,
+      -27,
+      -24,
+      27
+    ],
+    [
+      12,
+      -3,
+      -29,
+      3
+    ],
+    [
+      12,
+      24,
+      -27,
+      -24
+    ],
+    [
+      12,
+      29,
+      -3,
+      -29
+    ],
+    [
+      -22,
+      12,
+      22,
+      -11,
+      -10,
+      11
+    ],
+    [
+      -22,
+      12,
+      22,
+      10,
+      -11,
+      -10
+    ],
+    [
+      -24,
+      15,
+      24,
+      -22,
+      -11,
+      22
+    ],
+    [
+      -24,
+      15,
+      24,
+      -12,
+      -10,
+      12
+    ],
+    [
+      -24,
+      15,
+      24,
+      10,
+      -12,
+      -10
+    ],
+    [
+      -24,
+      15,
+      24,
+      11,
+      -22,
+      -11
+    ],
+    [
+      27,
+      12,
+      -24,
+      -12
+    ],
+    [
+      3,
+      12,
+      -29,
+      -12
+    ],
+    [
+      31,
+      13,
+      -16,
+      -13
+    ],
+    [
+      31,
+      13,
+      -30,
+      -13
+    ],
+    [
+      -15,
+      26,
+      15,
+      -14,
+      -28,
+      14
+    ],
+    [
+      -15,
+      26,
+      15,
+      28,
+      -14,
+      -28
+    ],
+    [
+      16,
+      2,
+      -16,
+      30,
+      -2,
+      -30
+    ],
+    [
+      16,
+      4,
+      -16,
+      30,
+      -4,
+      -30
+    ],
+    [
+      16,
+      5,
+      -16,
+      30,
+      -5,
+      -30
+    ],
+    [
+      16,
+      6,
+      -16,
+      30,
+      -6,
+      -30
+    ],
+    [
+      16,
+      8,
+      -16,
+      30,
+      -8,
+      -30
+    ],
+    [
+      16,
+      9,
+      -16,
+      30,
+      -9,
+      -30
+    ],
+    [
+      16,
+      13,
+      -16,
+      30,
+      -13,
+      -30
+    ],
+    [
+      16,
+      19,
+      -16,
+      30,
+      -19,
+      -30
+    ],
+    [
+      -21,
+      16,
+      21,
+      30,
+      -21,
+      -30
+    ],
+    [
+      -25,
+      16,
+      25,
+      30,
+      -25,
+      -30
+    ],
+    [
+      16,
+      31,
+      -16,
+      30,
+      -31,
+      -30
+    ],
+    [
+      16,
+      32,
+      -16,
+      30,
+      -32,
+      -30
+    ],
+    [
+      -30,
+      2,
+      30,
+      -16,
+      -2,
+      16
+    ],
+    [
+      -30,
+      4,
+      30,
+      -16,
+      -4,
+      16
+    ],
+    [
+      -30,
+      5,
+      30,
+      -16,
+      -5,
+      16
+    ],
+    [
+      -30,
+      6,
+      30,
+      -16,
+      -6,
+      16
+    ],
+    [
+      -30,
+      8,
+      30,
+      -16,
+      -8,
+      16
+    ],
+    [
+      -30,
+      9,
+      30,
+      -16,
+      -9,
+      16
+    ],
+    [
+      -30,
+      13,
+      30,
+      -16,
+      -13,
+      16
+    ],
+    [
+      -30,
+      19,
+      30,
+      -16,
+      -19,
+      16
+    ],
+    [
+      -30,
+      21,
+      30,
+      -16,
+      -21,
+      16
+    ],
+    [
+      -30,
+      21,
+      30,
+      21,
+      -16,
+      -21
+    ],
+    [
+      -30,
+      25,
+      30,
+      -16,
+      -25,
+      16
+    ],
+    [
+      -30,
+      25,
+      30,
+      25,
+      -16,
+      -25
+    ],
+    [
+      -30,
+      31,
+      30,
+      -16,
+      -31,
+      16
+    ],
+    [
+      -30,
+      32,
+      30,
+      -16,
+      -32,
+      16
+    ],
+    [
+      18,
+      -27,
+      -34,
+      27
+    ],
+    [
+      17,
+      -29,
+      -33,
+      29
+    ],
+    [
+      7,
+      15,
+      18,
+      -20,
+      -18,
+      -15
+    ],
+    [
+      2,
+      -16,
+      12,
+      -25,
+      -12,
+      16
+    ],
+    [
+      7,
+      15,
+      7,
+      -15,
+      -7,
+      -15
+    ],
+    [
+      7,
+      24,
+      7,
+      -24,
+      -7,
+      -24
+    ],
+    [
+      7,
+      25,
+      7,
+      -25,
+      -7,
+      -25
+    ],
+    [
+      7,
+      28,
+      7,
+      -28,
+      -7,
+      -28
+    ],
+    [
+      7,
+      29,
+      7,
+      -29,
+      -7,
+      -29
+    ],
+    [
+      9,
+      29,
+      9,
+      -29,
+      -9,
+      -29
+    ],
+    [
+      10,
+      20,
+      10,
+      -20,
+      -10,
+      -20
+    ],
+    [
+      7,
+      27,
+      7,
+      -27,
+      -7,
+      -27
+    ],
+    [
+      8,
+      24,
+      8,
+      -24,
+      -8,
+      -24
+    ],
+    [
+      8,
+      27,
+      8,
+      -27,
+      -8,
+      -27
+    ],
+    [
+      2,
+      4,
+      2,
+      -4,
+      -2,
+      -4
+    ],
+    [
+      2,
+      12,
+      2,
+      -12,
+      -2,
+      -12
+    ],
+    [
+      2,
+      22,
+      2,
+      -22,
+      -2,
+      -22
+    ],
+    [
+      2,
+      26,
+      2,
+      -26,
+      -2,
+      -26
+    ],
+    [
+      4,
+      5,
+      4,
+      -5,
+      -4,
+      -5
+    ],
+    [
+      1,
+      3,
+      1,
+      -3,
+      -1,
+      -3
+    ],
+    [
+      1,
+      5,
+      1,
+      -5,
+      -1,
+      -5
+    ],
+    [
+      5,
+      6,
+      5,
+      -6,
+      -5,
+      -6
+    ],
+    [
+      3,
+      11,
+      3,
+      -11,
+      -3,
+      -11
+    ],
+    [
+      5,
+      11,
+      5,
+      -11,
+      -5,
+      -11
+    ],
+    [
+      11,
+      17,
+      -11,
+      -17
+    ],
+    [
+      11,
+      23,
+      11,
+      -23,
+      -11,
+      -23
+    ],
+    [
+      11,
+      29,
+      11,
+      -29,
+      -11,
+      -29
+    ],
+    [
+      14,
+      17,
+      -14,
+      -17
+    ],
+    [
+      5,
+      22,
+      5,
+      -22,
+      -5,
+      -22
+    ],
+    [
+      17,
+      22,
+      -17,
+      -22
+    ],
+    [
+      22,
+      23,
+      22,
+      -23,
+      -22,
+      -23
+    ],
+    [
+      22,
+      29,
+      22,
+      -29,
+      -22,
+      -29
+    ],
+    [
+      17,
+      23,
+      17,
+      -23,
+      -17,
+      -23
+    ],
+    [
+      5,
+      28,
+      5,
+      -28,
+      -5,
+      -28
+    ],
+    [
+      17,
+      28,
+      -17,
+      -28
+    ],
+    [
+      23,
+      28,
+      23,
+      -28,
+      -23,
+      -28
+    ],
+    [
+      3,
+      4,
+      3,
+      -4,
+      -3,
+      -4
+    ],
+    [
+      3,
+      12,
+      3,
+      -12,
+      -3,
+      -12
+    ],
+    [
+      12,
+      18,
+      -12,
+      -18
+    ],
+    [
+      12,
+      23,
+      12,
+      -23,
+      -12,
+      -23
+    ],
+    [
+      12,
+      27,
+      12,
+      -27,
+      -12,
+      -27
+    ],
+    [
+      15,
+      18,
+      -15,
+      -18
+    ],
+    [
+      18,
+      22,
+      -18,
+      -22
+    ],
+    [
+      22,
+      27,
+      22,
+      -27,
+      -22,
+      -27
+    ],
+    [
+      18,
+      23,
+      18,
+      -23,
+      -18,
+      -23
+    ],
+    [
+      18,
+      26,
+      -18,
+      -26
+    ],
+    [
+      23,
+      26,
+      23,
+      -26,
+      -23,
+      -26
+    ],
+    [
+      2,
+      13,
+      2,
+      -13,
+      -2,
+      -13
+    ],
+    [
+      5,
+      13,
+      5,
+      -13,
+      -5,
+      -13
+    ],
+    [
+      13,
+      19,
+      -13,
+      -19
+    ],
+    [
+      16,
+      19,
+      -16,
+      -19
+    ],
+    [
+      19,
+      30,
+      -19,
+      -30
+    ],
+    [
+      1,
+      7,
+      1,
+      -7,
+      -1,
+      -7
+    ],
+    [
+      1,
+      9,
+      1,
+      -9,
+      -1,
+      -9
+    ],
+    [
+      1,
+      14,
+      -1,
+      -14
+    ],
+    [
+      6,
+      9,
+      6,
+      -9,
+      -6,
+      -9
+    ],
+    [
+      6,
+      14,
+      -6,
+      -14
+    ],
+    [
+      7,
+      14,
+      7,
+      -14,
+      -7,
+      -14
+    ],
+    [
+      9,
+      14,
+      9,
+      -14,
+      -9,
+      -14
+    ],
+    [
+      14,
+      20,
+      14,
+      -20,
+      -14,
+      -20
+    ],
+    [
+      20,
+      22,
+      20,
+      -22,
+      -20,
+      -22
+    ],
+    [
+      7,
+      33,
+      7,
+      -33,
+      -7,
+      -33
+    ],
+    [
+      9,
+      33,
+      9,
+      -33,
+      -9,
+      -33
+    ],
+    [
+      11,
+      33,
+      -11,
+      -33
+    ],
+    [
+      14,
+      33,
+      -14,
+      -33
+    ],
+    [
+      20,
+      33,
+      20,
+      -33,
+      -20,
+      -33
+    ],
+    [
+      22,
+      33,
+      -22,
+      -33
+    ],
+    [
+      28,
+      33,
+      -28,
+      -33
+    ],
+    [
+      1,
+      15,
+      -1,
+      -15
+    ],
+    [
+      4,
+      7,
+      4,
+      -7,
+      -4,
+      -7
+    ],
+    [
+      4,
+      8,
+      4,
+      -8,
+      -4,
+      -8
+    ],
+    [
+      4,
+      15,
+      -4,
+      -15
+    ],
+    [
+      8,
+      15,
+      8,
+      -15,
+      -8,
+      -15
+    ],
+    [
+      15,
+      20,
+      15,
+      -20,
+      -15,
+      -20
+    ],
+    [
+      7,
+      34,
+      7,
+      -34,
+      -7,
+      -34
+    ],
+    [
+      8,
+      34,
+      8,
+      -34,
+      -8,
+      -34
+    ],
+    [
+      12,
+      34,
+      -12,
+      -34
+    ],
+    [
+      15,
+      34,
+      -15,
+      -34
+    ],
+    [
+      20,
+      34,
+      20,
+      -34,
+      -20,
+      -34
+    ],
+    [
+      22,
+      34,
+      -22,
+      -34
+    ],
+    [
+      26,
+      34,
+      -26,
+      -34
+    ],
+    [
+      4,
+      9,
+      4,
+      -9,
+      -4,
+      -9
+    ],
+    [
+      4,
+      16,
+      -4,
+      -16
+    ],
+    [
+      4,
+      30,
+      -4,
+      -30
+    ],
+    [
+      6,
+      16,
+      -6,
+      -16
+    ],
+    [
+      6,
+      30,
+      -6,
+      -30
+    ],
+    [
+      8,
+      16,
+      8,
+      -16,
+      -8,
+      -16
+    ],
+    [
+      8,
+      30,
+      8,
+      -30,
+      -8,
+      -30
+    ],
+    [
+      9,
+      16,
+      9,
+      -16,
+      -9,
+      -16
+    ],
+    [
+      9,
+      30,
+      9,
+      -30,
+      -9,
+      -30
+    ],
+    [
+      8,
+      32,
+      8,
+      -32,
+      -8,
+      -32
+    ],
+    [
+      9,
+      32,
+      9,
+      -32,
+      -9,
+      -32
+    ],
+    [
+      13,
+      32,
+      -13,
+      -32
+    ],
+    [
+      16,
+      32,
+      -16,
+      -32
+    ],
+    [
+      30,
+      32,
+      -30,
+      -32
+    ],
+    [
+      2,
+      8,
+      2,
+      -8,
+      -2,
+      -8
+    ],
+    [
+      2,
+      9,
+      2,
+      -9,
+      -2,
+      -9
+    ],
+    [
+      2,
+      32,
+      -2,
+      -32
+    ],
+    [
+      5,
+      9,
+      5,
+      -9,
+      -5,
+      -9
+    ],
+    [
+      5,
+      32,
+      -5,
+      -32
+    ],
+    [
+      19,
+      32,
+      -19,
+      -32
+    ],
+    [
+      19,
+      32,
+      19,
+      -32,
+      -19,
+      -32
+    ],
+    [
+      8,
+      31,
+      8,
+      -31,
+      -8,
+      -31
+    ],
+    [
+      9,
+      31,
+      9,
+      -31,
+      -9,
+      -31
+    ],
+    [
+      31,
+      32,
+      -31,
+      -32
+    ],
+    [
+      2,
+      7,
+      2,
+      -7,
+      -2,
+      -7
+    ],
+    [
+      2,
+      34,
+      -2,
+      -34
+    ],
+    [
+      3,
+      7,
+      3,
+      -7,
+      -3,
+      -7
+    ],
+    [
+      3,
+      34,
+      -3,
+      -34
+    ],
+    [
+      18,
+      34,
+      -18,
+      -34
+    ],
+    [
+      18,
+      34,
+      18,
+      -34,
+      -18,
+      -34
+    ],
+    [
+      20,
+      23,
+      20,
+      -23,
+      -20,
+      -23
+    ],
+    [
+      27,
+      34,
+      -27,
+      -34
+    ]
+  ],
+  "core_relator_words": [
+    [
+      11,
+      28,
+      -11,
+      -24
+    ],
+    [
+      -11,
+      24,
+      11,
+      -28
+    ],
+    [
+      14,
+      26,
+      -14,
+      -22
+    ],
+    [
+      -14,
+      22,
+      14,
+      -26
+    ],
+    [
+      15,
+      28,
+      -15,
+      -22
+    ],
+    [
+      -15,
+      22,
+      15,
+      -28
+    ],
+    [
+      22,
+      14,
+      -22,
+      -26
+    ],
+    [
+      22,
+      15,
+      -22,
+      -28
+    ],
+    [
+      -22,
+      26,
+      22,
+      -14
+    ],
+    [
+      -22,
+      28,
+      22,
+      -15
+    ],
+    [
+      24,
+      11,
+      -24,
+      -28
+    ],
+    [
+      -24,
+      28,
+      24,
+      -11
+    ],
+    [
+      26,
+      22,
+      -26,
+      -14
+    ],
+    [
+      -26,
+      14,
+      26,
+      -22
+    ],
+    [
+      28,
+      22,
+      -28,
+      -15
+    ],
+    [
+      28,
+      24,
+      -28,
+      -11
+    ],
+    [
+      -28,
+      11,
+      28,
+      -24
+    ],
+    [
+      -28,
+      15,
+      28,
+      -22
+    ],
+    [
+      -29,
+      24,
+      29,
+      -3,
+      -27,
+      3
+    ],
+    [
+      -29,
+      24,
+      29,
+      27,
+      -3,
+      -27
+    ],
+    [
+      12,
+      -27,
+      -24,
+      27
+    ],
+    [
+      12,
+      -3,
+      -29,
+      3
+    ],
+    [
+      12,
+      24,
+      -27,
+      -24
+    ],
+    [
+      12,
+      29,
+      -3,
+      -29
+    ],
+    [
+      -22,
+      12,
+      22,
+      -11,
+      -10,
+      11
+    ],
+    [
+      -22,
+      12,
+      22,
+      10,
+      -11,
+      -10
+    ],
+    [
+      -24,
+      15,
+      24,
+      -22,
+      -11,
+      22
+    ],
+    [
+      -24,
+      15,
+      24,
+      -12,
+      -10,
+      12
+    ],
+    [
+      -24,
+      15,
+      24,
+      10,
+      -12,
+      -10
+    ],
+    [
+      -24,
+      15,
+      24,
+      11,
+      -22,
+      -11
+    ],
+    [
+      27,
+      12,
+      -24,
+      -12
+    ],
+    [
+      3,
+      12,
+      -29,
+      -12
+    ],
+    [
+      31,
+      13,
+      -16,
+      -13
+    ],
+    [
+      -15,
+      26,
+      15,
+      -14,
+      -28,
+      14
+    ],
+    [
+      -15,
+      26,
+      15,
+      28,
+      -14,
+      -28
+    ],
+    [
+      7,
+      15,
+      18,
+      -20,
+      -18,
+      -15
+    ],
+    [
+      2,
+      -16,
+      12,
+      -25,
+      -12,
+      16
+    ],
+    [
+      7,
+      15,
+      7,
+      -15,
+      -7,
+      -15
+    ],
+    [
+      7,
+      24,
+      7,
+      -24,
+      -7,
+      -24
+    ],
+    [
+      7,
+      25,
+      7,
+      -25,
+      -7,
+      -25
+    ],
+    [
+      7,
+      28,
+      7,
+      -28,
+      -7,
+      -28
+    ],
+    [
+      7,
+      29,
+      7,
+      -29,
+      -7,
+      -29
+    ],
+    [
+      9,
+      29,
+      9,
+      -29,
+      -9,
+      -29
+    ],
+    [
+      10,
+      20,
+      10,
+      -20,
+      -10,
+      -20
+    ],
+    [
+      7,
+      27,
+      7,
+      -27,
+      -7,
+      -27
+    ],
+    [
+      8,
+      24,
+      8,
+      -24,
+      -8,
+      -24
+    ],
+    [
+      8,
+      27,
+      8,
+      -27,
+      -8,
+      -27
+    ],
+    [
+      2,
+      4,
+      2,
+      -4,
+      -2,
+      -4
+    ],
+    [
+      2,
+      12,
+      2,
+      -12,
+      -2,
+      -12
+    ],
+    [
+      2,
+      22,
+      2,
+      -22,
+      -2,
+      -22
+    ],
+    [
+      2,
+      26,
+      2,
+      -26,
+      -2,
+      -26
+    ],
+    [
+      4,
+      5,
+      4,
+      -5,
+      -4,
+      -5
+    ],
+    [
+      1,
+      3,
+      1,
+      -3,
+      -1,
+      -3
+    ],
+    [
+      1,
+      5,
+      1,
+      -5,
+      -1,
+      -5
+    ],
+    [
+      5,
+      6,
+      5,
+      -6,
+      -5,
+      -6
+    ],
+    [
+      3,
+      11,
+      3,
+      -11,
+      -3,
+      -11
+    ],
+    [
+      5,
+      11,
+      5,
+      -11,
+      -5,
+      -11
+    ],
+    [
+      11,
+      17,
+      -11,
+      -17
+    ],
+    [
+      11,
+      23,
+      11,
+      -23,
+      -11,
+      -23
+    ],
+    [
+      11,
+      29,
+      11,
+      -29,
+      -11,
+      -29
+    ],
+    [
+      14,
+      17,
+      -14,
+      -17
+    ],
+    [
+      5,
+      22,
+      5,
+      -22,
+      -5,
+      -22
+    ],
+    [
+      17,
+      22,
+      -17,
+      -22
+    ],
+    [
+      22,
+      23,
+      22,
+      -23,
+      -22,
+      -23
+    ],
+    [
+      22,
+      29,
+      22,
+      -29,
+      -22,
+      -29
+    ],
+    [
+      17,
+      23,
+      17,
+      -23,
+      -17,
+      -23
+    ],
+    [
+      5,
+      28,
+      5,
+      -28,
+      -5,
+      -28
+    ],
+    [
+      17,
+      28,
+      -17,
+      -28
+    ],
+    [
+      23,
+      28,
+      23,
+      -28,
+      -23,
+      -28
+    ],
+    [
+      3,
+      4,
+      3,
+      -4,
+      -3,
+      -4
+    ],
+    [
+      3,
+      12,
+      3,
+      -12,
+      -3,
+      -12
+    ],
+    [
+      12,
+      18,
+      -12,
+      -18
+    ],
+    [
+      12,
+      23,
+      12,
+      -23,
+      -12,
+      -23
+    ],
+    [
+      12,
+      27,
+      12,
+      -27,
+      -12,
+      -27
+    ],
+    [
+      15,
+      18,
+      -15,
+      -18
+    ],
+    [
+      18,
+      22,
+      -18,
+      -22
+    ],
+    [
+      22,
+      27,
+      22,
+      -27,
+      -22,
+      -27
+    ],
+    [
+      18,
+      23,
+      18,
+      -23,
+      -18,
+      -23
+    ],
+    [
+      18,
+      26,
+      -18,
+      -26
+    ],
+    [
+      23,
+      26,
+      23,
+      -26,
+      -23,
+      -26
+    ],
+    [
+      2,
+      13,
+      2,
+      -13,
+      -2,
+      -13
+    ],
+    [
+      5,
+      13,
+      5,
+      -13,
+      -5,
+      -13
+    ],
+    [
+      13,
+      19,
+      -13,
+      -19
+    ],
+    [
+      16,
+      19,
+      -16,
+      -19
+    ],
+    [
+      19,
+      30,
+      -19,
+      -30
+    ],
+    [
+      1,
+      7,
+      1,
+      -7,
+      -1,
+      -7
+    ],
+    [
+      1,
+      9,
+      1,
+      -9,
+      -1,
+      -9
+    ],
+    [
+      1,
+      14,
+      -1,
+      -14
+    ],
+    [
+      6,
+      9,
+      6,
+      -9,
+      -6,
+      -9
+    ],
+    [
+      6,
+      14,
+      -6,
+      -14
+    ],
+    [
+      7,
+      14,
+      7,
+      -14,
+      -7,
+      -14
+    ],
+    [
+      9,
+      14,
+      9,
+      -14,
+      -9,
+      -14
+    ],
+    [
+      14,
+      20,
+      14,
+      -20,
+      -14,
+      -20
+    ],
+    [
+      20,
+      22,
+      20,
+      -22,
+      -20,
+      -22
+    ],
+    [
+      7,
+      33,
+      7,
+      -33,
+      -7,
+      -33
+    ],
+    [
+      9,
+      33,
+      9,
+      -33,
+      -9,
+      -33
+    ],
+    [
+      11,
+      33,
+      -11,
+      -33
+    ],
+    [
+      14,
+      33,
+      -14,
+      -33
+    ],
+    [
+      20,
+      33,
+      20,
+      -33,
+      -20,
+      -33
+    ],
+    [
+      22,
+      33,
+      -22,
+      -33
+    ],
+    [
+      28,
+      33,
+      -28,
+      -33
+    ],
+    [
+      1,
+      15,
+      -1,
+      -15
+    ],
+    [
+      4,
+      7,
+      4,
+      -7,
+      -4,
+      -7
+    ],
+    [
+      4,
+      8,
+      4,
+      -8,
+      -4,
+      -8
+    ],
+    [
+      4,
+      15,
+      -4,
+      -15
+    ],
+    [
+      8,
+      15,
+      8,
+      -15,
+      -8,
+      -15
+    ],
+    [
+      15,
+      20,
+      15,
+      -20,
+      -15,
+      -20
+    ],
+    [
+      7,
+      34,
+      7,
+      -34,
+      -7,
+      -34
+    ],
+    [
+      8,
+      34,
+      8,
+      -34,
+      -8,
+      -34
+    ],
+    [
+      12,
+      34,
+      -12,
+      -34
+    ],
+    [
+      15,
+      34,
+      -15,
+      -34
+    ],
+    [
+      20,
+      34,
+      20,
+      -34,
+      -20,
+      -34
+    ],
+    [
+      22,
+      34,
+      -22,
+      -34
+    ],
+    [
+      26,
+      34,
+      -26,
+      -34
+    ],
+    [
+      4,
+      9,
+      4,
+      -9,
+      -4,
+      -9
+    ],
+    [
+      4,
+      16,
+      -4,
+      -16
+    ],
+    [
+      4,
+      30,
+      -4,
+      -30
+    ],
+    [
+      6,
+      16,
+      -6,
+      -16
+    ],
+    [
+      6,
+      30,
+      -6,
+      -30
+    ],
+    [
+      8,
+      16,
+      8,
+      -16,
+      -8,
+      -16
+    ],
+    [
+      8,
+      30,
+      8,
+      -30,
+      -8,
+      -30
+    ],
+    [
+      9,
+      16,
+      9,
+      -16,
+      -9,
+      -16
+    ],
+    [
+      9,
+      30,
+      9,
+      -30,
+      -9,
+      -30
+    ],
+    [
+      8,
+      32,
+      8,
+      -32,
+      -8,
+      -32
+    ],
+    [
+      9,
+      32,
+      9,
+      -32,
+      -9,
+      -32
+    ],
+    [
+      13,
+      32,
+      -13,
+      -32
+    ],
+    [
+      16,
+      32,
+      -16,
+      -32
+    ],
+    [
+      30,
+      32,
+      -30,
+      -32
+    ],
+    [
+      2,
+      8,
+      2,
+      -8,
+      -2,
+      -8
+    ],
+    [
+      2,
+      9,
+      2,
+      -9,
+      -2,
+      -9
+    ],
+    [
+      2,
+      32,
+      -2,
+      -32
+    ],
+    [
+      5,
+      9,
+      5,
+      -9,
+      -5,
+      -9
+    ],
+    [
+      5,
+      32,
+      -5,
+      -32
+    ],
+    [
+      19,
+      32,
+      -19,
+      -32
+    ],
+    [
+      19,
+      32,
+      19,
+      -32,
+      -19,
+      -32
+    ],
+    [
+      8,
+      31,
+      8,
+      -31,
+      -8,
+      -31
+    ],
+    [
+      9,
+      31,
+      9,
+      -31,
+      -9,
+      -31
+    ],
+    [
+      31,
+      32,
+      -31,
+      -32
+    ],
+    [
+      2,
+      7,
+      2,
+      -7,
+      -2,
+      -7
+    ],
+    [
+      2,
+      34,
+      -2,
+      -34
+    ],
+    [
+      3,
+      7,
+      3,
+      -7,
+      -3,
+      -7
+    ],
+    [
+      3,
+      34,
+      -3,
+      -34
+    ],
+    [
+      18,
+      34,
+      -18,
+      -34
+    ],
+    [
+      18,
+      34,
+      18,
+      -34,
+      -18,
+      -34
+    ],
+    [
+      20,
+      23,
+      20,
+      -23,
+      -20,
+      -23
+    ],
+    [
+      27,
+      34,
+      -27,
+      -34
+    ]
+  ],
+  "counts": {
+    "retained_old_conjugacy": 18,
+    "one_step_equal_conjugates": 86,
+    "fixed_seed_caustic_conjugacy": 2,
+    "caustic_corrected_braid": 71,
+    "caustic_corrected_commute": 38
+  },
+  "total_relators": 215,
+  "core_total": 146,
+  "all_witnesses_faithful_Artin": true,
+  "all_relators_identity_on_native_F3_10": true,
+  "all_59040_relative_states_close": true,
+  "fixed_node_seed_relations": [
+    {
+      "kind": "fixed_seed_caustic_conjugacy",
+      "target_zero_based": 6,
+      "seed_zero_based": 19,
+      "conjugator_extended_word": [
+        15,
+        44,
+        18
+      ],
+      "word": [
+        7,
+        15,
+        18,
+        -20,
+        -18,
+        -15
+      ],
+      "core": true
+    },
+    {
+      "kind": "fixed_seed_caustic_conjugacy",
+      "target_zero_based": 1,
+      "seed_zero_based": 24,
+      "conjugator_extended_word": [
+        -49,
+        -45,
+        -16,
+        39,
+        12
+      ],
+      "word": [
+        2,
+        -16,
+        12,
+        -25,
+        -12,
+        16
+      ],
+      "core": true
+    }
+  ],
+  "proof_inputs": {
+    "literal": "The equality before caustic removal is checked in the faithful classical Artin action B12 -> Aut(F12).",
+    "caustics": "The listed generic caustic circles are filled in the actual smooth-curve completion, with their physical normal-band comparison retained.",
+    "theta_null": "The F0 smooth (3,3) source removes the Maroni-two/theta-null divisor. A B12 identity need not already be a homotopy there. Using these words as agreement relations requires both existing parent maps to take every actual theta-null kernel meridian to the same physical T4 central element.",
+    "comparison": "Under those two interfaces, all displayed words have equal central residues in both parents, and are identity relations after quotienting physical T4."
+  },
+  "scope": "Independent supplement to the unchanged826 relation file. These are a valid subset for agreement elimination, not a complete presentation. No global fixed-node square relation is imposed.",
+  "seconds": 0.3454
+}

@@ -1,0 +1,1007 @@
+{
+  "verified": true,
+  "scope": "Literal old source, root, physical normal and basepoint matching, and a uniform constant-normal action identity. Topological thickening uses the full old trace exclusions and the finite local Coxeter charts.",
+  "old_N_columns_equal_new_f1_perpendicular_columns": true,
+  "all_Y333_root_matches": [
+    {
+      "old": "a",
+      "new": "a",
+      "literal_root_equality": true
+    },
+    {
+      "old": "b1",
+      "new": "b1",
+      "literal_root_equality": true
+    },
+    {
+      "old": "c1",
+      "new": "c1",
+      "literal_root_equality": true
+    },
+    {
+      "old": "d1",
+      "new": "d1",
+      "literal_root_equality": true
+    },
+    {
+      "old": "b2",
+      "new": "b2",
+      "literal_root_equality": true
+    },
+    {
+      "old": "c2",
+      "new": "c2",
+      "literal_root_equality": true
+    },
+    {
+      "old": "d2",
+      "new": "d2",
+      "literal_root_equality": true
+    },
+    {
+      "old": "b3",
+      "new": "b3",
+      "literal_root_equality": true
+    },
+    {
+      "old": "c3",
+      "new": "c3",
+      "literal_root_equality": true
+    },
+    {
+      "old": "d3",
+      "new": "d3",
+      "literal_root_equality": true
+    }
+  ],
+  "all_physical_normal_matches": [
+    {
+      "new": "f1",
+      "old_projective_normal_point": [
+        0,
+        0,
+        1
+      ],
+      "exact_vector_equality": true
+    },
+    {
+      "new": "nu2",
+      "old_projective_normal_point": [
+        0,
+        1,
+        0
+      ],
+      "exact_vector_equality": true
+    },
+    {
+      "new": "nu3",
+      "old_projective_normal_point": [
+        1,
+        0,
+        0
+      ],
+      "exact_vector_equality": true
+    }
+  ],
+  "tau333_equals_old_incidence_basepoint": true,
+  "old_projective_tau": [
+    [
+      [
+        "4",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "new_tau333": [
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "-4",
+        "0"
+      ],
+      [
+        "-2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "-4"
+      ],
+      [
+        "-1/3",
+        "-8/3"
+      ]
+    ]
+  ],
+  "new_b_s1": [
+    [
+      [
+        "-1/200",
+        "0"
+      ],
+      [
+        "-1/200",
+        "0"
+      ]
+    ],
+    [
+      [
+        "101/300",
+        "101/150"
+      ],
+      [
+        "101/300",
+        "101/150"
+      ]
+    ],
+    [
+      [
+        "401/200",
+        "0"
+      ],
+      [
+        "201/200",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-1001/600",
+        "-1001/300"
+      ],
+      [
+        "-601/600",
+        "-601/300"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "-4",
+        "0"
+      ],
+      [
+        "-2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "-4"
+      ],
+      [
+        "-1/3",
+        "-8/3"
+      ]
+    ]
+  ],
+  "normal_perturbation": "-s*(1+sqrt(3))*theta*f1/600",
+  "old_reflection_prefixes_fix_new_normal": [
+    {
+      "root": "a",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "b1",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "c1",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "d1",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "b2",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "c2",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "d2",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "b3",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "c3",
+      "triflection_fixes_f1_vector": true
+    },
+    {
+      "root": "d3",
+      "triflection_fixes_f1_vector": true
+    }
+  ],
+  "all_six_E7_words": [
+    {
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "word": [
+        "a",
+        "b1",
+        "c1",
+        "d1",
+        "b2",
+        "c2",
+        "b3"
+      ],
+      "power": 9,
+      "inherited_full_3L1_value": "nu1 -> new f1",
+      "uses_full_old_tube_not_its_central_rigidification": true
+    },
+    {
+      "indices": [
+        1,
+        3,
+        2
+      ],
+      "word": [
+        "a",
+        "b1",
+        "c1",
+        "d1",
+        "b3",
+        "c3",
+        "b2"
+      ],
+      "power": 9,
+      "inherited_full_3L1_value": "nu1 -> new f1",
+      "uses_full_old_tube_not_its_central_rigidification": true
+    },
+    {
+      "indices": [
+        2,
+        1,
+        3
+      ],
+      "word": [
+        "a",
+        "b2",
+        "c2",
+        "d2",
+        "b1",
+        "c1",
+        "b3"
+      ],
+      "power": 9,
+      "inherited_full_3L1_value": "nu2",
+      "uses_full_old_tube_not_its_central_rigidification": true
+    },
+    {
+      "indices": [
+        2,
+        3,
+        1
+      ],
+      "word": [
+        "a",
+        "b2",
+        "c2",
+        "d2",
+        "b3",
+        "c3",
+        "b1"
+      ],
+      "power": 9,
+      "inherited_full_3L1_value": "nu2",
+      "uses_full_old_tube_not_its_central_rigidification": true
+    },
+    {
+      "indices": [
+        3,
+        1,
+        2
+      ],
+      "word": [
+        "a",
+        "b3",
+        "c3",
+        "d3",
+        "b1",
+        "c1",
+        "b2"
+      ],
+      "power": 9,
+      "inherited_full_3L1_value": "nu3",
+      "uses_full_old_tube_not_its_central_rigidification": true
+    },
+    {
+      "indices": [
+        3,
+        2,
+        1
+      ],
+      "word": [
+        "a",
+        "b3",
+        "c3",
+        "d3",
+        "b2",
+        "c2",
+        "b1"
+      ],
+      "power": 9,
+      "inherited_full_3L1_value": "nu3",
+      "uses_full_old_tube_not_its_central_rigidification": true
+    }
+  ],
+  "Fi23_parent_projections": [
+    {
+      "enhanced_arm": 2,
+      "projected_tau": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "1/3",
+            "2/3"
+          ],
+          [
+            "1/3",
+            "2/3"
+          ]
+        ],
+        [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-5/3",
+            "-10/3"
+          ],
+          [
+            "-1",
+            "-2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "3/2",
+            "0"
+          ],
+          [
+            "1/2",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-3/2",
+            "-3"
+          ],
+          [
+            "-5/6",
+            "-5/3"
+          ]
+        ],
+        [
+          [
+            "1/3",
+            "2/3"
+          ],
+          [
+            "1/3",
+            "2/3"
+          ]
+        ],
+        [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-5/3",
+            "-10/3"
+          ],
+          [
+            "-1",
+            "-2"
+          ]
+        ],
+        [
+          [
+            "-4",
+            "0"
+          ],
+          [
+            "-2",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-4"
+          ],
+          [
+            "-1/3",
+            "-8/3"
+          ]
+        ]
+      ]
+    },
+    {
+      "enhanced_arm": 3,
+      "projected_tau": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "1/3",
+            "2/3"
+          ],
+          [
+            "1/3",
+            "2/3"
+          ]
+        ],
+        [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-5/3",
+            "-10/3"
+          ],
+          [
+            "-1",
+            "-2"
+          ]
+        ],
+        [
+          [
+            "1/3",
+            "2/3"
+          ],
+          [
+            "1/3",
+            "2/3"
+          ]
+        ],
+        [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-5/3",
+            "-10/3"
+          ],
+          [
+            "-1",
+            "-2"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "3/2",
+            "0"
+          ],
+          [
+            "1/2",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-3/2",
+            "-3"
+          ],
+          [
+            "-5/6",
+            "-5/3"
+          ]
+        ],
+        [
+          [
+            "-4",
+            "0"
+          ],
+          [
+            "-2",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-4"
+          ],
+          [
+            "-1/3",
+            "-8/3"
+          ]
+        ]
+      ]
+    }
+  ],
+  "common_2L2_basepoint": [
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "3/2",
+        "0"
+      ],
+      [
+        "1/2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-3/2",
+        "-3"
+      ],
+      [
+        "-5/6",
+        "-5/3"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "3/2",
+        "0"
+      ],
+      [
+        "1/2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-3/2",
+        "-3"
+      ],
+      [
+        "-5/6",
+        "-5/3"
+      ]
+    ],
+    [
+      [
+        "-4",
+        "0"
+      ],
+      [
+        "-2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "-4"
+      ],
+      [
+        "-1/3",
+        "-8/3"
+      ]
+    ]
+  ],
+  "common_basepoint_fixed_by_short_arm_swap": true
+}

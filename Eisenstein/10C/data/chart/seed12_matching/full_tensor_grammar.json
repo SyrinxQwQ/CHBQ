@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "source_original_signed_words_checked": 248,
+  "all16_mark_actions_checked": true,
+  "mark_order": "TC renumbering0/27050",
+  "original_internal_nodes": 704,
+  "source_mark_specialized_requests": 3562,
+  "leaf_requests": 1755,
+  "tensor_products_per_source_mark": 1807,
+  "relative_prefix_matrices": 1233,
+  "peak_live_value_buffers_per_mark": 128,
+  "all_source_and_local_requests": 296,
+  "only16_local_checks_applicable_per_mark": true,
+  "binary_bytes": 2865589,
+  "scope": "Exact dependency and source-state specialization only; no finite central equality is asserted."
+}

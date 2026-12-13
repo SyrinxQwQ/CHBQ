@@ -1,0 +1,478 @@
+{
+  "verified": true,
+  "scope": "Literal based-source interface using the already proved complete B1 transport corridors and full Fi22 tube theorem. The finite target relation and global Cech descent are separate steps.",
+  "normal_type": "2L1+L2",
+  "fixed_normals": [
+    "nu2",
+    "nu3"
+  ],
+  "W_simple_roots": [
+    "f1",
+    "e1"
+  ],
+  "W_local_Coxeter_group": "S3",
+  "B1_projection_formula": "B1=-theta*proj_(f1_perp)(e1)",
+  "B1_in_current_N": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "B1_norm": 6,
+  "common_zero_basepoint": [
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "3/2",
+        "0"
+      ],
+      [
+        "1/2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-3/2",
+        "-3"
+      ],
+      [
+        "-5/6",
+        "-5/3"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "1/3",
+        "2/3"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-5/3",
+        "-10/3"
+      ],
+      [
+        "-1",
+        "-2"
+      ]
+    ],
+    [
+      [
+        "-4",
+        "0"
+      ],
+      [
+        "-2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "-4"
+      ],
+      [
+        "-1/3",
+        "-8/3"
+      ]
+    ]
+  ],
+  "primitive_normal_real_Smith": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "complete_common_source_group": "C2 x 2.Fi22",
+  "complete_generator_labels": [
+    "a",
+    "b1",
+    "c1",
+    "b2",
+    "c2",
+    "d2",
+    "b3",
+    "c3",
+    "d3"
+  ],
+  "inherited_access_records": [
+    {
+      "root": "a",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            57
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "b1",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            0
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "c1",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            48
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "b2",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            2
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "c2",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            99
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "d2",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            3
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            3
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "b3",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            4
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "c3",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            108
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "root": "d3",
+      "literal_old_root_match": true,
+      "perpendicular_to_both_W_simple_roots": true,
+      "old_B1_root_fan_vertex_is_current_W_root_vertex": true,
+      "old_full_trace_triangles": [
+        {
+          "side": "ordinary_foot",
+          "norm3_hits": [
+            5
+          ],
+          "long_hits": [
+            0
+          ]
+        },
+        {
+          "side": "long_foot",
+          "norm3_hits": [
+            5
+          ],
+          "long_hits": [
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "normal_center_words": [
+    {
+      "word": [
+        "a",
+        "b2",
+        "c2",
+        "d2",
+        "b1",
+        "c1",
+        "b3"
+      ],
+      "power": 9,
+      "physical_value": "nu2"
+    },
+    {
+      "word": [
+        "a",
+        "b3",
+        "c3",
+        "d3",
+        "b1",
+        "c1",
+        "b2"
+      ],
+      "power": 9,
+      "physical_value": "nu3"
+    }
+  ],
+  "line_sign_scalar_kernel_source": "prior Fi24 ordered_pair_source.md sections2-4; actual local S3 central braid has value1",
+  "target_geometric_map_source": "prior Fi23 geometry/full_fi22_tube_lemma.md sections2-3, with the actual block permutation3->1",
+  "normal_chart_phase_source": "A3_access.json and e1_pair_access.json",
+  "seconds": 0.08579158782958984
+}

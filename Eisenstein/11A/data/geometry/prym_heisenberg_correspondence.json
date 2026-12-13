@@ -1,0 +1,541 @@
+{
+  "verified": true,
+  "scope": "A genuine four-Prym odd-correspondence construction for the stated Heisenberg Hurwitz family. Its identification with either native ball-parent representation is NOT asserted.",
+  "group_order": 54,
+  "multiplication": "(v,c,e)*(w,d,f)=(v+(-1)^e*w,c+d+sympl(v,(-1)^e*w),e+f)",
+  "associativity_checks": 157464,
+  "subgroup_orders": [
+    6,
+    6,
+    6,
+    6
+  ],
+  "pairwise_subgroup_intersection": "<t> of order 2",
+  "branch_tuple": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "branch_tuple_product": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "branch_tuple_generates_full_group": true,
+  "cover_Z": {
+    "degree": 54,
+    "genus": 109,
+    "branch_defects": [
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27
+    ]
+  },
+  "common_quotient_Y": {
+    "degree": 27,
+    "genus": 46,
+    "branch_defects": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  "four_Prym_quotients": [
+    {
+      "line": [
+        1,
+        0
+      ],
+      "D": {
+        "degree": 9,
+        "genus": 10,
+        "branch_defects": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "C": {
+        "degree": 3,
+        "genus": 4,
+        "branch_defects": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "D_to_C_degree": 3,
+      "D_to_C_unramified": true,
+      "Prym_dimension": 6
+    },
+    {
+      "line": [
+        0,
+        1
+      ],
+      "D": {
+        "degree": 9,
+        "genus": 10,
+        "branch_defects": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "C": {
+        "degree": 3,
+        "genus": 4,
+        "branch_defects": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "D_to_C_degree": 3,
+      "D_to_C_unramified": true,
+      "Prym_dimension": 6
+    },
+    {
+      "line": [
+        1,
+        1
+      ],
+      "D": {
+        "degree": 9,
+        "genus": 10,
+        "branch_defects": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "C": {
+        "degree": 3,
+        "genus": 4,
+        "branch_defects": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "D_to_C_degree": 3,
+      "D_to_C_unramified": true,
+      "Prym_dimension": 6
+    },
+    {
+      "line": [
+        1,
+        2
+      ],
+      "D": {
+        "degree": 9,
+        "genus": 10,
+        "branch_defects": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "C": {
+        "degree": 3,
+        "genus": 4,
+        "branch_defects": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "D_to_C_degree": 3,
+      "D_to_C_unramified": true,
+      "Prym_dimension": 6
+    }
+  ],
+  "correspondence": "Gamma_ij=(Y->D_j)_* (Y->D_i)^*: P_i -> P_j",
+  "integer_pair_identities": [
+    {
+      "from": 0,
+      "to": 1,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 2,
+      "to": 0,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 3,
+      "to": 0,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "composition": "[3]",
+      "integer_group_ring_residual_terms": 0
+    }
+  ],
+  "integer_triangle_identities": [
+    {
+      "i": 0,
+      "j": 1,
+      "k": 2,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "k": 3,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "k": 1,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "k": 3,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "k": 1,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "k": 2,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "k": 2,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "k": 3,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "k": 0,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "k": 3,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "k": 0,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "k": 2,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 2,
+      "j": 0,
+      "k": 1,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 2,
+      "j": 0,
+      "k": 3,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 2,
+      "j": 1,
+      "k": 0,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 2,
+      "j": 1,
+      "k": 3,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "k": 0,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "k": 1,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 3,
+      "j": 0,
+      "k": 1,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 3,
+      "j": 0,
+      "k": 2,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 3,
+      "j": 1,
+      "k": 0,
+      "central_multiplier": "-(1+2*z)"
+    },
+    {
+      "i": 3,
+      "j": 1,
+      "k": 2,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "k": 0,
+      "central_multiplier": "+(1+2*z)"
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "k": 1,
+      "central_multiplier": "-(1+2*z)"
+    }
+  ],
+  "two_torsion_consequence": [
+    "Gamma_ji Gamma_ij=[3], hence each Gamma_ij is an isomorphism on two-torsion.",
+    "Gamma_jk Gamma_ij=+/- (1+2*z) Gamma_ik, hence Gamma_jk Gamma_ij=Gamma_ik on two-torsion.",
+    "All correspondences commute with the marked central C3 deck action and are therefore F4-linear on Prym two-torsion.",
+    "The construction uses quotient maps of one marked G-cover, so it is natural in the Hurwitz family and respects its monodromy."
+  ],
+  "unproved_interface": "No Kondo/Deligne-Mostow period-map identification or actual full 4L1 parent comparison follows from the integer group-ring identities alone."
+}

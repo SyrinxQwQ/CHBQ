@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "independent_field_arithmetic": true,
+  "source_relations": 63,
+  "parameter_dimension": 18,
+  "constraint_rank": 14,
+  "nine_witness_relation_indices": [
+    96,
+    98,
+    100,
+    102,
+    106,
+    187,
+    191,
+    220,
+    285
+  ],
+  "witness_rank": 14,
+  "nine_grid_fixed_dimension": 4,
+  "all_twelve_fixed_dimension": 0,
+  "kernel_exactly_the_grid_fixed_coboundaries": true,
+  "scope": "Conditional only on the geometric common nine-grid gauge, individual ordinary-point parabolic conditions, and the separately proved source generation theorem.",
+  "seconds": 0.43882179260253906
+}

@@ -1,0 +1,158 @@
+{
+  "normal_frame_S3_equivariance_all_states": "PASS for complete pair,triangle,local-power arrays",
+  "pair_A_value_counts": [
+    20673504,
+    194592,
+    194592,
+    194592
+  ],
+  "triangle_A_value_counts": [
+    18268362,
+    405826,
+    405826,
+    405826
+  ],
+  "special_target_comparisons": [
+    {
+      "SLP_target": 436639,
+      "family_counts": {
+        "pairs": 239,
+        "triangles": 124,
+        "local_powers": 73,
+        "nonlocal": 0
+      },
+      "computed_family_A_codes": {
+        "pairs": 2,
+        "triangles": 2,
+        "local_powers": 3,
+        "nonlocal": 0
+      },
+      "completed_family_total_A_code": 3,
+      "finite1706_A_code": 3,
+      "uncomputed_source_cells": [],
+      "full_chain_verified": true,
+      "required_unknown_XOR_for_compatibility": 0
+    },
+    {
+      "SLP_target": 441004,
+      "family_counts": {
+        "pairs": 242,
+        "triangles": 141,
+        "local_powers": 87,
+        "nonlocal": 0
+      },
+      "computed_family_A_codes": {
+        "pairs": 1,
+        "triangles": 1,
+        "local_powers": 3,
+        "nonlocal": 0
+      },
+      "completed_family_total_A_code": 3,
+      "finite1706_A_code": 3,
+      "uncomputed_source_cells": [],
+      "full_chain_verified": true,
+      "required_unknown_XOR_for_compatibility": 0
+    },
+    {
+      "SLP_target": -445894,
+      "family_counts": {
+        "pairs": 243,
+        "triangles": 141,
+        "local_powers": 87,
+        "nonlocal": 0
+      },
+      "computed_family_A_codes": {
+        "pairs": 1,
+        "triangles": 1,
+        "local_powers": 3,
+        "nonlocal": 0
+      },
+      "completed_family_total_A_code": 3,
+      "finite1706_A_code": 3,
+      "uncomputed_source_cells": [],
+      "full_chain_verified": true,
+      "required_unknown_XOR_for_compatibility": 0
+    },
+    {
+      "SLP_target": 448936,
+      "family_counts": {
+        "pairs": 243,
+        "triangles": 141,
+        "local_powers": 87,
+        "nonlocal": 0
+      },
+      "computed_family_A_codes": {
+        "pairs": 1,
+        "triangles": 1,
+        "local_powers": 3,
+        "nonlocal": 0
+      },
+      "completed_family_total_A_code": 3,
+      "finite1706_A_code": 3,
+      "uncomputed_source_cells": [],
+      "full_chain_verified": true,
+      "required_unknown_XOR_for_compatibility": 0
+    },
+    {
+      "SLP_target": 455858,
+      "family_counts": {
+        "pairs": 240,
+        "triangles": 124,
+        "local_powers": 73,
+        "nonlocal": 0
+      },
+      "computed_family_A_codes": {
+        "pairs": 2,
+        "triangles": 2,
+        "local_powers": 3,
+        "nonlocal": 0
+      },
+      "completed_family_total_A_code": 3,
+      "finite1706_A_code": 3,
+      "uncomputed_source_cells": [],
+      "full_chain_verified": true,
+      "required_unknown_XOR_for_compatibility": 0
+    },
+    {
+      "SLP_target": 787163,
+      "family_counts": {
+        "pairs": 333,
+        "triangles": 118,
+        "local_powers": 97,
+        "nonlocal": 5
+      },
+      "computed_family_A_codes": {
+        "pairs": 1,
+        "triangles": 2,
+        "local_powers": 3,
+        "nonlocal": 0
+      },
+      "completed_family_total_A_code": 0,
+      "finite1706_A_code": 0,
+      "uncomputed_source_cells": [],
+      "full_chain_verified": true,
+      "required_unknown_XOR_for_compatibility": 0
+    },
+    {
+      "SLP_target": 787179,
+      "family_counts": {
+        "pairs": 334,
+        "triangles": 118,
+        "local_powers": 97,
+        "nonlocal": 5
+      },
+      "computed_family_A_codes": {
+        "pairs": 1,
+        "triangles": 2,
+        "local_powers": 3,
+        "nonlocal": 0
+      },
+      "completed_family_total_A_code": 0,
+      "finite1706_A_code": 0,
+      "uncomputed_source_cells": [],
+      "full_chain_verified": true,
+      "required_unknown_XOR_for_compatibility": 0
+    }
+  ],
+  "scope": "Independent finite-table join. All seven special target chains are complete after reading and validating the five separate nonlocal-cell certificates. No absent nonlocal cell is assigned zero."
+}

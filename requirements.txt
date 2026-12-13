@@ -1,0 +1,2 @@
+-r Eisenstein/requirements.txt
+-r Gaussian/requirements.txt

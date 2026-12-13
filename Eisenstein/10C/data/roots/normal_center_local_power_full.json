@@ -1,0 +1,2077 @@
+{
+  "states": 177144,
+  "HL_generators": 16,
+  "standard_stems_and_feet_all_long_regular": true,
+  "actual_geometry_source": "normal_center_pair_full_refined.json; all120 full T-norm6 closed-path candidate sets",
+  "normal_values": "ordinary square000; moving cube000; special onefold complementary pair of the c/s-calibrated normal axis",
+  "valid_power_counts": {
+    "1": 96,
+    "2": 944640,
+    "3": 1889568
+  },
+  "special_cells": [
+    {
+      "HL_label": 1,
+      "mark": 59046,
+      "relative_class": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 1,
+      "mark": 59458,
+      "relative_class": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 1,
+      "mark": 59618,
+      "relative_class": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 1,
+      "mark": 118095,
+      "relative_class": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 1,
+      "mark": 118507,
+      "relative_class": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 1,
+      "mark": 118667,
+      "relative_class": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 2,
+      "mark": 19680,
+      "relative_class": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 2,
+      "mark": 20092,
+      "relative_class": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 2,
+      "mark": 20252,
+      "relative_class": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 2,
+      "mark": 39363,
+      "relative_class": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 2,
+      "mark": 39775,
+      "relative_class": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 2,
+      "mark": 39935,
+      "relative_class": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 3,
+      "mark": 6558,
+      "relative_class": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 3,
+      "mark": 6970,
+      "relative_class": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 3,
+      "mark": 7130,
+      "relative_class": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 3,
+      "mark": 13119,
+      "relative_class": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 3,
+      "mark": 13531,
+      "relative_class": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 3,
+      "mark": 13691,
+      "relative_class": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 4,
+      "mark": 2184,
+      "relative_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 4,
+      "mark": 2596,
+      "relative_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 4,
+      "mark": 2756,
+      "relative_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 4,
+      "mark": 4371,
+      "relative_class": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 4,
+      "mark": 4783,
+      "relative_class": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 4,
+      "mark": 4943,
+      "relative_class": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 5,
+      "mark": 726,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 5,
+      "mark": 1138,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 5,
+      "mark": 1298,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 5,
+      "mark": 1455,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 5,
+      "mark": 1867,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 5,
+      "mark": 2027,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 6,
+      "mark": 242,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 6,
+      "mark": 652,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 6,
+      "mark": 85,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 6,
+      "mark": 484,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 6,
+      "mark": 168,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 6,
+      "mark": 328,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 7,
+      "mark": 80,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 7,
+      "mark": 249,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 7,
+      "mark": 650,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 7,
+      "mark": 161,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 7,
+      "mark": 330,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 7,
+      "mark": 489,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 8,
+      "mark": 26,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 8,
+      "mark": 437,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 8,
+      "mark": 596,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 8,
+      "mark": 53,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 8,
+      "mark": 464,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 8,
+      "mark": 623,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 9,
+      "mark": 8,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 9,
+      "mark": 419,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 9,
+      "mark": 578,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 9,
+      "mark": 17,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 9,
+      "mark": 428,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 9,
+      "mark": 587,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 10,
+      "mark": 2,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 10,
+      "mark": 405,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 10,
+      "mark": 572,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 10,
+      "mark": 5,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 10,
+      "mark": 408,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 10,
+      "mark": 567,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 11,
+      "mark": 27050,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 11,
+      "mark": 411,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 11,
+      "mark": 568,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 11,
+      "mark": 1,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 11,
+      "mark": 410,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 11,
+      "mark": 569,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 12,
+      "mark": 1423,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 12,
+      "mark": 854,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 12,
+      "mark": 1020,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 12,
+      "mark": 1850,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 12,
+      "mark": 2007,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 12,
+      "mark": 1681,
+      "relative_class": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 13,
+      "mark": 5027,
+      "relative_class": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 13,
+      "mark": 4455,
+      "relative_class": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 13,
+      "mark": 4615,
+      "relative_class": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 13,
+      "mark": 2512,
+      "relative_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 13,
+      "mark": 2672,
+      "relative_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 13,
+      "mark": 2352,
+      "relative_class": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 14,
+      "mark": 9359,
+      "relative_class": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 14,
+      "mark": 8796,
+      "relative_class": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 14,
+      "mark": 9199,
+      "relative_class": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 14,
+      "mark": 17962,
+      "relative_class": [
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 14,
+      "mark": 18131,
+      "relative_class": [
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 14,
+      "mark": 17559,
+      "relative_class": [
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 15,
+      "mark": 22323,
+      "relative_class": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 15,
+      "mark": 22483,
+      "relative_class": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 15,
+      "mark": 21914,
+      "relative_class": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 15,
+      "mark": 44370,
+      "relative_class": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 15,
+      "mark": 43801,
+      "relative_class": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 15,
+      "mark": 44213,
+      "relative_class": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 16,
+      "mark": 177099,
+      "relative_class": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 16,
+      "mark": 176539,
+      "relative_class": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 16,
+      "mark": 176699,
+      "relative_class": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    },
+    {
+      "HL_label": 16,
+      "mark": 88602,
+      "relative_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "relative_family": 0,
+      "omitted_normal_axis": 3,
+      "normal_mask": 3
+    },
+    {
+      "HL_label": 16,
+      "mark": 88771,
+      "relative_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        2,
+        2,
+        2,
+        1
+      ],
+      "relative_family": 2,
+      "omitted_normal_axis": 2,
+      "normal_mask": 5
+    },
+    {
+      "HL_label": 16,
+      "mark": 88445,
+      "relative_class": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "relative_family": 1,
+      "omitted_normal_axis": 1,
+      "normal_mask": 6
+    }
+  ],
+  "based_special_provenance_checks": [
+    {
+      "SLP_target": 436639,
+      "cell_id": 2796558,
+      "HL_label": 13,
+      "mark": 5027,
+      "normal_mask": 3,
+      "normal_bits": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "SLP_target": 441004,
+      "cell_id": 2796555,
+      "HL_label": 1,
+      "mark": 118095,
+      "normal_mask": 3,
+      "normal_bits": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "SLP_target": -445894,
+      "cell_id": 2796560,
+      "HL_label": 15,
+      "mark": 44370,
+      "normal_mask": 3,
+      "normal_bits": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "SLP_target": 448936,
+      "cell_id": 2796557,
+      "HL_label": 5,
+      "mark": 726,
+      "normal_mask": 3,
+      "normal_bits": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "SLP_target": 455858,
+      "cell_id": 2796559,
+      "HL_label": 14,
+      "mark": 17962,
+      "normal_mask": 3,
+      "normal_bits": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "SLP_target": 787163,
+      "cell_id": 2796554,
+      "HL_label": 1,
+      "mark": 59046,
+      "normal_mask": 3,
+      "normal_bits": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "SLP_target": 787179,
+      "cell_id": 2796556,
+      "HL_label": 4,
+      "mark": 2184,
+      "normal_mask": 3,
+      "normal_bits": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "scope": "Complete normal values for the valid local1/2/3 power-cell family on all177144 objects. The special value is the L3+L1/S4xS2 local Coxeter normal relation, not a claimed global inertia injection.",
+  "independent_special436639_integral_N_check": {
+    "root_N": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -2,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "discriminant_support_coordinates": [
+      1,
+      2,
+      0
+    ],
+    "normal_mask": 3,
+    "norm": 3,
+    "pairing_ideal": "3E"
+  }
+}

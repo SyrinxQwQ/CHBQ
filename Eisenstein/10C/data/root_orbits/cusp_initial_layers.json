@@ -1,0 +1,166 @@
+{
+  "auxiliary_t1": [
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "t1_successive_reflection_steps": [
+    [
+      "c1",
+      2
+    ],
+    [
+      "b1",
+      2
+    ],
+    [
+      "a",
+      2
+    ],
+    [
+      "b2",
+      2
+    ],
+    [
+      "b3",
+      2
+    ],
+    [
+      "a",
+      2
+    ],
+    [
+      "b1",
+      2
+    ],
+    [
+      "e23",
+      1
+    ],
+    [
+      "c1",
+      2
+    ],
+    [
+      "e23",
+      2
+    ],
+    [
+      "c2",
+      2
+    ],
+    [
+      "b2",
+      2
+    ],
+    [
+      "d2",
+      2
+    ],
+    [
+      "e12",
+      2
+    ],
+    [
+      "a",
+      2
+    ],
+    [
+      "b1",
+      2
+    ],
+    [
+      "d2",
+      1
+    ],
+    [
+      "b3",
+      2
+    ],
+    [
+      "e12",
+      1
+    ],
+    [
+      "e23",
+      1
+    ],
+    [
+      "a",
+      2
+    ],
+    [
+      "b2",
+      2
+    ]
+  ],
+  "t1_terminal": "omega^2*c2",
+  "positive_G25_order": 648,
+  "positive_norm3_vector_count": 72,
+  "complete_positive_root_orbit": true,
+  "c1_to_a13_steps": [
+    "c1",
+    "c1",
+    "d1",
+    "d1",
+    "t1",
+    "t1",
+    "c1"
+  ],
+  "positive_coordinate_Cauchy_bounds": [
+    2,
+    3,
+    2
+  ],
+  "heisenberg_formula": "T_(lambda,c)(sigma,alpha,beta)=(sigma+alpha*lambda,alpha,beta-h(lambda,sigma)/theta+c*alpha), c-bar(c)=-h(lambda,lambda)/theta",
+  "translation_identity": "t_(rho+f)*t_rho^-1=T_(-omega^2*rho,-omega^2)",
+  "primitive_vertical_commutator": {
+    "rho": "a13",
+    "sigma": "omega*a12",
+    "central_shift": 1
+  },
+  "implication": "R14 contains G25^3 and the full standard integral Heisenberg group with horizontal lattice3L3 and vertical latticeZ; consequently every norm3 triflection of height|alpha|^2=0 or1 is in R14.",
+  "scope": "No claim is made about height>=3, about special reflections being in R14, or about based meridian generation.",
+  "seconds": 0.5255002430001241
+}

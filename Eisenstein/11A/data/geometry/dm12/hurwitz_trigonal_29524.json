@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "S3 Hurwitz marking of 12 branch points; not Baby Monster monodromy",
+  "point_count": 29524,
+  "generator_count": 11,
+  "unique_invariant_alternating_form_rank": 10,
+  "exact_pointwise_relation_checks": 2007632,
+  "relation_families": 68,
+  "transitive_orbit": 29524,
+  "spherical_word": {
+    "length": 22,
+    "linear_value": "-I_10",
+    "projective_value": "I"
+  },
+  "full_twist": {
+    "length": 132,
+    "linear_value": "I_10"
+  },
+  "fixed_cycle_statistics": [
+    {
+      "generator": 1,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 2,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 3,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 4,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 5,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 6,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 7,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 8,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 9,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 10,
+      "fixed": 9841,
+      "three_cycles": 6561
+    },
+    {
+      "generator": 11,
+      "fixed": 9841,
+      "three_cycles": 6561
+    }
+  ],
+  "isotropic_two_plane_count": 24209680,
+  "ordered_line_plane_flag_count": 96838720,
+  "ordered_isotropic_vector_frame_count": 1162064640,
+  "canonical_colour_formula": "c0=0, c1..c10=v, c11=sum_i=0^10 (-1)^i c_i; quotient v~ -v",
+  "hurwitz_generator_formula": "(c_i,c_(i+1)) -> (c_(i+1),2*c_(i+1)-c_i) modulo 3",
+  "source_completeness": "All nonconstant S3-transposition tuples of length12 with product1, modulo simultaneous S3-conjugation; vector quotient F3^10 nonzero modulo sign",
+  "missing_geometric_gate": "Assignments from the two inherited cubic parents to this common source and every full normal/relative marking remain to be constructed."
+}

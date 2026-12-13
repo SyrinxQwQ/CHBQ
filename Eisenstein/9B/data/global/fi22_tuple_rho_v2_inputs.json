@@ -1,0 +1,55 @@
+{
+  "records": [
+    {
+      "ids": [
+        56,
+        71,
+        53,
+        12,
+        223,
+        5,
+        9,
+        1,
+        106,
+        117
+      ],
+      "tuple": [
+        69,
+        222,
+        105,
+        116
+      ],
+      "source": [
+        1,
+        223,
+        106,
+        117
+      ],
+      "target": [
+        1,
+        223,
+        26,
+        21
+      ]
+    }
+  ],
+  "short_rebase_word_indices": [
+    8,
+    1,
+    5,
+    2,
+    1,
+    8
+  ],
+  "short_rebase_word": [
+    "b3",
+    "a",
+    "b2",
+    "b1",
+    "a",
+    "b3"
+  ],
+  "short_rebase_minimum_length": 6,
+  "short_rebase_exact_matrix_check": true,
+  "scope": "Finite fitting and a finite-model candidate word only."
+}

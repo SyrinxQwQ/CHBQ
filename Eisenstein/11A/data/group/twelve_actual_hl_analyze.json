@@ -1,0 +1,271 @@
+{
+  "verified": true,
+  "shared_raw_mark": 59378,
+  "exact_inherited_corner_nodes": 855778,
+  "queries": [
+    {
+      "name": "origin_at_native_eta",
+      "order": 2,
+      "raw_X": 1
+    },
+    {
+      "name": "pencil_node_5",
+      "order": 2,
+      "raw_X": 2
+    },
+    {
+      "name": "pencil_node_19",
+      "order": 2,
+      "raw_X": 3
+    },
+    {
+      "name": "pencil_node_24",
+      "order": 2,
+      "raw_X": 0
+    },
+    {
+      "name": "pencil_node_10",
+      "order": 2,
+      "raw_X": 3
+    },
+    {
+      "name": "pencil_node_11",
+      "order": 2,
+      "raw_X": 0
+    },
+    {
+      "name": "pencil_node_12",
+      "order": 2,
+      "raw_X": 2
+    },
+    {
+      "name": "pencil_node_13",
+      "order": 2,
+      "raw_X": 0
+    },
+    {
+      "name": "pencil_node_14",
+      "order": 2,
+      "raw_X": 3
+    },
+    {
+      "name": "pencil_node_15",
+      "order": 2,
+      "raw_X": 0
+    },
+    {
+      "name": "pencil_node_16",
+      "order": 2,
+      "raw_X": 2
+    },
+    {
+      "name": "pencil_node_17",
+      "order": 2,
+      "raw_X": 0
+    },
+    {
+      "name": "pencil_node_18",
+      "order": 2,
+      "raw_X": 0
+    }
+  ],
+  "pair_product_orders": [
+    [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      1,
+      2,
+      2,
+      3,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3,
+      2,
+      3
+    ],
+    [
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      1,
+      2,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      3,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ]
+  ],
+  "nine_actual_grid_nooses_pairwise_commute": true,
+  "scope": "Complete inherited parent values of thirteen actual closed HL words at one shared relative marking. Full comparison with the second parent is not inferred."
+}

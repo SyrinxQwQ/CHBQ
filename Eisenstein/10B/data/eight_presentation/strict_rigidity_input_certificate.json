@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "accepted_segments": 72420,
+  "strict_pulled_pairs_identical_to_preview": 249,
+  "raw_relators_identical": 273,
+  "independently_replayed_first_stage_moves": 26,
+  "remaining_stage": "GAP Tietze script preview_all249_short.g, with both generator maps retained; standard exact GAP Tietze operations",
+  "certified_rigidity_source": "preview_all249_short.json",
+  "source_generators": 12,
+  "source_relators": 209,
+  "branch_types": {
+    "3": 72,
+    "2": 159,
+    "1": 18
+  },
+  "seconds": 0.8093068969992601
+}

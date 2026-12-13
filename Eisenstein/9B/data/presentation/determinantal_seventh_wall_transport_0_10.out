@@ -1,0 +1,35 @@
+Qprogress 100 t 0.771853 failures 0,46,0,0
+PASS Qwall 0 braid 369 segments 176 failures 0,87,0,0
+Qprogress 200 t 0.398177 failures 0,92,1,0
+Qprogress 300 t 0.906896 failures 0,142,2,0
+PASS Qwall 1 braid 378 segments 346 failures 0,169,2,0
+Qprogress 400 t 0.596199 failures 0,192,2,0
+Qprogress 500 t 0.809924 failures 0,242,2,0
+Qprogress 600 t 0.888705 failures 0,293,2,0
+Qprogress 700 t 0.961057 failures 0,338,2,0
+PASS Qwall 2 braid 558 segments 742 failures 0,364,2,0
+Qprogress 800 t 0.682634 failures 0,387,4,0
+Qprogress 900 t 0.973568 failures 0,439,4,0
+Qprogress 1000 t 0.992434 failures 0,489,4,0
+Qprogress 1100 t 0.190825 failures 0,539,4,0
+Qprogress 1200 t 0.33767 failures 0,589,4,0
+Qprogress 1300 t 0.999665 failures 0,640,4,0
+PASS Qwall 3 braid 434 segments 1302 failures 0,641,4,0
+Qprogress 1400 t 0.968235 failures 0,685,4,0
+PASS Qwall 4 braid 285 segments 1439 failures 0,709,4,0
+Qprogress 1500 t 0.748959 failures 0,734,4,0
+PASS Qwall 5 braid 284 segments 1591 failures 0,783,7,0
+Qprogress 1600 t 0.722 failures 0,783,7,0
+Qprogress 1700 t 0.938037 failures 0,837,7,0
+Qprogress 1800 t 0.967472 failures 0,886,7,0
+Qprogress 1900 t 0.992842 failures 0,932,7,0
+Qprogress 2000 t 0.260377 failures 0,984,7,0
+Qprogress 2100 t 0.772017 failures 0,1028,7,0
+PASS Qwall 6 braid 570 segments 2120 failures 0,1045,7,0
+Qprogress 2200 t 0.690072 failures 0,1083,7,0
+Qprogress 2300 t 0.339992 failures 0,1126,7,0
+PASS Qwall 7 braid 323 segments 2324 failures 0,1145,7,0
+Qprogress 2400 t 0.727971 failures 0,1177,9,0
+PASS Qwall 8 braid 301 segments 2476 failures 0,1220,9,0
+Qprogress 2500 t 0.417951 failures 0,1225,9,0
+PASS Qwall 9 braid 179 segments 2580 failures 0,1274,9,0
