@@ -52,7 +52,7 @@
 \newtheorem{example}[theorem]{Example}
 \title{The Bimonster Really Lives on Allcock’s 13-Ball}
 \author{Syrinx Achatini}
-\date{12 December 2026}
+\date{12 December 2026 \quad (revised 16 December 2026)}
 \begin{document}
 \maketitle
 
@@ -76,7 +76,7 @@ Q_{13}:=\pi_1^{\mathrm{orb}}\bigl((\mathbb B(A)\setminus Z)/\Gamma\bigr)
 \end{equation}
 Allcock's \emph{Monstrous Proposal} asserts that this group is the Bimonster, the wreath product of the Monster simple group $\mathbb M$ with $C_2$.
 
-Several lower-dimensional strata have classical moduli interpretations. The cubic-threefold $10$-ball of Allcock--Carlson--Toledo \cite{ACT2011} and the Deligne--Mostow $9$-ball \cite[\S5]{AllcockBasak2025} are the best-known examples. Their reflection groups also lead to the $Y$-presentations of Conway, Norton, and Ivanov \cite{ConwayPritchard1992,Ivanov1999}. Allcock and Basak \cite{AllcockBasak2016,AllcockBasak2025} established geometric generation of the $13$-ball braid group and proved the dichotomy
+Several lower-dimensional strata have classical moduli interpretations. Allcock, Carlson and Toledo~\cite{ACT2011} and, independently, Looijenga and Swierstra~\cite{LS2007} established the $10$-ball model for cubic threefolds. Another example is the Deligne--Mostow $9$-ball~\cite[\S5]{AllcockBasak2025}. The reflection groups of these two strata also lead to the $Y$-presentations of Conway, Norton, and Ivanov \cite{ConwayPritchard1992,Ivanov1999}. Allcock and Basak \cite{AllcockBasak2016,AllcockBasak2025} established geometric generation of the $13$-ball braid group and proved the dichotomy
 \[
 Q_{13}\in\bigl\{(\mathbb M\times\mathbb M)\rtimes C_2,\ C_2\bigr\}
 \qquad\text{\cite[Theorem~1.1]{AllcockBasak2025}}.
@@ -144,7 +144,7 @@ In codimension $r\leq5$ these partitions classify the $\Gamma$-orbits of mirror 
 \label{fig:mirror-tower}
 \end{figure}
 
-The two circled entries have classical period maps. The $10A$-ball parametrizes cubic threefolds \cite{ACT2011}, and the $9A$-ball parametrizes twelve unordered points on $\mathbb P^1$ \cite[\S5]{AllcockBasak2025}. Their reflection covers have groups $O^-_{10}(2)$ and $S_{12}$, respectively \cite[Corollary~8.6]{Looijenga2023}, \cite[Remark~7.3]{AllcockBasak2025}. The starting point $10C$ also has a cubic-threefold interpretation. Its complement $N=3L_3\perp H$ has an index-three overlattice $T\simeq L_1\perp2L_4\perp H$, the cubic-threefold lattice. On the open set of Section~\ref{subsubsec:10C-markings} this gives a covering of the cubic-threefold moduli space of degree $177{,}144$. Its markings distinguish the three normal lines that enter the first ascent.
+The two circled entries arise from classical period maps for cubic threefolds ($10A$) \cite{ACT2011,LS2007} and for twelve unordered points on $\mathbb P^1$ ($9A$) \cite[\S5]{AllcockBasak2025}. Their reflection covers have groups $O^-_{10}(2)$ and $S_{12}$, respectively \cite[Corollary~8.6]{Looijenga2023}, \cite[Remark~7.3]{AllcockBasak2025}. The starting point $10C$ also has a cubic-threefold interpretation. Its complement $N=3L_3\perp H$ has an index-three overlattice $T\simeq L_1\perp2L_4\perp H$, the cubic-threefold lattice. On the open set of Section~\ref{subsubsec:10C-markings} this gives a covering of the cubic-threefold moduli space of degree $177{,}144$. Its markings distinguish the three normal lines that enter the first ascent.
 
 The arrow from $9A$ to $13$ records the use of the twelve-point model by Allcock and Basak to obtain the deflation relations underlying their dichotomy for $Q_{13}$ \cite[\S7]{AllcockBasak2025}. The same lattice occurs in the first ascent. Appendix~\ref{subsec:app-boundary} describes the two index-nine embeddings of $(4L_1)^\perp\cap A$ into the Deligne--Mostow lattice associated with the two parent markings.
 
@@ -205,6 +205,9 @@ At each of the three gluing steps, the same two geometric arguments apply. First
 Section~\ref{sec:framework} develops restriction, descent and extension of coverings. Sections~\ref{sec:10C}--\ref{sec:11B} determine the groups of Table~\ref{tab:tower} in the order of the arrows in Figure~\ref{fig:mirror-tower}. Section~\ref{sec:13ball} completes the last ascent. Section~\ref{sec:tower-method} describes the common argument, and Section~\ref{sec:outlook} considers the kernels and geometric realizations suggested by the intermediate groups. Appendix~\ref{app:comp} gives the finite calculations in proof order, and Appendix~\ref{app:orth8} compares the two restrictions to the orthogonal eight-ball.
 
 The programs and data for the finite calculations are available in the Eisenstein part of \emph{Complex Hyperbolic Ball Quotients} (CHBQ) at \url{https://github.com/SyrinxQwQ/CHBQ}. Table~\ref{tab:comp-audit} links each calculation to its verification procedure.
+
+\smallskip
+\noindent\emph{Use of AI.} This paper was prepared with assistance from GPT~6 Astra in deriving some of the results and writing parts of the verification code.
 
 \section{Reflection completions and extension of coverings}\label{sec:framework}
 
@@ -688,11 +691,11 @@ X_0 = [\Omega_T / P\Gamma_N].
 \]
 This choice of $T$ fixes the auxiliary cubic model. Only the vector-frame group is needed on $X_0$. To forget the signs in Section~\ref{subsubsec:10C-sign} we shall use the common open set of the four conjugate models.
 
-By the Allcock--Carlson--Toledo period theorem \cite{ACT2011}, $\Omega_T / P\operatorname{Aut}(T)$ is the moduli orbifold of smooth cubic threefolds. On $T/\theta T\cong\mathbb F_3^{11}$ use the alternating form $b(\bar x,\bar y)=h(x,y)/\theta\bmod\theta$. Its radical $R_b=\{\bar x:h(x,T)\subseteq3\mathcal E\}$ is one-dimensional. Represent each projective isometry by its lift in $\operatorname{Aut}^+(T)$ fixing $R_b$ pointwise; the remaining scalar ambiguity is $\mu_3$, which is trivial modulo $\theta$. This defines the action on signed classes. The effective image of the stabilizer of $N$ in $\operatorname{Aut}^+(T)$ acts simply transitively on $\{\pm[A_1],\pm[A_2],\pm[A_3]\}$. Consequently, the finite marked cover $X_0 \to [\Omega_T / P\operatorname{Aut}(T)]$ has degree
+The period map identifies the moduli orbifold of smooth cubic threefolds with $\Omega_T / P\operatorname{Aut}(T)$ \cite[Theorems~2.8 and~7.1]{ACT2011}. For the image of the stable locus, see also \cite[Theorem~3.1]{LS2007}. On $T/\theta T\cong\mathbb F_3^{11}$ use the alternating form $b(\bar x,\bar y)=h(x,y)/\theta\bmod\theta$. Its radical $R_b=\{\bar x:h(x,T)\subseteq3\mathcal E\}$ is one-dimensional. Represent each projective isometry by its lift in $\operatorname{Aut}^+(T)$ fixing $R_b$ pointwise; the remaining scalar ambiguity is $\mu_3$, which is trivial modulo $\theta$. This defines the action on signed classes. The effective image of the stabilizer of $N$ in $\operatorname{Aut}^+(T)$ acts simply transitively on $\{\pm[A_1],\pm[A_2],\pm[A_3]\}$. Consequently, the finite marked cover $X_0 \to [\Omega_T / P\operatorname{Aut}(T)]$ has degree
 \[
 [P\operatorname{Aut}(T) : P\Gamma_N] = |T/\theta T \setminus R_b| = 3(3^{10} - 1) = 177{,}144.
 \]
-Take the $16$ Hefez--Lazzeri nooses in the parameter space near the Fermat cubic and carry their basepoint and tails through the ACT period map. These actual based period images are the generators used here. Let $U_{\rm cub}$ be the projective parameter space of smooth cubic threefolds. L\"onne's presentation \cite{Lonne2009} gives $\pi_1(U_{\rm cub})$; passage to the coordinate quotient uses
+Take the $16$ Hefez--Lazzeri nooses in the parameter space near the Fermat cubic and carry their basepoint and tails through this period map. These actual based period images are the generators used here. Let $U_{\rm cub}$ be the projective parameter space of smooth cubic threefolds. L\"onne's presentation \cite{Lonne2009} gives $\pi_1(U_{\rm cub})$; passage to the coordinate quotient uses
 \[
 \pi_1(\mathrm{PGL}_5)=C_5\longrightarrow\pi_1(U_{\rm cub})
 \longrightarrow\pi_1^{\rm orb}([U_{\rm cub}/\mathrm{PGL}_5])\longrightarrow1.
@@ -3025,6 +3028,12 @@ Duke Math. J. \textbf{118} (2003), 151--187.
 E.~Looijenga,
 \emph{Cubic threefolds moduli and the Monster group},
 preprint (2023); \href{https://arxiv.org/abs/2310.20124v3}{\texttt{arXiv:2310.20124v3}}.
+
+\bibitem{LS2007}
+E.~Looijenga and R.~Swierstra,
+\emph{The period map for cubic threefolds},
+\href{https://doi.org/10.1112/S0010437X0700293X}{Compos. Math. \textbf{143} (2007), no.~4, 1037--1049}.
+\href{https://arxiv.org/abs/math/0608279}{\texttt{arXiv:math/0608279}}.
 
 \bibitem{MarquandViktorova2023}
 L.~Marquand and S.~Viktorova,
